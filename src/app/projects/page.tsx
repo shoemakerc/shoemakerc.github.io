@@ -66,6 +66,14 @@ const projects: Project[] = [
     summary:
       "Hand it a crate and it finds a running order that mixes: neighboring keys on the Camelot wheel, tempos close enough to beatmatch, and an energy arc that builds or peaks and lands. Search for tracks and it listens for their key and tempo the way the Dance Judge does, or import a Rekordbox playlist and send the sorted set back as an M3U8.",
   },
+  {
+    name: "UN Stats",
+    year: "2026",
+    tags: ["Next.js", "TypeScript", "D3"],
+    href: "/un-stats/",
+    summary:
+      "CO₂ emissions, energy use, renewable electricity, forests, and protected areas for every country since 1990. Drag the year across a world map, rank a region, or put up to five countries on one chart and share the link. It started as UN Environmental Statistics, a 2016 group project for CS 257: Software Design at Carleton, and one page sets that year's UN figures beside today's.",
+  },
 ];
 
 function ProjectRow({
@@ -92,7 +100,7 @@ export default function Projects() {
         <h1 className="page-title">Things I’ve built</h1>
         <p className="lede">
           Mostly experiments where code meets sound, plus a platformer in the
-          works and one for the morning cup.
+          works, one for the morning cup, and one for the world’s carbon.
         </p>
       </section>
       <Staff />
