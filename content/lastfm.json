@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-29T16:31:50.907Z",
+  "syncedAt": "2026-11-29T18:52:07.290Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 66957,
@@ -61,18 +61,18 @@
         "url": "https://www.last.fm/music/Arctic+Monkeys/Whatever+People+Say+I+Am%2C+That's+What+I'm+Not"
       },
       {
+        "title": "Copland: Appalachian Spring, Rodeo, Billy the Kid & Fanfare for the Common Man",
+        "artist": "Aaron Copland",
+        "plays": 9,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5ca376bb74398df3d1b5ac88b525370e.jpg",
+        "url": "https://www.last.fm/music/Aaron+Copland/Copland%3A+Appalachian+Spring%2C+Rodeo%2C+Billy+the+Kid+%26+Fanfare+for+the+Common+Man"
+      },
+      {
         "title": "How to Win At Solitaire (Deluxe Edition)",
         "artist": "Sophia Stel",
         "plays": 8,
-        "image": null,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2b5a8a09c89862a92edfe18b5c18a2ee.jpg",
         "url": "https://www.last.fm/music/Sophia+Stel/How+to+Win+At+Solitaire+(Deluxe+Edition)"
-      },
-      {
-        "title": "LL-1000",
-        "artist": "Los Leo",
-        "plays": 6,
-        "image": null,
-        "url": "https://www.last.fm/music/Los+Leo/LL-1000"
       }
     ]
   },
@@ -81,7 +81,7 @@
       "year": 2025,
       "from": "2025-11-22",
       "to": "2025-11-29",
-      "plays": 65,
+      "plays": 63,
       "album": {
         "title": "Warrior on the Edge of Time",
         "artist": "Hawkwind",
@@ -116,7 +116,7 @@
         "title": "Street Worms",
         "artist": "Viagra Boys",
         "plays": 11,
-        "image": null,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d33b34877998da3ef033b5cb335a634d.jpg",
         "url": "https://www.last.fm/music/Viagra+Boys/Street+Worms"
       },
       "artists": [
@@ -141,18 +141,18 @@
       "year": 2023,
       "from": "2023-11-22",
       "to": "2023-11-29",
-      "plays": 122,
+      "plays": 126,
       "album": {
-        "title": "Holding Hands With Jamie",
+        "title": "Most Normal",
         "artist": "Gilla Band",
         "plays": 13,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b8d88e1d5b9b3028871b7b057f94fea7.jpg",
-        "url": "https://www.last.fm/music/Gilla+Band/Holding+Hands+With+Jamie"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/537a15c77e18305188c58e58b9efd992.jpg",
+        "url": "https://www.last.fm/music/Gilla+Band/Most+Normal"
       },
       "artists": [
         {
           "name": "Gilla Band",
-          "plays": 27,
+          "plays": 28,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -201,18 +201,18 @@
       "year": 2021,
       "from": "2021-11-22",
       "to": "2021-11-29",
-      "plays": 32,
+      "plays": 34,
       "album": {
         "title": "This Place Will Become Your Tomb",
         "artist": "Sleep Token",
-        "plays": 5,
+        "plays": 6,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/78786d2791a6e3d4fdc055f65e7f8455.jpg",
         "url": "https://www.last.fm/music/Sleep+Token/This+Place+Will+Become+Your+Tomb"
       },
       "artists": [
         {
           "name": "Sleep Token",
-          "plays": 6,
+          "plays": 7,
           "url": "https://www.last.fm/music/Sleep+Token"
         },
         {
@@ -265,19 +265,19 @@
       "album": {
         "title": "The Chief",
         "artist": "Jidenna",
-        "plays": 15,
+        "plays": 16,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a78c1a4b84266306fd86e203da0b55e.jpg",
         "url": "https://www.last.fm/music/Jidenna/The+Chief"
       },
       "artists": [
         {
           "name": "Jidenna",
-          "plays": 15,
+          "plays": 16,
           "url": "https://www.last.fm/music/Jidenna"
         },
         {
           "name": "The Weeknd",
-          "plays": 11,
+          "plays": 14,
           "url": "https://www.last.fm/music/The+Weeknd"
         },
         {
@@ -371,7 +371,7 @@
       "year": 2015,
       "from": "2015-11-22",
       "to": "2015-11-29",
-      "plays": 278,
+      "plays": 288,
       "album": {
         "title": "Lucky Shiner",
         "artist": "Gold Panda",
