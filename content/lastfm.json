@@ -1,23 +1,23 @@
 {
-  "syncedAt": "2026-11-29T18:52:07.290Z",
+  "syncedAt": "2026-11-30T20:31:55.183Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 66957,
+  "totalPlays": 66972,
   "lastTrack": {
-    "name": "Really Sing Good",
-    "artist": "Ninajirachi",
-    "album": "Really Sing Good",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b034cbefd0f5f1a6df8a30303df5cb00.jpg",
-    "url": "https://www.last.fm/music/Ninajirachi/_/Really+Sing+Good",
-    "playedAt": 1795912749000
+    "name": "$300",
+    "artist": "Soul Coughing",
+    "album": "El Oso",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2071d3dc47bc073161a563fed99d44da.jpg",
+    "url": "https://www.last.fm/music/Soul+Coughing/_/$300",
+    "playedAt": 1796055485000
   },
   "month": {
     "label": "November 2026",
     "partial": true,
     "from": "2026-11-01",
-    "to": "2026-11-29",
-    "plays": 380,
-    "artistCount": 220,
+    "to": "2026-11-30",
+    "plays": 395,
+    "artistCount": 221,
     "artists": [
       {
         "name": "Los Leo",
@@ -40,9 +40,9 @@
         "url": "https://www.last.fm/music/Pendant"
       },
       {
-        "name": "Aaron Copland",
-        "plays": 12,
-        "url": "https://www.last.fm/music/Aaron+Copland"
+        "name": "Sophia Stel",
+        "plays": 13,
+        "url": "https://www.last.fm/music/Sophia+Stel"
       }
     ],
     "albums": [
@@ -79,9 +79,9 @@
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-11-22",
-      "to": "2025-11-29",
-      "plays": 63,
+      "from": "2025-11-23",
+      "to": "2025-11-30",
+      "plays": 46,
       "album": {
         "title": "Warrior on the Edge of Time",
         "artist": "Hawkwind",
@@ -97,7 +97,7 @@
         },
         {
           "name": "Viagra Boys",
-          "plays": 6,
+          "plays": 5,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
@@ -109,55 +109,55 @@
     },
     {
       "year": 2024,
-      "from": "2024-11-22",
-      "to": "2024-11-29",
-      "plays": 92,
+      "from": "2024-11-23",
+      "to": "2024-11-30",
+      "plays": 94,
       "album": {
         "title": "Street Worms",
         "artist": "Viagra Boys",
-        "plays": 11,
+        "plays": 8,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d33b34877998da3ef033b5cb335a634d.jpg",
         "url": "https://www.last.fm/music/Viagra+Boys/Street+Worms"
       },
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 14,
+          "plays": 11,
           "url": "https://www.last.fm/music/Viagra+Boys"
-        },
-        {
-          "name": "King Gizzard & The Lizard Wizard",
-          "plays": 6,
-          "url": "https://www.last.fm/music/King+Gizzard+%26+The+Lizard+Wizard"
         },
         {
           "name": "NewDad",
           "plays": 6,
           "url": "https://www.last.fm/music/NewDad"
+        },
+        {
+          "name": "Young Fathers",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Young+Fathers"
         }
       ]
     },
     {
       "year": 2023,
-      "from": "2023-11-22",
-      "to": "2023-11-29",
-      "plays": 126,
+      "from": "2023-11-23",
+      "to": "2023-11-30",
+      "plays": 127,
       "album": {
         "title": "Most Normal",
         "artist": "Gilla Band",
-        "plays": 13,
+        "plays": 14,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/537a15c77e18305188c58e58b9efd992.jpg",
         "url": "https://www.last.fm/music/Gilla+Band/Most+Normal"
       },
       "artists": [
         {
           "name": "Gilla Band",
-          "plays": 28,
+          "plays": 29,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
           "name": "Dizzy",
-          "plays": 6,
+          "plays": 5,
           "url": "https://www.last.fm/music/Dizzy"
         },
         {
@@ -169,17 +169,22 @@
     },
     {
       "year": 2022,
-      "from": "2022-11-22",
-      "to": "2022-11-29",
-      "plays": 41,
+      "from": "2022-11-23",
+      "to": "2022-11-30",
+      "plays": 45,
       "album": {
-        "title": "Infinity Mirror",
-        "artist": "Man Mountain",
+        "title": "Charmed",
+        "artist": "DJ Sabrina The Teenage DJ",
         "plays": 4,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d5243964f0204477f80d5dad8808729d.jpg",
-        "url": "https://www.last.fm/music/Man+Mountain/Infinity+Mirror"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b81f1311f48291e1cdd7e1c9c2332f9b.jpg",
+        "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ/Charmed"
       },
       "artists": [
+        {
+          "name": "DJ Sabrina The Teenage DJ",
+          "plays": 8,
+          "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
+        },
         {
           "name": "Man Mountain",
           "plays": 4,
@@ -189,30 +194,25 @@
           "name": "John Foxx",
           "plays": 3,
           "url": "https://www.last.fm/music/John+Foxx"
-        },
-        {
-          "name": "Caspian",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Caspian"
         }
       ]
     },
     {
       "year": 2021,
-      "from": "2021-11-22",
-      "to": "2021-11-29",
-      "plays": 34,
+      "from": "2021-11-23",
+      "to": "2021-11-30",
+      "plays": 29,
       "album": {
         "title": "This Place Will Become Your Tomb",
         "artist": "Sleep Token",
-        "plays": 6,
+        "plays": 7,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/78786d2791a6e3d4fdc055f65e7f8455.jpg",
         "url": "https://www.last.fm/music/Sleep+Token/This+Place+Will+Become+Your+Tomb"
       },
       "artists": [
         {
           "name": "Sleep Token",
-          "plays": 7,
+          "plays": 8,
           "url": "https://www.last.fm/music/Sleep+Token"
         },
         {
@@ -221,23 +221,23 @@
           "url": "https://www.last.fm/music/Loathe"
         },
         {
-          "name": "Badly Drawn Boy",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Badly+Drawn+Boy"
+          "name": "Eddy Herrera",
+          "plays": 1,
+          "url": "https://www.last.fm/music/Eddy+Herrera"
         }
       ]
     },
     {
       "year": 2020,
-      "from": "2020-11-22",
-      "to": "2020-11-29",
-      "plays": 144,
+      "from": "2020-11-23",
+      "to": "2020-11-30",
+      "plays": 138,
       "album": {
-        "title": "You Won't Get What You Want",
-        "artist": "Daughters",
-        "plays": 20,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/15e2aa6fbb9db93a7236039ae64ee1a3.jpg",
-        "url": "https://www.last.fm/music/Daughters/You+Won't+Get+What+You+Want"
+        "title": "Skelethon (Deluxe Edition)",
+        "artist": "Aesop Rock",
+        "plays": 19,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1d85868a9b88cb3916629de5fd8a0882.jpg",
+        "url": "https://www.last.fm/music/Aesop+Rock/Skelethon+(Deluxe+Edition)"
       },
       "artists": [
         {
@@ -247,7 +247,7 @@
         },
         {
           "name": "Daughters",
-          "plays": 23,
+          "plays": 21,
           "url": "https://www.last.fm/music/Daughters"
         },
         {
@@ -259,20 +259,20 @@
     },
     {
       "year": 2019,
-      "from": "2019-11-22",
-      "to": "2019-11-29",
-      "plays": 137,
+      "from": "2019-11-23",
+      "to": "2019-11-30",
+      "plays": 131,
       "album": {
         "title": "The Chief",
         "artist": "Jidenna",
-        "plays": 16,
+        "plays": 15,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a78c1a4b84266306fd86e203da0b55e.jpg",
         "url": "https://www.last.fm/music/Jidenna/The+Chief"
       },
       "artists": [
         {
           "name": "Jidenna",
-          "plays": 16,
+          "plays": 15,
           "url": "https://www.last.fm/music/Jidenna"
         },
         {
@@ -289,50 +289,50 @@
     },
     {
       "year": 2018,
-      "from": "2018-11-22",
-      "to": "2018-11-29",
-      "plays": 63,
+      "from": "2018-11-23",
+      "to": "2018-11-30",
+      "plays": 103,
       "album": {
-        "title": "Illuminate",
-        "artist": "Lydia",
-        "plays": 11,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/43146cfe76e54f1fa7176edae1aaa1cc.png",
-        "url": "https://www.last.fm/music/Lydia/Illuminate"
+        "title": "A Brief Inquiry Into Online Relationships",
+        "artist": "The 1975",
+        "plays": 16,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7bf3a1eac0326073f56978b7f39021e1.jpg",
+        "url": "https://www.last.fm/music/The+1975/A+Brief+Inquiry+Into+Online+Relationships"
       },
       "artists": [
         {
-          "name": "Lydia",
-          "plays": 11,
-          "url": "https://www.last.fm/music/Lydia"
-        },
-        {
-          "name": "Wild Cub",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Wild+Cub"
-        },
-        {
           "name": "The 1975",
-          "plays": 3,
+          "plays": 22,
           "url": "https://www.last.fm/music/The+1975"
+        },
+        {
+          "name": "Earl Sweatshirt",
+          "plays": 15,
+          "url": "https://www.last.fm/music/Earl+Sweatshirt"
+        },
+        {
+          "name": "Lydia",
+          "plays": 13,
+          "url": "https://www.last.fm/music/Lydia"
         }
       ]
     },
     {
       "year": 2017,
-      "from": "2017-11-22",
-      "to": "2017-11-29",
-      "plays": 32,
+      "from": "2017-11-23",
+      "to": "2017-11-30",
+      "plays": 34,
       "album": {
-        "title": "How to Be a Human Being",
-        "artist": "Glass Animals",
+        "title": "SATURATION II",
+        "artist": "BROCKHAMPTON",
         "plays": 4,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/05646a91f163b15d9f08642bbe170abf.jpg",
-        "url": "https://www.last.fm/music/Glass+Animals/How+to+Be+a+Human+Being"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5c50b8fb0d6073befc75e62e3aa938cf.jpg",
+        "url": "https://www.last.fm/music/BROCKHAMPTON/SATURATION+II"
       },
       "artists": [
         {
           "name": "BROCKHAMPTON",
-          "plays": 6,
+          "plays": 7,
           "url": "https://www.last.fm/music/BROCKHAMPTON"
         },
         {
@@ -349,17 +349,22 @@
     },
     {
       "year": 2016,
-      "from": "2016-11-22",
-      "to": "2016-11-29",
-      "plays": 1,
+      "from": "2016-11-23",
+      "to": "2016-11-30",
+      "plays": 2,
       "album": {
-        "title": "My Thoughts on You",
-        "artist": "The Band CAMINO",
+        "title": "Hey",
+        "artist": "Andreas Bourani",
         "plays": 1,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9f42d4efb536dea2ea930e3464c2d0e7.jpg",
-        "url": "https://www.last.fm/music/The+Band+CAMINO/My+Thoughts+on+You"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6e51a42d30b842f3c2447f06955fdb2f.jpg",
+        "url": "https://www.last.fm/music/Andreas+Bourani/Hey"
       },
       "artists": [
+        {
+          "name": "Andreas Bourani",
+          "plays": 1,
+          "url": "https://www.last.fm/music/Andreas+Bourani"
+        },
         {
           "name": "The Band CAMINO",
           "plays": 1,
@@ -369,9 +374,9 @@
     },
     {
       "year": 2015,
-      "from": "2015-11-22",
-      "to": "2015-11-29",
-      "plays": 288,
+      "from": "2015-11-23",
+      "to": "2015-11-30",
+      "plays": 340,
       "album": {
         "title": "Lucky Shiner",
         "artist": "Gold Panda",
@@ -399,31 +404,31 @@
     },
     {
       "year": 2014,
-      "from": "2014-11-22",
-      "to": "2014-11-29",
-      "plays": 192,
+      "from": "2014-11-23",
+      "to": "2014-11-30",
+      "plays": 203,
       "album": {
         "title": "Lights Out",
         "artist": "Ingrid Michaelson",
-        "plays": 23,
+        "plays": 24,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b808c7dbaae328f531f8532d0ce08c32.jpg",
         "url": "https://www.last.fm/music/Ingrid+Michaelson/Lights+Out"
       },
       "artists": [
         {
           "name": "Ingrid Michaelson",
-          "plays": 25,
+          "plays": 26,
           "url": "https://www.last.fm/music/Ingrid+Michaelson"
         },
         {
-          "name": "Passion Pit",
+          "name": "Paper Route",
           "plays": 11,
-          "url": "https://www.last.fm/music/Passion+Pit"
+          "url": "https://www.last.fm/music/Paper+Route"
         },
         {
-          "name": "Paper Route",
-          "plays": 10,
-          "url": "https://www.last.fm/music/Paper+Route"
+          "name": "Kings of Leon",
+          "plays": 11,
+          "url": "https://www.last.fm/music/Kings+of+Leon"
         }
       ]
     }
