@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-30T20:31:55.183Z",
+  "syncedAt": "2026-11-30T23:41:32.619Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 66972,
@@ -81,7 +81,7 @@
       "year": 2025,
       "from": "2025-11-23",
       "to": "2025-11-30",
-      "plays": 46,
+      "plays": 44,
       "album": {
         "title": "Warrior on the Edge of Time",
         "artist": "Hawkwind",
@@ -111,7 +111,7 @@
       "year": 2024,
       "from": "2024-11-23",
       "to": "2024-11-30",
-      "plays": 94,
+      "plays": 96,
       "album": {
         "title": "Street Worms",
         "artist": "Viagra Boys",
@@ -141,7 +141,7 @@
       "year": 2023,
       "from": "2023-11-23",
       "to": "2023-11-30",
-      "plays": 127,
+      "plays": 136,
       "album": {
         "title": "Most Normal",
         "artist": "Gilla Band",
@@ -152,7 +152,7 @@
       "artists": [
         {
           "name": "Gilla Band",
-          "plays": 29,
+          "plays": 30,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -171,29 +171,29 @@
       "year": 2022,
       "from": "2022-11-23",
       "to": "2022-11-30",
-      "plays": 45,
+      "plays": 55,
       "album": {
-        "title": "Charmed",
-        "artist": "DJ Sabrina The Teenage DJ",
+        "title": "Dust and Disquiet",
+        "artist": "Caspian",
         "plays": 4,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b81f1311f48291e1cdd7e1c9c2332f9b.jpg",
-        "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ/Charmed"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8d1ca89a4f3c0c1ecba56a361778c340.jpg",
+        "url": "https://www.last.fm/music/Caspian/Dust+and+Disquiet"
       },
       "artists": [
         {
+          "name": "Caspian",
+          "plays": 10,
+          "url": "https://www.last.fm/music/Caspian"
+        },
+        {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 8,
+          "plays": 10,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
           "name": "Man Mountain",
           "plays": 4,
           "url": "https://www.last.fm/music/Man+Mountain"
-        },
-        {
-          "name": "John Foxx",
-          "plays": 3,
-          "url": "https://www.last.fm/music/John+Foxx"
         }
       ]
     },
@@ -201,13 +201,13 @@
       "year": 2021,
       "from": "2021-11-23",
       "to": "2021-11-30",
-      "plays": 29,
+      "plays": 38,
       "album": {
-        "title": "This Place Will Become Your Tomb",
-        "artist": "Sleep Token",
+        "title": "I Let It In And It Took Everything",
+        "artist": "Loathe",
         "plays": 7,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/78786d2791a6e3d4fdc055f65e7f8455.jpg",
-        "url": "https://www.last.fm/music/Sleep+Token/This+Place+Will+Become+Your+Tomb"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/472b0c068c3912a9a45bbaed3c4ed92c.jpg",
+        "url": "https://www.last.fm/music/Loathe/I+Let+It+In+And+It+Took+Everything"
       },
       "artists": [
         {
@@ -217,13 +217,13 @@
         },
         {
           "name": "Loathe",
-          "plays": 5,
+          "plays": 7,
           "url": "https://www.last.fm/music/Loathe"
         },
         {
-          "name": "Eddy Herrera",
-          "plays": 1,
-          "url": "https://www.last.fm/music/Eddy+Herrera"
+          "name": "Clubhouse",
+          "plays": 2,
+          "url": "https://www.last.fm/music/Clubhouse"
         }
       ]
     },
@@ -231,7 +231,7 @@
       "year": 2020,
       "from": "2020-11-23",
       "to": "2020-11-30",
-      "plays": 138,
+      "plays": 127,
       "album": {
         "title": "Skelethon (Deluxe Edition)",
         "artist": "Aesop Rock",
@@ -246,14 +246,14 @@
           "url": "https://www.last.fm/music/Aesop+Rock"
         },
         {
-          "name": "Daughters",
-          "plays": 21,
-          "url": "https://www.last.fm/music/Daughters"
-        },
-        {
           "name": "Battles",
           "plays": 19,
           "url": "https://www.last.fm/music/Battles"
+        },
+        {
+          "name": "Russ Chimes",
+          "plays": 17,
+          "url": "https://www.last.fm/music/Russ+Chimes"
         }
       ]
     },
@@ -261,7 +261,7 @@
       "year": 2019,
       "from": "2019-11-23",
       "to": "2019-11-30",
-      "plays": 131,
+      "plays": 123,
       "album": {
         "title": "The Chief",
         "artist": "Jidenna",
@@ -281,9 +281,9 @@
           "url": "https://www.last.fm/music/The+Weeknd"
         },
         {
-          "name": "Kanye West",
-          "plays": 9,
-          "url": "https://www.last.fm/music/Kanye+West"
+          "name": "A$AP Rocky",
+          "plays": 8,
+          "url": "https://www.last.fm/music/A%24AP+Rocky"
         }
       ]
     },
@@ -376,7 +376,7 @@
       "year": 2015,
       "from": "2015-11-23",
       "to": "2015-11-30",
-      "plays": 340,
+      "plays": 316,
       "album": {
         "title": "Lucky Shiner",
         "artist": "Gold Panda",
