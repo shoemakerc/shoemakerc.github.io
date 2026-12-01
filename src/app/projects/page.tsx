@@ -43,6 +43,14 @@ const projects: Project[] = [
       "How cool (or not cool) would you look dancing to a given song? Pick a track and the judge listens to its 30-second preview, finds the beat and the key, and delivers a verdict. It started in 2017 as the Spotify Dance Judge; when Spotify shut off the data it relied on, it learned to listen for itself.",
   },
   {
+    name: "Diff Eq Lab",
+    year: "2026",
+    tags: ["TypeScript", "React", "Differential equations"],
+    href: "/diffeq-lab/",
+    summary:
+      "A twelve-chapter refresher on differential equations, for anyone who has the calculus and wants the subject back. Each chapter is built around something to drag: thread solutions through a slope field, slide the roots of a characteristic equation around the complex plane, shake a spring toward resonance, or set a pendulum swinging across its phase portrait. A sandbox draws whatever equation you type. A sibling of Matrix Lab.",
+  },
+  {
     name: "Matrix Lab",
     year: "2026",
     tags: ["TypeScript", "React", "Linear algebra"],
