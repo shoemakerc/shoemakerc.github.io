@@ -1,15 +1,15 @@
 {
-  "syncedAt": "2026-12-02T05:00:49.924Z",
+  "syncedAt": "2026-12-02T08:15:38.437Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 66973,
+  "totalPlays": 66977,
   "lastTrack": {
-    "name": "$300",
-    "artist": "Soul Coughing",
-    "album": "El Oso",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2071d3dc47bc073161a563fed99d44da.jpg",
-    "url": "https://www.last.fm/music/Soul+Coughing/_/$300",
-    "playedAt": 1796055580000
+    "name": "Beautiful Day",
+    "artist": "U2",
+    "album": "All That You Can't Leave Behind",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/08903e8de53947859fbac649e3d011e1.png",
+    "url": "https://www.last.fm/music/U2/_/Beautiful+Day",
+    "playedAt": 1796189699000
   },
   "month": {
     "label": "November 2026",
@@ -79,13 +79,13 @@
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-11-24",
-      "to": "2025-12-01",
-      "plays": 61,
+      "from": "2025-11-25",
+      "to": "2025-12-02",
+      "plays": 56,
       "album": {
         "title": "Warrior on the Edge of Time",
         "artist": "Hawkwind",
-        "plays": 5,
+        "plays": 6,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e00490cf157781ef51c2ff1758f8c520.png",
         "url": "https://www.last.fm/music/Hawkwind/Warrior+on+the+Edge+of+Time"
       },
@@ -96,22 +96,22 @@
           "url": "https://www.last.fm/music/Young+Fathers"
         },
         {
-          "name": "Viagra Boys",
+          "name": "Hawkwind",
           "plays": 6,
-          "url": "https://www.last.fm/music/Viagra+Boys"
+          "url": "https://www.last.fm/music/Hawkwind"
         },
         {
-          "name": "Hawkwind",
-          "plays": 5,
-          "url": "https://www.last.fm/music/Hawkwind"
+          "name": "Viagra Boys",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Viagra+Boys"
         }
       ]
     },
     {
       "year": 2024,
-      "from": "2024-11-24",
-      "to": "2024-12-01",
-      "plays": 145,
+      "from": "2024-11-25",
+      "to": "2024-12-02",
+      "plays": 140,
       "album": {
         "title": "Heavy Heavy",
         "artist": "Young Fathers",
@@ -127,7 +127,7 @@
         },
         {
           "name": "Viagra Boys",
-          "plays": 7,
+          "plays": 8,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
@@ -139,25 +139,25 @@
     },
     {
       "year": 2023,
-      "from": "2023-11-24",
-      "to": "2023-12-01",
-      "plays": 161,
+      "from": "2023-11-25",
+      "to": "2023-12-02",
+      "plays": 163,
       "album": {
-        "title": "Most Normal",
-        "artist": "Gilla Band",
-        "plays": 17,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/537a15c77e18305188c58e58b9efd992.jpg",
-        "url": "https://www.last.fm/music/Gilla+Band/Most+Normal"
+        "title": "Welfare Jazz",
+        "artist": "Viagra Boys",
+        "plays": 19,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/86aa732914ad4d2a817fee09021fe1a6.jpg",
+        "url": "https://www.last.fm/music/Viagra+Boys/Welfare+Jazz"
       },
       "artists": [
         {
           "name": "Gilla Band",
-          "plays": 31,
+          "plays": 32,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
           "name": "Viagra Boys",
-          "plays": 28,
+          "plays": 30,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
@@ -169,8 +169,8 @@
     },
     {
       "year": 2022,
-      "from": "2022-11-24",
-      "to": "2022-12-01",
+      "from": "2022-11-25",
+      "to": "2022-12-02",
       "plays": 63,
       "album": {
         "title": "It's My Life",
@@ -199,9 +199,9 @@
     },
     {
       "year": 2021,
-      "from": "2021-11-24",
-      "to": "2021-12-01",
-      "plays": 46,
+      "from": "2021-11-25",
+      "to": "2021-12-02",
+      "plays": 39,
       "album": {
         "title": "This Place Will Become Your Tomb",
         "artist": "Sleep Token",
@@ -212,25 +212,25 @@
       "artists": [
         {
           "name": "Sleep Token",
-          "plays": 9,
+          "plays": 8,
           "url": "https://www.last.fm/music/Sleep+Token"
-        },
-        {
-          "name": "Loathe",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Loathe"
         },
         {
           "name": "Clubhouse",
           "plays": 6,
           "url": "https://www.last.fm/music/Clubhouse"
+        },
+        {
+          "name": "Loathe",
+          "plays": 6,
+          "url": "https://www.last.fm/music/Loathe"
         }
       ]
     },
     {
       "year": 2020,
-      "from": "2020-11-24",
-      "to": "2020-12-01",
+      "from": "2020-11-25",
+      "to": "2020-12-02",
       "plays": 111,
       "album": {
         "title": "Juice B Crypts",
@@ -252,16 +252,16 @@
         },
         {
           "name": "Daughters",
-          "plays": 11,
+          "plays": 12,
           "url": "https://www.last.fm/music/Daughters"
         }
       ]
     },
     {
       "year": 2019,
-      "from": "2019-11-24",
-      "to": "2019-12-01",
-      "plays": 133,
+      "from": "2019-11-25",
+      "to": "2019-12-02",
+      "plays": 130,
       "album": {
         "title": "The Chief",
         "artist": "Jidenna",
@@ -289,9 +289,9 @@
     },
     {
       "year": 2018,
-      "from": "2018-11-24",
-      "to": "2018-12-01",
-      "plays": 110,
+      "from": "2018-11-25",
+      "to": "2018-12-02",
+      "plays": 113,
       "album": {
         "title": "A Brief Inquiry Into Online Relationships",
         "artist": "The 1975",
@@ -319,8 +319,8 @@
     },
     {
       "year": 2017,
-      "from": "2017-11-24",
-      "to": "2017-12-01",
+      "from": "2017-11-25",
+      "to": "2017-12-02",
       "plays": 20,
       "album": {
         "title": "SATURATION",
@@ -349,8 +349,8 @@
     },
     {
       "year": 2016,
-      "from": "2016-11-24",
-      "to": "2016-12-01",
+      "from": "2016-11-25",
+      "to": "2016-12-02",
       "plays": 9,
       "album": {
         "title": "Coloring Book",
@@ -379,9 +379,9 @@
     },
     {
       "year": 2015,
-      "from": "2015-11-24",
-      "to": "2015-12-01",
-      "plays": 306,
+      "from": "2015-11-25",
+      "to": "2015-12-02",
+      "plays": 310,
       "album": {
         "title": "Lucky Shiner",
         "artist": "Gold Panda",
@@ -409,8 +409,8 @@
     },
     {
       "year": 2014,
-      "from": "2014-11-24",
-      "to": "2014-12-01",
+      "from": "2014-11-25",
+      "to": "2014-12-02",
       "plays": 214,
       "album": {
         "title": "Lights Out",
