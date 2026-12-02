@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-02T04:49:30.865Z",
+  "syncedAt": "2026-12-02T08:08:38.817Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -139,7 +139,7 @@
       "url": "https://www.espn.com/nhl/team/_/name/min/minnesota-wild",
       "season": "2026-27",
       "phase": "regular",
-      "wins": 18,
+      "wins": 19,
       "losses": 5,
       "ties": 0,
       "otLosses": 6,
@@ -148,19 +148,9 @@
         "rank": 1,
         "teams": 8
       },
-      "streak": "L3",
+      "streak": "W1",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-11-11T00:00Z",
-          "home": false,
-          "opponent": "Canadiens",
-          "us": 2,
-          "them": 1,
-          "result": "W",
-          "extra": "OT",
-          "postseason": false
-        },
         {
           "date": "2026-11-13T00:00Z",
           "home": false,
@@ -250,6 +240,16 @@
           "result": "L",
           "extra": null,
           "postseason": false
+        },
+        {
+          "date": "2026-12-02T03:00Z",
+          "home": false,
+          "opponent": "Ducks",
+          "us": 5,
+          "them": 4,
+          "result": "W",
+          "extra": "OT",
+          "postseason": false
         }
       ],
       "next": {
@@ -269,7 +269,7 @@
       "url": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves",
       "season": "2026-27",
       "phase": "regular",
-      "wins": 15,
+      "wins": 16,
       "losses": 6,
       "ties": 0,
       "otLosses": 0,
@@ -278,19 +278,9 @@
         "rank": 1,
         "teams": 5
       },
-      "streak": "W1",
+      "streak": "W2",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-11-13T01:00Z",
-          "home": true,
-          "opponent": "Mavericks",
-          "us": 133,
-          "them": 94,
-          "result": "W",
-          "extra": null,
-          "postseason": false
-        },
         {
           "date": "2026-11-15T01:00Z",
           "home": true,
@@ -377,6 +367,16 @@
           "opponent": "Kings",
           "us": 116,
           "them": 98,
+          "result": "W",
+          "extra": null,
+          "postseason": false
+        },
+        {
+          "date": "2026-12-02T04:00Z",
+          "home": false,
+          "opponent": "Trail Blazers",
+          "us": 113,
+          "them": 104,
           "result": "W",
           "extra": null,
           "postseason": false
