@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T09:27:52.842Z",
+  "syncedAt": "2026-12-03T12:52:33.455Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 66978,
@@ -351,7 +351,7 @@
       "year": 2016,
       "from": "2016-11-26",
       "to": "2016-12-03",
-      "plays": 9,
+      "plays": 11,
       "album": {
         "title": "Coloring Book",
         "artist": "Chance the Rapper",
@@ -371,9 +371,9 @@
           "url": "https://www.last.fm/music/Jason+Der%C3%BClo"
         },
         {
-          "name": "OneRepublic",
+          "name": "Darwin Deez",
           "plays": 1,
-          "url": "https://www.last.fm/music/OneRepublic"
+          "url": "https://www.last.fm/music/Darwin+Deez"
         }
       ]
     },
