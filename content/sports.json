@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-02T08:08:38.817Z",
+  "syncedAt": "2026-12-03T09:16:28.207Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -269,7 +269,7 @@
       "url": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves",
       "season": "2026-27",
       "phase": "regular",
-      "wins": 16,
+      "wins": 17,
       "losses": 6,
       "ties": 0,
       "otLosses": 0,
@@ -278,19 +278,9 @@
         "rank": 1,
         "teams": 5
       },
-      "streak": "W2",
+      "streak": "W3",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-11-15T01:00Z",
-          "home": true,
-          "opponent": "Bulls",
-          "us": 106,
-          "them": 117,
-          "result": "L",
-          "extra": null,
-          "postseason": false
-        },
         {
           "date": "2026-11-17T01:00Z",
           "home": true,
@@ -380,12 +370,22 @@
           "result": "W",
           "extra": null,
           "postseason": false
+        },
+        {
+          "date": "2026-12-03T03:30Z",
+          "home": false,
+          "opponent": "Clippers",
+          "us": 124,
+          "them": 122,
+          "result": "W",
+          "extra": null,
+          "postseason": false
         }
       ],
       "next": {
-        "date": "2026-12-03T03:30Z",
+        "date": "2026-12-07T00:00Z",
         "timeKnown": true,
-        "home": false,
+        "home": true,
         "opponent": "LA Clippers",
         "seasonType": 2,
         "stage": null,
