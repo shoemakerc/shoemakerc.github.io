@@ -1,6 +1,6 @@
 {
   "profile": "https://www.goodreads.com/user/show/166556608",
-  "syncedAt": "2026-12-02T09:00:07.659Z",
+  "syncedAt": "2026-12-04T16:59:08.961Z",
   "uncovered": {
     "kindle": 2,
     "to-read": 2
@@ -13982,6 +13982,23 @@
       "url": "https://www.goodreads.com/book/show/213395461"
     },
     {
+      "id": "214565614",
+      "reviewId": "9153477055",
+      "title": "The Buffalo Hunter Hunter",
+      "series": null,
+      "seriesNumber": null,
+      "author": "Stephen Graham Jones",
+      "shelf": "to-read",
+      "tags": [],
+      "rating": null,
+      "dateRead": null,
+      "dateAdded": "2026-12-04",
+      "pages": 435,
+      "year": 2025,
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1779114576l/214565614._SY300_.jpg",
+      "url": "https://www.goodreads.com/book/show/214565614"
+    },
+    {
       "id": "216351768",
       "reviewId": "8713207673",
       "title": "The Let Them Theory",
@@ -14519,6 +14536,23 @@
       "year": 2026,
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1771683012l/246815778._SY300_.jpg",
       "url": "https://www.goodreads.com/book/show/246815778"
+    },
+    {
+      "id": "247154867",
+      "reviewId": "9153477779",
+      "title": "Brut",
+      "series": null,
+      "seriesNumber": null,
+      "author": "Sam Tallent",
+      "shelf": "to-read",
+      "tags": [],
+      "rating": null,
+      "dateRead": null,
+      "dateAdded": "2026-12-04",
+      "pages": 368,
+      "year": 2026,
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1774501479l/247154867._SY300_.jpg",
+      "url": "https://www.goodreads.com/book/show/247154867"
     },
     {
       "id": "247255488",
