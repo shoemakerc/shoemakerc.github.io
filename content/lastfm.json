@@ -1,15 +1,15 @@
 {
-  "syncedAt": "2026-12-03T12:52:33.455Z",
+  "syncedAt": "2026-12-04T16:26:22.132Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 66978,
+  "totalPlays": 66979,
   "lastTrack": {
-    "name": "Mr Marx's Table",
-    "artist": "Wire",
-    "album": "Send",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/964cc6de4db330ca8ee327aaf5f2f8d2.png",
-    "url": "https://www.last.fm/music/Wire/_/Mr+Marx%27s+Table",
-    "playedAt": 1796254662000
+    "name": "Minor Setback",
+    "artist": "GUM",
+    "album": "ILL TIMES",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d4101200c24a98009b3c0a26f4fe48f7.jpg",
+    "url": "https://www.last.fm/music/GUM/_/Minor+Setback",
+    "playedAt": 1796254821000
   },
   "month": {
     "label": "November 2026",
@@ -79,17 +79,22 @@
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-11-26",
-      "to": "2025-12-03",
-      "plays": 46,
+      "from": "2025-11-27",
+      "to": "2025-12-04",
+      "plays": 63,
       "album": {
-        "title": "Warrior on the Edge of Time",
-        "artist": "Hawkwind",
-        "plays": 6,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e00490cf157781ef51c2ff1758f8c520.png",
-        "url": "https://www.last.fm/music/Hawkwind/Warrior+on+the+Edge+of+Time"
+        "title": "Willoughby Tucker, I'll Always Love You",
+        "artist": "Ethel Cain",
+        "plays": 7,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a02b5b92c1e0720cd82671d9504775a0.jpg",
+        "url": "https://www.last.fm/music/Ethel+Cain/Willoughby+Tucker%2C+I'll+Always+Love+You"
       },
       "artists": [
+        {
+          "name": "Ethel Cain",
+          "plays": 9,
+          "url": "https://www.last.fm/music/Ethel+Cain"
+        },
         {
           "name": "Young Fathers",
           "plays": 7,
@@ -97,21 +102,16 @@
         },
         {
           "name": "Hawkwind",
-          "plays": 6,
+          "plays": 5,
           "url": "https://www.last.fm/music/Hawkwind"
-        },
-        {
-          "name": "Viagra Boys",
-          "plays": 4,
-          "url": "https://www.last.fm/music/Viagra+Boys"
         }
       ]
     },
     {
       "year": 2024,
-      "from": "2024-11-26",
-      "to": "2024-12-03",
-      "plays": 128,
+      "from": "2024-11-27",
+      "to": "2024-12-04",
+      "plays": 145,
       "album": {
         "title": "Heavy Heavy",
         "artist": "Young Fathers",
@@ -127,37 +127,37 @@
         },
         {
           "name": "NewDad",
-          "plays": 6,
+          "plays": 7,
           "url": "https://www.last.fm/music/NewDad"
         },
         {
-          "name": "Yumi Zouma",
+          "name": "Magdalena Bay",
           "plays": 6,
-          "url": "https://www.last.fm/music/Yumi+Zouma"
+          "url": "https://www.last.fm/music/Magdalena+Bay"
         }
       ]
     },
     {
       "year": 2023,
-      "from": "2023-11-26",
-      "to": "2023-12-03",
-      "plays": 176,
+      "from": "2023-11-27",
+      "to": "2023-12-04",
+      "plays": 188,
       "album": {
         "title": "Welfare Jazz",
         "artist": "Viagra Boys",
-        "plays": 25,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/86aa732914ad4d2a817fee09021fe1a6.jpg",
+        "plays": 26,
+        "image": null,
         "url": "https://www.last.fm/music/Viagra+Boys/Welfare+Jazz"
       },
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 53,
+          "plays": 59,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
           "name": "Gilla Band",
-          "plays": 27,
+          "plays": 28,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -169,9 +169,9 @@
     },
     {
       "year": 2022,
-      "from": "2022-11-26",
-      "to": "2022-12-03",
-      "plays": 80,
+      "from": "2022-11-27",
+      "to": "2022-12-04",
+      "plays": 96,
       "album": {
         "title": "It's My Life",
         "artist": "Talk Talk",
@@ -182,7 +182,7 @@
       "artists": [
         {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 11,
+          "plays": 12,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
@@ -199,9 +199,9 @@
     },
     {
       "year": 2021,
-      "from": "2021-11-26",
-      "to": "2021-12-03",
-      "plays": 38,
+      "from": "2021-11-27",
+      "to": "2021-12-04",
+      "plays": 50,
       "album": {
         "title": "This Place Will Become Your Tomb",
         "artist": "Sleep Token",
@@ -212,43 +212,43 @@
       "artists": [
         {
           "name": "Sleep Token",
-          "plays": 8,
+          "plays": 9,
           "url": "https://www.last.fm/music/Sleep+Token"
+        },
+        {
+          "name": "Clubhouse",
+          "plays": 7,
+          "url": "https://www.last.fm/music/Clubhouse"
         },
         {
           "name": "Loathe",
           "plays": 6,
           "url": "https://www.last.fm/music/Loathe"
-        },
-        {
-          "name": "Clubhouse",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Clubhouse"
         }
       ]
     },
     {
       "year": 2020,
-      "from": "2020-11-26",
-      "to": "2020-12-03",
-      "plays": 83,
+      "from": "2020-11-27",
+      "to": "2020-12-04",
+      "plays": 106,
       "album": {
-        "title": "You Won't Get What You Want",
-        "artist": "Daughters",
+        "title": "Sketch",
+        "artist": "Scattle",
         "plays": 8,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/15e2aa6fbb9db93a7236039ae64ee1a3.jpg",
-        "url": "https://www.last.fm/music/Daughters/You+Won't+Get+What+You+Want"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1467eab10fd943706873d81bac30b3cf.jpg",
+        "url": "https://www.last.fm/music/Scattle/Sketch"
       },
       "artists": [
-        {
-          "name": "Daughters",
-          "plays": 8,
-          "url": "https://www.last.fm/music/Daughters"
-        },
         {
           "name": "Scattle",
           "plays": 8,
           "url": "https://www.last.fm/music/Scattle"
+        },
+        {
+          "name": "Daughters",
+          "plays": 7,
+          "url": "https://www.last.fm/music/Daughters"
         },
         {
           "name": "Earl Sweatshirt",
@@ -259,39 +259,39 @@
     },
     {
       "year": 2019,
-      "from": "2019-11-26",
-      "to": "2019-12-03",
-      "plays": 104,
+      "from": "2019-11-27",
+      "to": "2019-12-04",
+      "plays": 82,
       "album": {
-        "title": "The Chief",
-        "artist": "Jidenna",
-        "plays": 15,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a78c1a4b84266306fd86e203da0b55e.jpg",
-        "url": "https://www.last.fm/music/Jidenna/The+Chief"
+        "title": "My Dear Melancholy,",
+        "artist": "The Weeknd",
+        "plays": 10,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6498660830a525a64f6a78bf94a2ec58.jpg",
+        "url": "https://www.last.fm/music/The+Weeknd/My+Dear+Melancholy%2C"
       },
       "artists": [
-        {
-          "name": "Jidenna",
-          "plays": 15,
-          "url": "https://www.last.fm/music/Jidenna"
-        },
         {
           "name": "The Weeknd",
           "plays": 14,
           "url": "https://www.last.fm/music/The+Weeknd"
         },
         {
-          "name": "A$AP Rocky",
-          "plays": 8,
-          "url": "https://www.last.fm/music/A%24AP+Rocky"
+          "name": "Jidenna",
+          "plays": 7,
+          "url": "https://www.last.fm/music/Jidenna"
+        },
+        {
+          "name": "Frank Ocean",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Frank+Ocean"
         }
       ]
     },
     {
       "year": 2018,
-      "from": "2018-11-26",
-      "to": "2018-12-03",
-      "plays": 137,
+      "from": "2018-11-27",
+      "to": "2018-12-04",
+      "plays": 123,
       "album": {
         "title": "Some Rap Songs",
         "artist": "Earl Sweatshirt",
@@ -319,8 +319,8 @@
     },
     {
       "year": 2017,
-      "from": "2017-11-26",
-      "to": "2017-12-03",
+      "from": "2017-11-27",
+      "to": "2017-12-04",
       "plays": 3,
       "album": {
         "title": "Run the Jewels 3",
@@ -349,9 +349,9 @@
     },
     {
       "year": 2016,
-      "from": "2016-11-26",
-      "to": "2016-12-03",
-      "plays": 11,
+      "from": "2016-11-27",
+      "to": "2016-12-04",
+      "plays": 12,
       "album": {
         "title": "Coloring Book",
         "artist": "Chance the Rapper",
@@ -371,17 +371,17 @@
           "url": "https://www.last.fm/music/Jason+Der%C3%BClo"
         },
         {
-          "name": "Darwin Deez",
+          "name": "Rae Sremmurd",
           "plays": 1,
-          "url": "https://www.last.fm/music/Darwin+Deez"
+          "url": "https://www.last.fm/music/Rae+Sremmurd"
         }
       ]
     },
     {
       "year": 2015,
-      "from": "2015-11-26",
-      "to": "2015-12-03",
-      "plays": 283,
+      "from": "2015-11-27",
+      "to": "2015-12-04",
+      "plays": 365,
       "album": {
         "title": "Dear Wormwood",
         "artist": "The Oh Hellos",
@@ -392,7 +392,7 @@
       "artists": [
         {
           "name": "The National",
-          "plays": 20,
+          "plays": 22,
           "url": "https://www.last.fm/music/The+National"
         },
         {
@@ -409,25 +409,25 @@
     },
     {
       "year": 2014,
-      "from": "2014-11-26",
-      "to": "2014-12-03",
-      "plays": 208,
+      "from": "2014-11-27",
+      "to": "2014-12-04",
+      "plays": 199,
       "album": {
         "title": "Lights Out",
         "artist": "Ingrid Michaelson",
-        "plays": 28,
+        "plays": 25,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b808c7dbaae328f531f8532d0ce08c32.jpg",
         "url": "https://www.last.fm/music/Ingrid+Michaelson/Lights+Out"
       },
       "artists": [
         {
           "name": "Ingrid Michaelson",
-          "plays": 30,
+          "plays": 27,
           "url": "https://www.last.fm/music/Ingrid+Michaelson"
         },
         {
           "name": "Paper Route",
-          "plays": 24,
+          "plays": 23,
           "url": "https://www.last.fm/music/Paper+Route"
         },
         {
