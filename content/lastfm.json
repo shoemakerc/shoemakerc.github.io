@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T16:26:22.132Z",
+  "syncedAt": "2026-12-04T19:27:03.612Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 66979,
@@ -141,12 +141,12 @@
       "year": 2023,
       "from": "2023-11-27",
       "to": "2023-12-04",
-      "plays": 188,
+      "plays": 186,
       "album": {
         "title": "Welfare Jazz",
         "artist": "Viagra Boys",
         "plays": 26,
-        "image": null,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/86aa732914ad4d2a817fee09021fe1a6.jpg",
         "url": "https://www.last.fm/music/Viagra+Boys/Welfare+Jazz"
       },
       "artists": [
@@ -171,15 +171,20 @@
       "year": 2022,
       "from": "2022-11-27",
       "to": "2022-12-04",
-      "plays": 96,
+      "plays": 102,
       "album": {
         "title": "It's My Life",
         "artist": "Talk Talk",
-        "plays": 8,
+        "plays": 11,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/942ac2c4be883d0f42e4f41a3bb877c9.jpg",
         "url": "https://www.last.fm/music/Talk+Talk/It's+My+Life"
       },
       "artists": [
+        {
+          "name": "Talk Talk",
+          "plays": 12,
+          "url": "https://www.last.fm/music/Talk+Talk"
+        },
         {
           "name": "DJ Sabrina The Teenage DJ",
           "plays": 12,
@@ -189,11 +194,6 @@
           "name": "Caspian",
           "plays": 10,
           "url": "https://www.last.fm/music/Caspian"
-        },
-        {
-          "name": "Talk Talk",
-          "plays": 9,
-          "url": "https://www.last.fm/music/Talk+Talk"
         }
       ]
     },
@@ -231,7 +231,7 @@
       "year": 2020,
       "from": "2020-11-27",
       "to": "2020-12-04",
-      "plays": 106,
+      "plays": 107,
       "album": {
         "title": "Sketch",
         "artist": "Scattle",
@@ -241,14 +241,14 @@
       },
       "artists": [
         {
+          "name": "Daughters",
+          "plays": 8,
+          "url": "https://www.last.fm/music/Daughters"
+        },
+        {
           "name": "Scattle",
           "plays": 8,
           "url": "https://www.last.fm/music/Scattle"
-        },
-        {
-          "name": "Daughters",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Daughters"
         },
         {
           "name": "Earl Sweatshirt",
@@ -261,7 +261,7 @@
       "year": 2019,
       "from": "2019-11-27",
       "to": "2019-12-04",
-      "plays": 82,
+      "plays": 78,
       "album": {
         "title": "My Dear Melancholy,",
         "artist": "The Weeknd",
@@ -272,13 +272,13 @@
       "artists": [
         {
           "name": "The Weeknd",
-          "plays": 14,
+          "plays": 13,
           "url": "https://www.last.fm/music/The+Weeknd"
         },
         {
-          "name": "Jidenna",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Jidenna"
+          "name": "Kendrick Lamar",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Kendrick+Lamar"
         },
         {
           "name": "Frank Ocean",
@@ -291,7 +291,7 @@
       "year": 2018,
       "from": "2018-11-27",
       "to": "2018-12-04",
-      "plays": 123,
+      "plays": 145,
       "album": {
         "title": "Some Rap Songs",
         "artist": "Earl Sweatshirt",
@@ -302,7 +302,7 @@
       "artists": [
         {
           "name": "The 1975",
-          "plays": 32,
+          "plays": 34,
           "url": "https://www.last.fm/music/The+1975"
         },
         {
@@ -381,13 +381,13 @@
       "year": 2015,
       "from": "2015-11-27",
       "to": "2015-12-04",
-      "plays": 365,
+      "plays": 357,
       "album": {
-        "title": "Dear Wormwood",
-        "artist": "The Oh Hellos",
+        "title": "Beneath the Skin",
+        "artist": "Of Monsters and Men",
         "plays": 16,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c5d1ec740991ed3e169b0722ae868402.jpg",
-        "url": "https://www.last.fm/music/The+Oh+Hellos/Dear+Wormwood"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/be415d24d6e645a7c53a60982ad3b343.png",
+        "url": "https://www.last.fm/music/Of+Monsters+and+Men/Beneath+the+Skin"
       },
       "artists": [
         {
@@ -401,9 +401,9 @@
           "url": "https://www.last.fm/music/Of+Monsters+and+Men"
         },
         {
-          "name": "The Oh Hellos",
-          "plays": 17,
-          "url": "https://www.last.fm/music/The+Oh+Hellos"
+          "name": "CHVRCHES",
+          "plays": 14,
+          "url": "https://www.last.fm/music/CHVRCHES"
         }
       ]
     },
@@ -411,23 +411,23 @@
       "year": 2014,
       "from": "2014-11-27",
       "to": "2014-12-04",
-      "plays": 199,
+      "plays": 207,
       "album": {
         "title": "Lights Out",
         "artist": "Ingrid Michaelson",
-        "plays": 25,
+        "plays": 24,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b808c7dbaae328f531f8532d0ce08c32.jpg",
         "url": "https://www.last.fm/music/Ingrid+Michaelson/Lights+Out"
       },
       "artists": [
         {
           "name": "Ingrid Michaelson",
-          "plays": 27,
+          "plays": 26,
           "url": "https://www.last.fm/music/Ingrid+Michaelson"
         },
         {
           "name": "Paper Route",
-          "plays": 23,
+          "plays": 25,
           "url": "https://www.last.fm/music/Paper+Route"
         },
         {
