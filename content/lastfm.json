@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-05T16:36:53.496Z",
+  "syncedAt": "2026-12-05T18:57:45.161Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 66989,
@@ -141,7 +141,7 @@
       "year": 2023,
       "from": "2023-11-28",
       "to": "2023-12-05",
-      "plays": 218,
+      "plays": 211,
       "album": {
         "title": "Welfare Jazz",
         "artist": "Viagra Boys",
@@ -157,7 +157,7 @@
         },
         {
           "name": "Gilla Band",
-          "plays": 30,
+          "plays": 23,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -171,7 +171,7 @@
       "year": 2022,
       "from": "2022-11-28",
       "to": "2022-12-05",
-      "plays": 98,
+      "plays": 94,
       "album": {
         "title": "It's My Life",
         "artist": "Talk Talk",
@@ -187,7 +187,7 @@
         },
         {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 11,
+          "plays": 10,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
@@ -261,7 +261,7 @@
       "year": 2019,
       "from": "2019-11-28",
       "to": "2019-12-05",
-      "plays": 62,
+      "plays": 73,
       "album": {
         "title": "My Dear Melancholy,",
         "artist": "The Weeknd",
@@ -281,9 +281,9 @@
           "url": "https://www.last.fm/music/Kendrick+Lamar"
         },
         {
-          "name": "Twin Shadow",
+          "name": "JPEGMAFIA",
           "plays": 3,
-          "url": "https://www.last.fm/music/Twin+Shadow"
+          "url": "https://www.last.fm/music/JPEGMAFIA"
         }
       ]
     },
@@ -291,7 +291,7 @@
       "year": 2018,
       "from": "2018-11-28",
       "to": "2018-12-05",
-      "plays": 145,
+      "plays": 134,
       "album": {
         "title": "Some Rap Songs",
         "artist": "Earl Sweatshirt",
@@ -302,7 +302,7 @@
       "artists": [
         {
           "name": "The 1975",
-          "plays": 34,
+          "plays": 33,
           "url": "https://www.last.fm/music/The+1975"
         },
         {
@@ -311,9 +311,9 @@
           "url": "https://www.last.fm/music/Earl+Sweatshirt"
         },
         {
-          "name": "Lydia",
-          "plays": 14,
-          "url": "https://www.last.fm/music/Lydia"
+          "name": "Vince Staples",
+          "plays": 12,
+          "url": "https://www.last.fm/music/Vince+Staples"
         }
       ]
     },
@@ -381,7 +381,7 @@
       "year": 2015,
       "from": "2015-11-28",
       "to": "2015-12-05",
-      "plays": 339,
+      "plays": 357,
       "album": {
         "title": "High Violet",
         "artist": "The National",
@@ -401,9 +401,9 @@
           "url": "https://www.last.fm/music/SOHN"
         },
         {
-          "name": "CHVRCHES",
+          "name": "X Ambassadors",
           "plays": 14,
-          "url": "https://www.last.fm/music/CHVRCHES"
+          "url": "https://www.last.fm/music/X+Ambassadors"
         }
       ]
     },
@@ -411,7 +411,7 @@
       "year": 2014,
       "from": "2014-11-28",
       "to": "2014-12-05",
-      "plays": 195,
+      "plays": 201,
       "album": {
         "title": "Lights Out",
         "artist": "Ingrid Michaelson",
