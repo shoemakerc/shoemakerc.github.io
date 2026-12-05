@@ -1,15 +1,15 @@
 {
-  "syncedAt": "2026-12-04T19:27:03.612Z",
+  "syncedAt": "2026-12-05T16:36:53.496Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 66979,
+  "totalPlays": 66989,
   "lastTrack": {
-    "name": "Minor Setback",
-    "artist": "GUM",
-    "album": "ILL TIMES",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d4101200c24a98009b3c0a26f4fe48f7.jpg",
-    "url": "https://www.last.fm/music/GUM/_/Minor+Setback",
-    "playedAt": 1796254821000
+    "name": "Tell me I never knew that",
+    "artist": "Caroline",
+    "album": "caroline 2",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/73c136dc087473cf8f94727dd9fc41e8.png",
+    "url": "https://www.last.fm/music/Caroline/_/Tell+me+I+never+knew+that",
+    "playedAt": 1796456173000
   },
   "month": {
     "label": "November 2026",
@@ -79,20 +79,20 @@
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-11-27",
-      "to": "2025-12-04",
-      "plays": 63,
+      "from": "2025-11-28",
+      "to": "2025-12-05",
+      "plays": 74,
       "album": {
         "title": "Willoughby Tucker, I'll Always Love You",
         "artist": "Ethel Cain",
-        "plays": 7,
+        "plays": 15,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a02b5b92c1e0720cd82671d9504775a0.jpg",
         "url": "https://www.last.fm/music/Ethel+Cain/Willoughby+Tucker%2C+I'll+Always+Love+You"
       },
       "artists": [
         {
           "name": "Ethel Cain",
-          "plays": 9,
+          "plays": 17,
           "url": "https://www.last.fm/music/Ethel+Cain"
         },
         {
@@ -102,15 +102,15 @@
         },
         {
           "name": "Hawkwind",
-          "plays": 5,
+          "plays": 4,
           "url": "https://www.last.fm/music/Hawkwind"
         }
       ]
     },
     {
       "year": 2024,
-      "from": "2024-11-27",
-      "to": "2024-12-04",
+      "from": "2024-11-28",
+      "to": "2024-12-05",
       "plays": 145,
       "album": {
         "title": "Heavy Heavy",
@@ -126,38 +126,38 @@
           "url": "https://www.last.fm/music/Young+Fathers"
         },
         {
-          "name": "NewDad",
-          "plays": 7,
-          "url": "https://www.last.fm/music/NewDad"
-        },
-        {
           "name": "Magdalena Bay",
           "plays": 6,
           "url": "https://www.last.fm/music/Magdalena+Bay"
+        },
+        {
+          "name": "Gilla Band",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Gilla+Band"
         }
       ]
     },
     {
       "year": 2023,
-      "from": "2023-11-27",
-      "to": "2023-12-04",
-      "plays": 186,
+      "from": "2023-11-28",
+      "to": "2023-12-05",
+      "plays": 218,
       "album": {
         "title": "Welfare Jazz",
         "artist": "Viagra Boys",
-        "plays": 26,
+        "plays": 36,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/86aa732914ad4d2a817fee09021fe1a6.jpg",
         "url": "https://www.last.fm/music/Viagra+Boys/Welfare+Jazz"
       },
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 59,
+          "plays": 70,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
           "name": "Gilla Band",
-          "plays": 28,
+          "plays": 30,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -169,9 +169,9 @@
     },
     {
       "year": 2022,
-      "from": "2022-11-27",
-      "to": "2022-12-04",
-      "plays": 102,
+      "from": "2022-11-28",
+      "to": "2022-12-05",
+      "plays": 98,
       "album": {
         "title": "It's My Life",
         "artist": "Talk Talk",
@@ -187,7 +187,7 @@
         },
         {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 12,
+          "plays": 11,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
@@ -199,80 +199,80 @@
     },
     {
       "year": 2021,
-      "from": "2021-11-27",
-      "to": "2021-12-04",
-      "plays": 50,
+      "from": "2021-11-28",
+      "to": "2021-12-05",
+      "plays": 109,
       "album": {
-        "title": "This Place Will Become Your Tomb",
-        "artist": "Sleep Token",
-        "plays": 8,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/78786d2791a6e3d4fdc055f65e7f8455.jpg",
-        "url": "https://www.last.fm/music/Sleep+Token/This+Place+Will+Become+Your+Tomb"
+        "title": "Kyra (The Midnight Remix)",
+        "artist": "Clubhouse",
+        "plays": 9,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/89f251c4be22fa210167bf7e7be6d0ae.jpg",
+        "url": "https://www.last.fm/music/Clubhouse/Kyra+(The+Midnight+Remix)"
       },
       "artists": [
         {
-          "name": "Sleep Token",
-          "plays": 9,
-          "url": "https://www.last.fm/music/Sleep+Token"
-        },
-        {
           "name": "Clubhouse",
-          "plays": 7,
+          "plays": 9,
           "url": "https://www.last.fm/music/Clubhouse"
         },
         {
-          "name": "Loathe",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Loathe"
+          "name": "Sleep Token",
+          "plays": 7,
+          "url": "https://www.last.fm/music/Sleep+Token"
+        },
+        {
+          "name": "The Midnight",
+          "plays": 5,
+          "url": "https://www.last.fm/music/The+Midnight"
         }
       ]
     },
     {
       "year": 2020,
-      "from": "2020-11-27",
-      "to": "2020-12-04",
-      "plays": 107,
+      "from": "2020-11-28",
+      "to": "2020-12-05",
+      "plays": 112,
       "album": {
         "title": "Sketch",
         "artist": "Scattle",
-        "plays": 8,
+        "plays": 9,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1467eab10fd943706873d81bac30b3cf.jpg",
         "url": "https://www.last.fm/music/Scattle/Sketch"
       },
       "artists": [
+        {
+          "name": "Scattle",
+          "plays": 9,
+          "url": "https://www.last.fm/music/Scattle"
+        },
         {
           "name": "Daughters",
           "plays": 8,
           "url": "https://www.last.fm/music/Daughters"
         },
         {
-          "name": "Scattle",
-          "plays": 8,
-          "url": "https://www.last.fm/music/Scattle"
-        },
-        {
-          "name": "Earl Sweatshirt",
+          "name": "Lorn",
           "plays": 7,
-          "url": "https://www.last.fm/music/Earl+Sweatshirt"
+          "url": "https://www.last.fm/music/Lorn"
         }
       ]
     },
     {
       "year": 2019,
-      "from": "2019-11-27",
-      "to": "2019-12-04",
-      "plays": 78,
+      "from": "2019-11-28",
+      "to": "2019-12-05",
+      "plays": 62,
       "album": {
         "title": "My Dear Melancholy,",
         "artist": "The Weeknd",
-        "plays": 10,
+        "plays": 5,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6498660830a525a64f6a78bf94a2ec58.jpg",
         "url": "https://www.last.fm/music/The+Weeknd/My+Dear+Melancholy%2C"
       },
       "artists": [
         {
           "name": "The Weeknd",
-          "plays": 13,
+          "plays": 10,
           "url": "https://www.last.fm/music/The+Weeknd"
         },
         {
@@ -281,16 +281,16 @@
           "url": "https://www.last.fm/music/Kendrick+Lamar"
         },
         {
-          "name": "Frank Ocean",
-          "plays": 5,
-          "url": "https://www.last.fm/music/Frank+Ocean"
+          "name": "Twin Shadow",
+          "plays": 3,
+          "url": "https://www.last.fm/music/Twin+Shadow"
         }
       ]
     },
     {
       "year": 2018,
-      "from": "2018-11-27",
-      "to": "2018-12-04",
+      "from": "2018-11-28",
+      "to": "2018-12-05",
       "plays": 145,
       "album": {
         "title": "Some Rap Songs",
@@ -319,86 +319,86 @@
     },
     {
       "year": 2017,
-      "from": "2017-11-27",
-      "to": "2017-12-04",
-      "plays": 3,
+      "from": "2017-11-28",
+      "to": "2017-12-05",
+      "plays": 5,
       "album": {
-        "title": "Run the Jewels 3",
-        "artist": "Run the Jewels",
+        "title": "Past Lives",
+        "artist": "DoomBird",
         "plays": 1,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a0cd54359d5caaca8159cfadb8a62c2f.png",
-        "url": "https://www.last.fm/music/Run+the+Jewels/Run+the+Jewels+3"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/82c36ea2e37af6618a0df2b93636e6ca.jpg",
+        "url": "https://www.last.fm/music/DoomBird/Past+Lives"
       },
       "artists": [
+        {
+          "name": "DoomBird",
+          "plays": 1,
+          "url": "https://www.last.fm/music/DoomBird"
+        },
+        {
+          "name": "Dan Black",
+          "plays": 1,
+          "url": "https://www.last.fm/music/Dan+Black"
+        },
         {
           "name": "Run the Jewels",
           "plays": 1,
           "url": "https://www.last.fm/music/Run+the+Jewels"
-        },
-        {
-          "name": "BROCKHAMPTON",
-          "plays": 1,
-          "url": "https://www.last.fm/music/BROCKHAMPTON"
-        },
-        {
-          "name": "Aero Flynn",
-          "plays": 1,
-          "url": "https://www.last.fm/music/Aero+Flynn"
         }
       ]
     },
     {
       "year": 2016,
-      "from": "2016-11-27",
-      "to": "2016-12-04",
-      "plays": 12,
+      "from": "2016-11-28",
+      "to": "2016-12-05",
+      "plays": 20,
       "album": {
-        "title": "Coloring Book",
-        "artist": "Chance the Rapper",
-        "plays": 2,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/15b37232ffad3490370868c68f76c730.png",
-        "url": "https://www.last.fm/music/Chance+the+Rapper/Coloring+Book"
+        "title": "Matter",
+        "artist": "St. Lucia",
+        "plays": 4,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/db98b69b13208c9d48f1e76219b7ad61.jpg",
+        "url": "https://www.last.fm/music/St.+Lucia/Matter"
       },
       "artists": [
         {
+          "name": "St. Lucia",
+          "plays": 4,
+          "url": "https://www.last.fm/music/St.+Lucia"
+        },
+        {
           "name": "Chance the Rapper",
-          "plays": 2,
+          "plays": 3,
           "url": "https://www.last.fm/music/Chance+the+Rapper"
         },
         {
           "name": "Jason Derülo",
           "plays": 2,
           "url": "https://www.last.fm/music/Jason+Der%C3%BClo"
-        },
-        {
-          "name": "Rae Sremmurd",
-          "plays": 1,
-          "url": "https://www.last.fm/music/Rae+Sremmurd"
         }
       ]
     },
     {
       "year": 2015,
-      "from": "2015-11-27",
-      "to": "2015-12-04",
-      "plays": 357,
+      "from": "2015-11-28",
+      "to": "2015-12-05",
+      "plays": 339,
       "album": {
-        "title": "Beneath the Skin",
-        "artist": "Of Monsters and Men",
-        "plays": 16,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/be415d24d6e645a7c53a60982ad3b343.png",
-        "url": "https://www.last.fm/music/Of+Monsters+and+Men/Beneath+the+Skin"
+        "title": "High Violet",
+        "artist": "The National",
+        "plays": 15,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3a57d0017a28de64e1c97c7cdae300e9.jpg",
+        "url": "https://www.last.fm/music/The+National/High+Violet"
       },
       "artists": [
         {
           "name": "The National",
-          "plays": 22,
+          "plays": 23,
           "url": "https://www.last.fm/music/The+National"
         },
         {
-          "name": "Of Monsters and Men",
-          "plays": 19,
-          "url": "https://www.last.fm/music/Of+Monsters+and+Men"
+          "name": "SOHN",
+          "plays": 15,
+          "url": "https://www.last.fm/music/SOHN"
         },
         {
           "name": "CHVRCHES",
@@ -409,25 +409,25 @@
     },
     {
       "year": 2014,
-      "from": "2014-11-27",
-      "to": "2014-12-04",
-      "plays": 207,
+      "from": "2014-11-28",
+      "to": "2014-12-05",
+      "plays": 195,
       "album": {
         "title": "Lights Out",
         "artist": "Ingrid Michaelson",
-        "plays": 24,
+        "plays": 21,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b808c7dbaae328f531f8532d0ce08c32.jpg",
         "url": "https://www.last.fm/music/Ingrid+Michaelson/Lights+Out"
       },
       "artists": [
         {
           "name": "Ingrid Michaelson",
-          "plays": 26,
+          "plays": 23,
           "url": "https://www.last.fm/music/Ingrid+Michaelson"
         },
         {
           "name": "Paper Route",
-          "plays": 25,
+          "plays": 22,
           "url": "https://www.last.fm/music/Paper+Route"
         },
         {
