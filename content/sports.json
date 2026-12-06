@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T16:13:08.651Z",
+  "syncedAt": "2026-12-06T16:29:43.556Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -139,7 +139,7 @@
       "url": "https://www.espn.com/nhl/team/_/name/min/minnesota-wild",
       "season": "2026-27",
       "phase": "regular",
-      "wins": 20,
+      "wins": 21,
       "losses": 5,
       "ties": 0,
       "otLosses": 6,
@@ -148,19 +148,9 @@
         "rank": 1,
         "teams": 8
       },
-      "streak": "W2",
+      "streak": "W3",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-11-15T00:00Z",
-          "home": false,
-          "opponent": "Bruins",
-          "us": 6,
-          "them": 2,
-          "result": "W",
-          "extra": null,
-          "postseason": false
-        },
         {
           "date": "2026-11-18T01:00Z",
           "home": true,
@@ -250,13 +240,23 @@
           "result": "W",
           "extra": null,
           "postseason": false
+        },
+        {
+          "date": "2026-12-06T01:00Z",
+          "home": true,
+          "opponent": "Flyers",
+          "us": 2,
+          "them": 1,
+          "result": "W",
+          "extra": null,
+          "postseason": false
         }
       ],
       "next": {
-        "date": "2026-12-06T01:00Z",
+        "date": "2026-12-09T01:00Z",
         "timeKnown": true,
         "home": true,
-        "opponent": "Philadelphia Flyers",
+        "opponent": "Edmonton Oilers",
         "seasonType": 2,
         "stage": null,
         "note": null
