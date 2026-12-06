@@ -1,28 +1,33 @@
 {
-  "syncedAt": "2026-12-05T18:57:45.161Z",
+  "syncedAt": "2026-12-06T16:36:53.860Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 66989,
+  "totalPlays": 67019,
   "lastTrack": {
-    "name": "Tell me I never knew that",
-    "artist": "Caroline",
-    "album": "caroline 2",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/73c136dc087473cf8f94727dd9fc41e8.png",
-    "url": "https://www.last.fm/music/Caroline/_/Tell+me+I+never+knew+that",
-    "playedAt": 1796456173000
+    "name": "1901",
+    "artist": "Phoenix",
+    "album": "Wolfgang Amadeus Phoenix",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b06defa449863fea6a78434c268dff47.jpg",
+    "url": "https://www.last.fm/music/Phoenix/_/1901",
+    "playedAt": 1796544780000
   },
   "month": {
     "label": "November 2026",
     "partial": false,
     "from": "2026-11-01",
     "to": "2026-11-30",
-    "plays": 396,
+    "plays": 397,
     "artistCount": 221,
     "artists": [
       {
         "name": "Los Leo",
         "plays": 30,
         "url": "https://www.last.fm/music/Los+Leo"
+      },
+      {
+        "name": "Pendant",
+        "plays": 15,
+        "url": "https://www.last.fm/music/Pendant"
       },
       {
         "name": "Arctic Monkeys",
@@ -35,11 +40,6 @@
         "url": "https://www.last.fm/music/Viagra+Boys"
       },
       {
-        "name": "Pendant",
-        "plays": 14,
-        "url": "https://www.last.fm/music/Pendant"
-      },
-      {
         "name": "Sophia Stel",
         "plays": 13,
         "url": "https://www.last.fm/music/Sophia+Stel"
@@ -49,7 +49,7 @@
       {
         "title": "Harp",
         "artist": "Pendant",
-        "plays": 14,
+        "plays": 15,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2d8035970e75d9666477755ff4b043a6.jpg",
         "url": "https://www.last.fm/music/Pendant/Harp"
       },
@@ -79,39 +79,39 @@
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-11-28",
-      "to": "2025-12-05",
-      "plays": 74,
+      "from": "2025-11-29",
+      "to": "2025-12-06",
+      "plays": 70,
       "album": {
         "title": "Willoughby Tucker, I'll Always Love You",
         "artist": "Ethel Cain",
-        "plays": 15,
+        "plays": 14,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a02b5b92c1e0720cd82671d9504775a0.jpg",
         "url": "https://www.last.fm/music/Ethel+Cain/Willoughby+Tucker%2C+I'll+Always+Love+You"
       },
       "artists": [
         {
           "name": "Ethel Cain",
-          "plays": 17,
+          "plays": 16,
           "url": "https://www.last.fm/music/Ethel+Cain"
         },
         {
-          "name": "Young Fathers",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Young+Fathers"
+          "name": "Pinkshinyultrablast",
+          "plays": 3,
+          "url": "https://www.last.fm/music/Pinkshinyultrablast"
         },
         {
-          "name": "Hawkwind",
-          "plays": 4,
-          "url": "https://www.last.fm/music/Hawkwind"
+          "name": "Passion Pit",
+          "plays": 3,
+          "url": "https://www.last.fm/music/Passion+Pit"
         }
       ]
     },
     {
       "year": 2024,
-      "from": "2024-11-28",
-      "to": "2024-12-05",
-      "plays": 145,
+      "from": "2024-11-29",
+      "to": "2024-12-06",
+      "plays": 124,
       "album": {
         "title": "Heavy Heavy",
         "artist": "Young Fathers",
@@ -139,8 +139,8 @@
     },
     {
       "year": 2023,
-      "from": "2023-11-28",
-      "to": "2023-12-05",
+      "from": "2023-11-29",
+      "to": "2023-12-06",
       "plays": 211,
       "album": {
         "title": "Welfare Jazz",
@@ -152,12 +152,12 @@
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 70,
+          "plays": 72,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
           "name": "Gilla Band",
-          "plays": 23,
+          "plays": 25,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -169,56 +169,56 @@
     },
     {
       "year": 2022,
-      "from": "2022-11-28",
-      "to": "2022-12-05",
-      "plays": 94,
+      "from": "2022-11-29",
+      "to": "2022-12-06",
+      "plays": 96,
       "album": {
         "title": "It's My Life",
         "artist": "Talk Talk",
-        "plays": 11,
+        "plays": 15,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/942ac2c4be883d0f42e4f41a3bb877c9.jpg",
         "url": "https://www.last.fm/music/Talk+Talk/It's+My+Life"
       },
       "artists": [
         {
-          "name": "Talk Talk",
-          "plays": 12,
-          "url": "https://www.last.fm/music/Talk+Talk"
-        },
-        {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 10,
+          "plays": 20,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
+          "name": "Talk Talk",
+          "plays": 16,
+          "url": "https://www.last.fm/music/Talk+Talk"
+        },
+        {
           "name": "Caspian",
-          "plays": 10,
+          "plays": 9,
           "url": "https://www.last.fm/music/Caspian"
         }
       ]
     },
     {
       "year": 2021,
-      "from": "2021-11-28",
-      "to": "2021-12-05",
+      "from": "2021-11-29",
+      "to": "2021-12-06",
       "plays": 109,
       "album": {
         "title": "Kyra (The Midnight Remix)",
         "artist": "Clubhouse",
-        "plays": 9,
+        "plays": 10,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/89f251c4be22fa210167bf7e7be6d0ae.jpg",
         "url": "https://www.last.fm/music/Clubhouse/Kyra+(The+Midnight+Remix)"
       },
       "artists": [
         {
           "name": "Clubhouse",
-          "plays": 9,
+          "plays": 10,
           "url": "https://www.last.fm/music/Clubhouse"
         },
         {
-          "name": "Sleep Token",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Sleep+Token"
+          "name": "Swans",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Swans"
         },
         {
           "name": "The Midnight",
@@ -229,9 +229,9 @@
     },
     {
       "year": 2020,
-      "from": "2020-11-28",
-      "to": "2020-12-05",
-      "plays": 112,
+      "from": "2020-11-29",
+      "to": "2020-12-06",
+      "plays": 104,
       "album": {
         "title": "Sketch",
         "artist": "Scattle",
@@ -259,15 +259,15 @@
     },
     {
       "year": 2019,
-      "from": "2019-11-28",
-      "to": "2019-12-05",
-      "plays": 73,
+      "from": "2019-11-29",
+      "to": "2019-12-06",
+      "plays": 87,
       "album": {
-        "title": "My Dear Melancholy,",
-        "artist": "The Weeknd",
-        "plays": 5,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6498660830a525a64f6a78bf94a2ec58.jpg",
-        "url": "https://www.last.fm/music/The+Weeknd/My+Dear+Melancholy%2C"
+        "title": "Turn on the Bright Lights",
+        "artist": "Interpol",
+        "plays": 9,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/55292eb15e7e442a9f40f09625d6e111.png",
+        "url": "https://www.last.fm/music/Interpol/Turn+on+the+Bright+Lights"
       },
       "artists": [
         {
@@ -276,22 +276,22 @@
           "url": "https://www.last.fm/music/The+Weeknd"
         },
         {
+          "name": "Interpol",
+          "plays": 9,
+          "url": "https://www.last.fm/music/Interpol"
+        },
+        {
           "name": "Kendrick Lamar",
           "plays": 5,
           "url": "https://www.last.fm/music/Kendrick+Lamar"
-        },
-        {
-          "name": "JPEGMAFIA",
-          "plays": 3,
-          "url": "https://www.last.fm/music/JPEGMAFIA"
         }
       ]
     },
     {
       "year": 2018,
-      "from": "2018-11-28",
-      "to": "2018-12-05",
-      "plays": 134,
+      "from": "2018-11-29",
+      "to": "2018-12-06",
+      "plays": 136,
       "album": {
         "title": "Some Rap Songs",
         "artist": "Earl Sweatshirt",
@@ -319,39 +319,39 @@
     },
     {
       "year": 2017,
-      "from": "2017-11-28",
-      "to": "2017-12-05",
-      "plays": 5,
+      "from": "2017-11-29",
+      "to": "2017-12-06",
+      "plays": 11,
       "album": {
-        "title": "Past Lives",
-        "artist": "DoomBird",
+        "title": "How to Be a Human Being",
+        "artist": "Glass Animals",
         "plays": 1,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/82c36ea2e37af6618a0df2b93636e6ca.jpg",
-        "url": "https://www.last.fm/music/DoomBird/Past+Lives"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/05646a91f163b15d9f08642bbe170abf.jpg",
+        "url": "https://www.last.fm/music/Glass+Animals/How+to+Be+a+Human+Being"
       },
       "artists": [
         {
-          "name": "DoomBird",
+          "name": "Glass Animals",
           "plays": 1,
-          "url": "https://www.last.fm/music/DoomBird"
+          "url": "https://www.last.fm/music/Glass+Animals"
         },
         {
-          "name": "Dan Black",
+          "name": "Until the Ribbon Breaks",
           "plays": 1,
-          "url": "https://www.last.fm/music/Dan+Black"
+          "url": "https://www.last.fm/music/Until+the+Ribbon+Breaks"
         },
         {
-          "name": "Run the Jewels",
+          "name": "DMX",
           "plays": 1,
-          "url": "https://www.last.fm/music/Run+the+Jewels"
+          "url": "https://www.last.fm/music/DMX"
         }
       ]
     },
     {
       "year": 2016,
-      "from": "2016-11-28",
-      "to": "2016-12-05",
-      "plays": 20,
+      "from": "2016-11-29",
+      "to": "2016-12-06",
+      "plays": 19,
       "album": {
         "title": "Matter",
         "artist": "St. Lucia",
@@ -379,9 +379,9 @@
     },
     {
       "year": 2015,
-      "from": "2015-11-28",
-      "to": "2015-12-05",
-      "plays": 357,
+      "from": "2015-11-29",
+      "to": "2015-12-06",
+      "plays": 342,
       "album": {
         "title": "High Violet",
         "artist": "The National",
@@ -409,26 +409,26 @@
     },
     {
       "year": 2014,
-      "from": "2014-11-28",
-      "to": "2014-12-05",
-      "plays": 201,
+      "from": "2014-11-29",
+      "to": "2014-12-06",
+      "plays": 185,
       "album": {
-        "title": "Lights Out",
-        "artist": "Ingrid Michaelson",
-        "plays": 21,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b808c7dbaae328f531f8532d0ce08c32.jpg",
-        "url": "https://www.last.fm/music/Ingrid+Michaelson/Lights+Out"
+        "title": "Absence",
+        "artist": "Paper Route",
+        "plays": 15,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/94e7cde572a24897b8de4e5912b2b649.png",
+        "url": "https://www.last.fm/music/Paper+Route/Absence"
       },
       "artists": [
         {
-          "name": "Ingrid Michaelson",
-          "plays": 23,
-          "url": "https://www.last.fm/music/Ingrid+Michaelson"
+          "name": "Paper Route",
+          "plays": 16,
+          "url": "https://www.last.fm/music/Paper+Route"
         },
         {
-          "name": "Paper Route",
-          "plays": 22,
-          "url": "https://www.last.fm/music/Paper+Route"
+          "name": "Kye Kye",
+          "plays": 11,
+          "url": "https://www.last.fm/music/Kye+Kye"
         },
         {
           "name": "Kings of Leon",
