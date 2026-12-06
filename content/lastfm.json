@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T16:36:53.860Z",
+  "syncedAt": "2026-12-06T18:52:19.331Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67019,
@@ -111,7 +111,7 @@
       "year": 2024,
       "from": "2024-11-29",
       "to": "2024-12-06",
-      "plays": 124,
+      "plays": 126,
       "album": {
         "title": "Heavy Heavy",
         "artist": "Young Fathers",
@@ -141,7 +141,7 @@
       "year": 2023,
       "from": "2023-11-29",
       "to": "2023-12-06",
-      "plays": 211,
+      "plays": 207,
       "album": {
         "title": "Welfare Jazz",
         "artist": "Viagra Boys",
@@ -157,7 +157,7 @@
         },
         {
           "name": "Gilla Band",
-          "plays": 25,
+          "plays": 24,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -201,7 +201,7 @@
       "year": 2021,
       "from": "2021-11-29",
       "to": "2021-12-06",
-      "plays": 109,
+      "plays": 108,
       "album": {
         "title": "Kyra (The Midnight Remix)",
         "artist": "Clubhouse",
@@ -261,7 +261,7 @@
       "year": 2019,
       "from": "2019-11-29",
       "to": "2019-12-06",
-      "plays": 87,
+      "plays": 96,
       "album": {
         "title": "Turn on the Bright Lights",
         "artist": "Interpol",
@@ -271,14 +271,14 @@
       },
       "artists": [
         {
-          "name": "The Weeknd",
-          "plays": 10,
-          "url": "https://www.last.fm/music/The+Weeknd"
-        },
-        {
           "name": "Interpol",
           "plays": 9,
           "url": "https://www.last.fm/music/Interpol"
+        },
+        {
+          "name": "The Weeknd",
+          "plays": 7,
+          "url": "https://www.last.fm/music/The+Weeknd"
         },
         {
           "name": "Kendrick Lamar",
@@ -291,7 +291,7 @@
       "year": 2018,
       "from": "2018-11-29",
       "to": "2018-12-06",
-      "plays": 136,
+      "plays": 146,
       "album": {
         "title": "Some Rap Songs",
         "artist": "Earl Sweatshirt",
@@ -381,7 +381,7 @@
       "year": 2015,
       "from": "2015-11-29",
       "to": "2015-12-06",
-      "plays": 342,
+      "plays": 340,
       "album": {
         "title": "High Violet",
         "artist": "The National",
@@ -392,7 +392,7 @@
       "artists": [
         {
           "name": "The National",
-          "plays": 23,
+          "plays": 26,
           "url": "https://www.last.fm/music/The+National"
         },
         {
@@ -411,7 +411,7 @@
       "year": 2014,
       "from": "2014-11-29",
       "to": "2014-12-06",
-      "plays": 185,
+      "plays": 188,
       "album": {
         "title": "Absence",
         "artist": "Paper Route",
