@@ -1,23 +1,23 @@
 {
-  "syncedAt": "2026-12-08T19:48:29.958Z",
+  "syncedAt": "2026-12-08T22:04:25.452Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67031,
+  "totalPlays": 67035,
   "lastTrack": {
-    "name": "Alogia",
-    "artist": "Gilla Band",
-    "album": "Pugnello",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e0ecfdfe9121d06a8e6f49eda1a72899.jpg",
-    "url": "https://www.last.fm/music/Gilla+Band/_/Alogia",
-    "playedAt": 1796629718000
+    "name": "You and I",
+    "artist": "PVRIS",
+    "album": "White Noise (Deluxe Version)",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8be6678d57f83bc9b025446ffdcb6f0d.jpg",
+    "url": "https://www.last.fm/music/PVRIS/_/You+and+I",
+    "playedAt": 1796753435000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
     "to": "2026-12-08",
-    "plays": 57,
-    "artistCount": 45,
+    "plays": 61,
+    "artistCount": 47,
     "artists": [
       {
         "name": "Gilla Band",
@@ -35,14 +35,14 @@
         "url": "https://www.last.fm/music/Barry+Can't+Swim"
       },
       {
-        "name": "Ninajirachi",
+        "name": "After",
         "plays": 2,
-        "url": "https://www.last.fm/music/Ninajirachi"
+        "url": "https://www.last.fm/music/After"
       },
       {
-        "name": "Mr. Probz",
+        "name": "Caspian",
         "plays": 2,
-        "url": "https://www.last.fm/music/Mr.+Probz"
+        "url": "https://www.last.fm/music/Caspian"
       }
     ],
     "albums": [
@@ -52,6 +52,13 @@
         "plays": 4,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e0ecfdfe9121d06a8e6f49eda1a72899.jpg",
         "url": "https://www.last.fm/music/Gilla+Band/Pugnello"
+      },
+      {
+        "title": "outbound",
+        "artist": "After",
+        "plays": 2,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3cc61a1a1e619aa4acee103582942d76.jpg",
+        "url": "https://www.last.fm/music/After/outbound"
       },
       {
         "title": "times",
@@ -66,13 +73,6 @@
         "plays": 2,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b68b71cec07d21c8d2068654cdc996a9.jpg",
         "url": "https://www.last.fm/music/Mr.+Probz/Waves+(Robin+Schulz+Radio+Edit)"
-      },
-      {
-        "title": "Gamesofluck",
-        "artist": "Parcels",
-        "plays": 1,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1d7038fab482890c256b41dfbaa4d40c.jpg",
-        "url": "https://www.last.fm/music/Parcels/Gamesofluck"
       }
     ]
   },
@@ -141,7 +141,7 @@
       "year": 2023,
       "from": "2023-12-01",
       "to": "2023-12-08",
-      "plays": 178,
+      "plays": 179,
       "album": {
         "title": "Welfare Jazz",
         "artist": "Viagra Boys",
@@ -231,29 +231,29 @@
       "year": 2020,
       "from": "2020-12-01",
       "to": "2020-12-08",
-      "plays": 77,
+      "plays": 68,
       "album": {
-        "title": "I Don't Like Shit, I Don't Go Outside: An Album by Earl Sweatshirt",
-        "artist": "Earl Sweatshirt",
-        "plays": 7,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4b8cbaf756fc0cf5e771c06f920c06ff.png",
-        "url": "https://www.last.fm/music/Earl+Sweatshirt/I+Don't+Like+Shit%2C+I+Don't+Go+Outside%3A+An+Album+by+Earl+Sweatshirt"
+        "title": "DISCO4 :: PART I",
+        "artist": "HEALTH",
+        "plays": 5,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5f6f0c9e212ad4d2f5619765ed465874.jpg",
+        "url": "https://www.last.fm/music/HEALTH/DISCO4+%3A%3A+PART+I"
       },
       "artists": [
-        {
-          "name": "Earl Sweatshirt",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Earl+Sweatshirt"
-        },
-        {
-          "name": "Daughters",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Daughters"
-        },
         {
           "name": "HEALTH",
           "plays": 5,
           "url": "https://www.last.fm/music/HEALTH"
+        },
+        {
+          "name": "Daughters",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Daughters"
+        },
+        {
+          "name": "Massive Attack",
+          "plays": 3,
+          "url": "https://www.last.fm/music/Massive+Attack"
         }
       ]
     },
@@ -261,7 +261,7 @@
       "year": 2019,
       "from": "2019-12-01",
       "to": "2019-12-08",
-      "plays": 139,
+      "plays": 140,
       "album": {
         "title": "Turn on the Bright Lights",
         "artist": "Interpol",
@@ -282,7 +282,7 @@
         },
         {
           "name": "Jhameel",
-          "plays": 7,
+          "plays": 8,
           "url": "https://www.last.fm/music/Jhameel"
         }
       ]
@@ -291,7 +291,7 @@
       "year": 2018,
       "from": "2018-12-01",
       "to": "2018-12-08",
-      "plays": 125,
+      "plays": 132,
       "album": {
         "title": "A Brief Inquiry Into Online Relationships",
         "artist": "The 1975",
@@ -351,7 +351,7 @@
       "year": 2016,
       "from": "2016-12-01",
       "to": "2016-12-08",
-      "plays": 15,
+      "plays": 14,
       "album": {
         "title": "Matter",
         "artist": "St. Lucia",
@@ -367,7 +367,7 @@
         },
         {
           "name": "Chance the Rapper",
-          "plays": 3,
+          "plays": 2,
           "url": "https://www.last.fm/music/Chance+the+Rapper"
         },
         {
@@ -381,18 +381,18 @@
       "year": 2015,
       "from": "2015-12-01",
       "to": "2015-12-08",
-      "plays": 305,
+      "plays": 298,
       "album": {
         "title": "VHS",
         "artist": "X Ambassadors",
-        "plays": 16,
+        "plays": 17,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6ae0fa31d156eabc2927bd33376355e1.png",
         "url": "https://www.last.fm/music/X+Ambassadors/VHS"
       },
       "artists": [
         {
           "name": "X Ambassadors",
-          "plays": 17,
+          "plays": 18,
           "url": "https://www.last.fm/music/X+Ambassadors"
         },
         {
@@ -411,7 +411,7 @@
       "year": 2014,
       "from": "2014-12-01",
       "to": "2014-12-08",
-      "plays": 233,
+      "plays": 219,
       "album": {
         "title": "An Awesome Wave",
         "artist": "alt-J",
@@ -426,14 +426,14 @@
           "url": "https://www.last.fm/music/alt-J"
         },
         {
-          "name": "Paper Route",
-          "plays": 16,
-          "url": "https://www.last.fm/music/Paper+Route"
-        },
-        {
           "name": "Coldplay",
           "plays": 10,
           "url": "https://www.last.fm/music/Coldplay"
+        },
+        {
+          "name": "Ingrid Michaelson",
+          "plays": 9,
+          "url": "https://www.last.fm/music/Ingrid+Michaelson"
         }
       ]
     }
