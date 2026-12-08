@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T21:01:40.278Z",
+  "syncedAt": "2026-12-08T00:02:15.304Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67031,
@@ -111,7 +111,7 @@
       "year": 2024,
       "from": "2024-11-30",
       "to": "2024-12-07",
-      "plays": 109,
+      "plays": 107,
       "album": {
         "title": "Imaginal Disk",
         "artist": "Magdalena Bay",
@@ -141,7 +141,7 @@
       "year": 2023,
       "from": "2023-11-30",
       "to": "2023-12-07",
-      "plays": 189,
+      "plays": 180,
       "album": {
         "title": "Welfare Jazz",
         "artist": "Viagra Boys",
@@ -157,7 +157,7 @@
         },
         {
           "name": "Gilla Band",
-          "plays": 24,
+          "plays": 23,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -175,25 +175,25 @@
       "album": {
         "title": "Bewitched!",
         "artist": "DJ Sabrina The Teenage DJ",
-        "plays": 15,
+        "plays": 27,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c8ab8cddd202b812e575d17ae1e7607e.jpg",
         "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ/Bewitched!"
       },
       "artists": [
         {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 22,
+          "plays": 32,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
           "name": "Talk Talk",
-          "plays": 16,
+          "plays": 15,
           "url": "https://www.last.fm/music/Talk+Talk"
         },
         {
-          "name": "Caspian",
-          "plays": 9,
-          "url": "https://www.last.fm/music/Caspian"
+          "name": "Childish Gambino",
+          "plays": 6,
+          "url": "https://www.last.fm/music/Childish+Gambino"
         }
       ]
     },
@@ -201,18 +201,18 @@
       "year": 2021,
       "from": "2021-11-30",
       "to": "2021-12-07",
-      "plays": 125,
+      "plays": 121,
       "album": {
         "title": "Kyra (The Midnight Remix)",
         "artist": "Clubhouse",
-        "plays": 10,
+        "plays": 8,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/89f251c4be22fa210167bf7e7be6d0ae.jpg",
         "url": "https://www.last.fm/music/Clubhouse/Kyra+(The+Midnight+Remix)"
       },
       "artists": [
         {
           "name": "Clubhouse",
-          "plays": 10,
+          "plays": 8,
           "url": "https://www.last.fm/music/Clubhouse"
         },
         {
@@ -221,9 +221,9 @@
           "url": "https://www.last.fm/music/Jefferson+Airplane"
         },
         {
-          "name": "Swans",
+          "name": "The Midnight",
           "plays": 5,
-          "url": "https://www.last.fm/music/Swans"
+          "url": "https://www.last.fm/music/The+Midnight"
         }
       ]
     },
@@ -261,7 +261,7 @@
       "year": 2019,
       "from": "2019-11-30",
       "to": "2019-12-07",
-      "plays": 124,
+      "plays": 139,
       "album": {
         "title": "Turn on the Bright Lights",
         "artist": "Interpol",
@@ -272,7 +272,7 @@
       "artists": [
         {
           "name": "The Weeknd",
-          "plays": 10,
+          "plays": 15,
           "url": "https://www.last.fm/music/The+Weeknd"
         },
         {
@@ -281,9 +281,9 @@
           "url": "https://www.last.fm/music/Interpol"
         },
         {
-          "name": "Alison Wonderland",
-          "plays": 5,
-          "url": "https://www.last.fm/music/Alison+Wonderland"
+          "name": "Jhameel",
+          "plays": 7,
+          "url": "https://www.last.fm/music/Jhameel"
         }
       ]
     },
@@ -291,29 +291,29 @@
       "year": 2018,
       "from": "2018-11-30",
       "to": "2018-12-07",
-      "plays": 113,
+      "plays": 124,
       "album": {
         "title": "A Brief Inquiry Into Online Relationships",
         "artist": "The 1975",
-        "plays": 15,
+        "plays": 16,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7bf3a1eac0326073f56978b7f39021e1.jpg",
         "url": "https://www.last.fm/music/The+1975/A+Brief+Inquiry+Into+Online+Relationships"
       },
       "artists": [
+        {
+          "name": "The 1975",
+          "plays": 17,
+          "url": "https://www.last.fm/music/The+1975"
+        },
         {
           "name": "Earl Sweatshirt",
           "plays": 17,
           "url": "https://www.last.fm/music/Earl+Sweatshirt"
         },
         {
-          "name": "The 1975",
-          "plays": 16,
-          "url": "https://www.last.fm/music/The+1975"
-        },
-        {
-          "name": "Vince Staples",
+          "name": "Radiohead",
           "plays": 12,
-          "url": "https://www.last.fm/music/Vince+Staples"
+          "url": "https://www.last.fm/music/Radiohead"
         }
       ]
     },
@@ -381,29 +381,29 @@
       "year": 2015,
       "from": "2015-11-30",
       "to": "2015-12-07",
-      "plays": 321,
+      "plays": 313,
       "album": {
-        "title": "Bloom and Breathe",
-        "artist": "Gates",
+        "title": "VHS",
+        "artist": "X Ambassadors",
         "plays": 15,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8c2af7c941141f8c17df58d94067904.jpg",
-        "url": "https://www.last.fm/music/Gates/Bloom+and+Breathe"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6ae0fa31d156eabc2927bd33376355e1.png",
+        "url": "https://www.last.fm/music/X+Ambassadors/VHS"
       },
       "artists": [
         {
           "name": "The National",
-          "plays": 34,
+          "plays": 23,
           "url": "https://www.last.fm/music/The+National"
+        },
+        {
+          "name": "X Ambassadors",
+          "plays": 16,
+          "url": "https://www.last.fm/music/X+Ambassadors"
         },
         {
           "name": "Gates",
           "plays": 15,
           "url": "https://www.last.fm/music/Gates"
-        },
-        {
-          "name": "X Ambassadors",
-          "plays": 15,
-          "url": "https://www.last.fm/music/X+Ambassadors"
         }
       ]
     },
@@ -411,7 +411,7 @@
       "year": 2014,
       "from": "2014-11-30",
       "to": "2014-12-07",
-      "plays": 222,
+      "plays": 225,
       "album": {
         "title": "An Awesome Wave",
         "artist": "alt-J",
