@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T20:55:45.627Z",
+  "syncedAt": "2026-12-09T22:39:21.753Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -140,7 +140,7 @@
       "season": "2026-27",
       "phase": "regular",
       "wins": 21,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
       "otLosses": 6,
       "division": {
@@ -148,19 +148,9 @@
         "rank": 1,
         "teams": 8
       },
-      "streak": "W3",
+      "streak": "L1",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-11-18T01:00Z",
-          "home": true,
-          "opponent": "Predators",
-          "us": 7,
-          "them": 3,
-          "result": "W",
-          "extra": null,
-          "postseason": false
-        },
         {
           "date": "2026-11-20T01:00Z",
           "home": false,
@@ -250,13 +240,23 @@
           "result": "W",
           "extra": null,
           "postseason": false
+        },
+        {
+          "date": "2026-12-09T01:00Z",
+          "home": true,
+          "opponent": "Oilers",
+          "us": 1,
+          "them": 5,
+          "result": "L",
+          "extra": null,
+          "postseason": false
         }
       ],
       "next": {
-        "date": "2026-12-09T01:00Z",
+        "date": "2026-12-11T00:00Z",
         "timeKnown": true,
-        "home": true,
-        "opponent": "Edmonton Oilers",
+        "home": false,
+        "opponent": "Columbus Blue Jackets",
         "seasonType": 2,
         "stage": null,
         "note": null
