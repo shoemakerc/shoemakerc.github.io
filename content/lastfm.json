@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T22:46:38.499Z",
+  "syncedAt": "2026-12-10T01:06:37.615Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67035,
@@ -81,7 +81,7 @@
       "year": 2025,
       "from": "2025-12-02",
       "to": "2025-12-09",
-      "plays": 78,
+      "plays": 76,
       "album": {
         "title": "Willoughby Tucker, I'll Always Love You",
         "artist": "Ethel Cain",
@@ -141,28 +141,28 @@
       "year": 2023,
       "from": "2023-12-02",
       "to": "2023-12-09",
-      "plays": 148,
+      "plays": 139,
       "album": {
-        "title": "Cave World",
+        "title": "Welfare Jazz",
         "artist": "Viagra Boys",
-        "plays": 19,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/200a9c16025ea953cd378aeb44b8d6f8.jpg",
-        "url": "https://www.last.fm/music/Viagra+Boys/Cave+World"
+        "plays": 14,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/86aa732914ad4d2a817fee09021fe1a6.jpg",
+        "url": "https://www.last.fm/music/Viagra+Boys/Welfare+Jazz"
       },
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 42,
+          "plays": 30,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
           "name": "Gilla Band",
-          "plays": 18,
+          "plays": 19,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
           "name": "Model/Actriz",
-          "plays": 6,
+          "plays": 7,
           "url": "https://www.last.fm/music/Model%2FActriz"
         }
       ]
@@ -171,7 +171,7 @@
       "year": 2022,
       "from": "2022-12-02",
       "to": "2022-12-09",
-      "plays": 128,
+      "plays": 120,
       "album": {
         "title": "Bewitched!",
         "artist": "DJ Sabrina The Teenage DJ",
@@ -182,7 +182,7 @@
       "artists": [
         {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 46,
+          "plays": 49,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
@@ -201,7 +201,7 @@
       "year": 2021,
       "from": "2021-12-02",
       "to": "2021-12-09",
-      "plays": 140,
+      "plays": 138,
       "album": {
         "title": "Kyra (The Midnight Remix)",
         "artist": "Clubhouse",
@@ -231,7 +231,7 @@
       "year": 2020,
       "from": "2020-12-02",
       "to": "2020-12-09",
-      "plays": 88,
+      "plays": 101,
       "album": {
         "title": "Taiga",
         "artist": "Zola Jesus",
@@ -246,14 +246,14 @@
           "url": "https://www.last.fm/music/Zola+Jesus"
         },
         {
+          "name": "HEALTH",
+          "plays": 6,
+          "url": "https://www.last.fm/music/HEALTH"
+        },
+        {
           "name": "JPEGMAFIA",
           "plays": 4,
           "url": "https://www.last.fm/music/JPEGMAFIA"
-        },
-        {
-          "name": "The 1975",
-          "plays": 4,
-          "url": "https://www.last.fm/music/The+1975"
         }
       ]
     },
@@ -261,7 +261,7 @@
       "year": 2019,
       "from": "2019-12-02",
       "to": "2019-12-09",
-      "plays": 181,
+      "plays": 191,
       "album": {
         "title": "Run",
         "artist": "Alison Wonderland",
@@ -291,7 +291,7 @@
       "year": 2018,
       "from": "2018-12-02",
       "to": "2018-12-09",
-      "plays": 146,
+      "plays": 157,
       "album": {
         "title": "OK Computer",
         "artist": "Radiohead",
@@ -381,7 +381,7 @@
       "year": 2015,
       "from": "2015-12-02",
       "to": "2015-12-09",
-      "plays": 337,
+      "plays": 331,
       "album": {
         "title": "Illinois",
         "artist": "Sufjan Stevens",
@@ -397,7 +397,7 @@
         },
         {
           "name": "X Ambassadors",
-          "plays": 19,
+          "plays": 18,
           "url": "https://www.last.fm/music/X+Ambassadors"
         },
         {
@@ -411,7 +411,7 @@
       "year": 2014,
       "from": "2014-12-02",
       "to": "2014-12-09",
-      "plays": 247,
+      "plays": 246,
       "album": {
         "title": "An Awesome Wave",
         "artist": "alt-J",
