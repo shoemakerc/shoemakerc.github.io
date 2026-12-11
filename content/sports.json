@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T00:28:38.884Z",
+  "syncedAt": "2026-12-11T03:41:48.038Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -140,7 +140,7 @@
       "season": "2026-27",
       "phase": "regular",
       "wins": 21,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
       "otLosses": 6,
       "division": {
@@ -148,7 +148,7 @@
         "rank": 1,
         "teams": 8
       },
-      "streak": "L1",
+      "streak": "L2",
       "clincher": null,
       "recent": [
         {
@@ -383,10 +383,10 @@
         }
       ],
       "next": {
-        "date": "2026-12-11T03:00Z",
+        "date": "2026-12-13T02:00Z",
         "timeKnown": true,
         "home": false,
-        "opponent": "Sacramento Kings",
+        "opponent": "Phoenix Suns",
         "seasonType": 2,
         "stage": null,
         "note": null
