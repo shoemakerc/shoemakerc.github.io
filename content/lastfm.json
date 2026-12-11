@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T00:43:32.290Z",
+  "syncedAt": "2026-12-11T03:51:24.781Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67041,
@@ -111,18 +111,18 @@
       "year": 2024,
       "from": "2024-12-03",
       "to": "2024-12-10",
-      "plays": 51,
+      "plays": 55,
       "album": {
-        "title": "My Star",
-        "artist": "Junior Varsity",
-        "plays": 5,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/366d5d2494561020142f6955be244b71.jpg",
-        "url": "https://www.last.fm/music/Junior+Varsity/My+Star"
+        "title": "The Talkies",
+        "artist": "Gilla Band",
+        "plays": 6,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7f318e2fe0d9248c55c05b0834028f0f.png",
+        "url": "https://www.last.fm/music/Gilla+Band/The+Talkies"
       },
       "artists": [
         {
           "name": "Gilla Band",
-          "plays": 12,
+          "plays": 13,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -141,7 +141,7 @@
       "year": 2023,
       "from": "2023-12-03",
       "to": "2023-12-10",
-      "plays": 138,
+      "plays": 146,
       "album": {
         "title": "Cave World",
         "artist": "Viagra Boys",
@@ -157,7 +157,7 @@
         },
         {
           "name": "Gilla Band",
-          "plays": 16,
+          "plays": 18,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -171,12 +171,12 @@
       "year": 2022,
       "from": "2022-12-03",
       "to": "2022-12-10",
-      "plays": 126,
+      "plays": 127,
       "album": {
         "title": "Bewitched!",
         "artist": "DJ Sabrina The Teenage DJ",
         "plays": 41,
-        "image": null,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c8ab8cddd202b812e575d17ae1e7607e.jpg",
         "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ/Bewitched!"
       },
       "artists": [
@@ -201,7 +201,7 @@
       "year": 2021,
       "from": "2021-12-03",
       "to": "2021-12-10",
-      "plays": 133,
+      "plays": 136,
       "album": {
         "title": "Kyra (The Midnight Remix)",
         "artist": "Clubhouse",
@@ -221,9 +221,9 @@
           "url": "https://www.last.fm/music/Jefferson+Airplane"
         },
         {
-          "name": "Jóhann Jóhannsson",
-          "plays": 4,
-          "url": "https://www.last.fm/music/J%C3%B3hann+J%C3%B3hannsson"
+          "name": "Hector Berlioz",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Hector+Berlioz"
         }
       ]
     },
@@ -231,7 +231,7 @@
       "year": 2020,
       "from": "2020-12-03",
       "to": "2020-12-10",
-      "plays": 101,
+      "plays": 100,
       "album": {
         "title": "Taiga",
         "artist": "Zola Jesus",
@@ -291,7 +291,7 @@
       "year": 2018,
       "from": "2018-12-03",
       "to": "2018-12-10",
-      "plays": 176,
+      "plays": 184,
       "album": {
         "title": "OK Computer",
         "artist": "Radiohead",
@@ -381,28 +381,28 @@
       "year": 2015,
       "from": "2015-12-03",
       "to": "2015-12-10",
-      "plays": 324,
+      "plays": 312,
       "album": {
         "title": "Illinois",
         "artist": "Sufjan Stevens",
-        "plays": 23,
+        "plays": 25,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4884fbb2a3714e42cef5a1782e10c26e.png",
         "url": "https://www.last.fm/music/Sufjan+Stevens/Illinois"
       },
       "artists": [
         {
           "name": "Sufjan Stevens",
-          "plays": 23,
+          "plays": 25,
           "url": "https://www.last.fm/music/Sufjan+Stevens"
         },
         {
           "name": "Shlohmo",
-          "plays": 19,
+          "plays": 22,
           "url": "https://www.last.fm/music/Shlohmo"
         },
         {
           "name": "X Ambassadors",
-          "plays": 18,
+          "plays": 19,
           "url": "https://www.last.fm/music/X+Ambassadors"
         }
       ]
@@ -431,9 +431,9 @@
           "url": "https://www.last.fm/music/Coldplay"
         },
         {
-          "name": "Baths",
+          "name": "Ingrid Michaelson",
           "plays": 8,
-          "url": "https://www.last.fm/music/Baths"
+          "url": "https://www.last.fm/music/Ingrid+Michaelson"
         }
       ]
     }
