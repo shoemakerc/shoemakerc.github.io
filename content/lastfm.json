@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T00:50:52.700Z",
+  "syncedAt": "2026-12-12T03:44:28.573Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67047,
@@ -111,7 +111,7 @@
       "year": 2024,
       "from": "2024-12-04",
       "to": "2024-12-11",
-      "plays": 55,
+      "plays": 56,
       "album": {
         "title": "My Star",
         "artist": "Junior Varsity",
@@ -141,7 +141,7 @@
       "year": 2023,
       "from": "2023-12-04",
       "to": "2023-12-11",
-      "plays": 127,
+      "plays": 120,
       "album": {
         "title": "Cave World",
         "artist": "Viagra Boys",
@@ -152,12 +152,12 @@
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 30,
+          "plays": 21,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
           "name": "Gilla Band",
-          "plays": 16,
+          "plays": 18,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -171,7 +171,7 @@
       "year": 2022,
       "from": "2022-12-04",
       "to": "2022-12-11",
-      "plays": 118,
+      "plays": 119,
       "album": {
         "title": "Bewitched!",
         "artist": "DJ Sabrina The Teenage DJ",
@@ -182,7 +182,7 @@
       "artists": [
         {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 52,
+          "plays": 53,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
@@ -201,7 +201,7 @@
       "year": 2021,
       "from": "2021-12-04",
       "to": "2021-12-11",
-      "plays": 140,
+      "plays": 122,
       "album": {
         "title": "Surrealistic Pillow",
         "artist": "Jefferson Airplane",
@@ -231,11 +231,11 @@
       "year": 2020,
       "from": "2020-12-04",
       "to": "2020-12-11",
-      "plays": 141,
+      "plays": 142,
       "album": {
         "title": "Future Politics",
         "artist": "Austra",
-        "plays": 11,
+        "plays": 12,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/99f8b0398a83903c7bf2a6a05b5f46ce.jpg",
         "url": "https://www.last.fm/music/Austra/Future+Politics"
       },
@@ -252,7 +252,7 @@
         },
         {
           "name": "Austra",
-          "plays": 11,
+          "plays": 12,
           "url": "https://www.last.fm/music/Austra"
         }
       ]
@@ -261,7 +261,7 @@
       "year": 2019,
       "from": "2019-12-04",
       "to": "2019-12-11",
-      "plays": 204,
+      "plays": 208,
       "album": {
         "title": "Run",
         "artist": "Alison Wonderland",
@@ -326,7 +326,7 @@
         "title": "Eingya",
         "artist": "Helios",
         "plays": 2,
-        "image": null,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ef5ea289642f45939fbd09fe2f3ed0af.png",
         "url": "https://www.last.fm/music/Helios/Eingya"
       },
       "artists": [
