@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T00:41:43.351Z",
+  "syncedAt": "2026-12-12T23:16:06.189Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -253,10 +253,10 @@
         }
       ],
       "next": {
-        "date": "2026-12-12T20:30Z",
+        "date": "2026-12-16T01:00Z",
         "timeKnown": true,
         "home": true,
-        "opponent": "Winnipeg Jets",
+        "opponent": "Toronto Maple Leafs",
         "seasonType": 2,
         "stage": null,
         "note": null
