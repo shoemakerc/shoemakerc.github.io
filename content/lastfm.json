@@ -1,23 +1,23 @@
 {
-  "syncedAt": "2026-12-11T03:51:24.781Z",
+  "syncedAt": "2026-12-12T00:50:52.700Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67041,
+  "totalPlays": 67047,
   "lastTrack": {
-    "name": "Song For The Messenger",
-    "artist": "Chanel Beads",
-    "album": "Your Day Will Come",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a2bef1d917616ae964a60d6053febcf5.jpg",
-    "url": "https://www.last.fm/music/Chanel+Beads/_/Song+For+The+Messenger",
-    "playedAt": 1796884845000
+    "name": "For the Kill",
+    "artist": "Life On Venus",
+    "album": "Odes to the Void",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/da684550227bd5d1da8b1225bf9f3299.jpg",
+    "url": "https://www.last.fm/music/Life+On+Venus/_/For+the+Kill",
+    "playedAt": 1796975573000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
-    "to": "2026-12-10",
-    "plays": 67,
-    "artistCount": 50,
+    "to": "2026-12-11",
+    "plays": 73,
+    "artistCount": 56,
     "artists": [
       {
         "name": "Gilla Band",
@@ -79,20 +79,20 @@
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-12-03",
-      "to": "2025-12-10",
-      "plays": 77,
+      "from": "2025-12-04",
+      "to": "2025-12-11",
+      "plays": 64,
       "album": {
         "title": "Willoughby Tucker, I'll Always Love You",
         "artist": "Ethel Cain",
-        "plays": 15,
+        "plays": 10,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a02b5b92c1e0720cd82671d9504775a0.jpg",
         "url": "https://www.last.fm/music/Ethel+Cain/Willoughby+Tucker%2C+I'll+Always+Love+You"
       },
       "artists": [
         {
           "name": "Ethel Cain",
-          "plays": 17,
+          "plays": 10,
           "url": "https://www.last.fm/music/Ethel+Cain"
         },
         {
@@ -101,77 +101,77 @@
           "url": "https://www.last.fm/music/Melody's+Echo+Chamber"
         },
         {
-          "name": "Pinkshinyultrablast",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Pinkshinyultrablast"
+          "name": "Viagra Boys",
+          "plays": 2,
+          "url": "https://www.last.fm/music/Viagra+Boys"
         }
       ]
     },
     {
       "year": 2024,
-      "from": "2024-12-03",
-      "to": "2024-12-10",
+      "from": "2024-12-04",
+      "to": "2024-12-11",
       "plays": 55,
       "album": {
-        "title": "The Talkies",
-        "artist": "Gilla Band",
+        "title": "My Star",
+        "artist": "Junior Varsity",
         "plays": 6,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7f318e2fe0d9248c55c05b0834028f0f.png",
-        "url": "https://www.last.fm/music/Gilla+Band/The+Talkies"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/366d5d2494561020142f6955be244b71.jpg",
+        "url": "https://www.last.fm/music/Junior+Varsity/My+Star"
       },
       "artists": [
         {
           "name": "Gilla Band",
-          "plays": 13,
+          "plays": 8,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
           "name": "Junior Varsity",
-          "plays": 5,
+          "plays": 6,
           "url": "https://www.last.fm/music/Junior+Varsity"
         },
         {
-          "name": "This Mortal Coil",
+          "name": "Magdalena Bay",
           "plays": 3,
-          "url": "https://www.last.fm/music/This+Mortal+Coil"
+          "url": "https://www.last.fm/music/Magdalena+Bay"
         }
       ]
     },
     {
       "year": 2023,
-      "from": "2023-12-03",
-      "to": "2023-12-10",
-      "plays": 146,
+      "from": "2023-12-04",
+      "to": "2023-12-11",
+      "plays": 127,
       "album": {
         "title": "Cave World",
         "artist": "Viagra Boys",
-        "plays": 16,
+        "plays": 13,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/200a9c16025ea953cd378aeb44b8d6f8.jpg",
         "url": "https://www.last.fm/music/Viagra+Boys/Cave+World"
       },
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 34,
+          "plays": 30,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
           "name": "Gilla Band",
-          "plays": 18,
+          "plays": 16,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
-          "name": "Baby Queen",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Baby+Queen"
+          "name": "Model/Actriz",
+          "plays": 6,
+          "url": "https://www.last.fm/music/Model%2FActriz"
         }
       ]
     },
     {
       "year": 2022,
-      "from": "2022-12-03",
-      "to": "2022-12-10",
-      "plays": 127,
+      "from": "2022-12-04",
+      "to": "2022-12-11",
+      "plays": 118,
       "album": {
         "title": "Bewitched!",
         "artist": "DJ Sabrina The Teenage DJ",
@@ -186,35 +186,30 @@
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
-          "name": "Talk Talk",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Talk+Talk"
+          "name": "The Avalanches",
+          "plays": 11,
+          "url": "https://www.last.fm/music/The+Avalanches"
         },
         {
-          "name": "Young Fathers",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Young+Fathers"
+          "name": "Talk Talk",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Talk+Talk"
         }
       ]
     },
     {
       "year": 2021,
-      "from": "2021-12-03",
-      "to": "2021-12-10",
-      "plays": 136,
+      "from": "2021-12-04",
+      "to": "2021-12-11",
+      "plays": 140,
       "album": {
-        "title": "Kyra (The Midnight Remix)",
-        "artist": "Clubhouse",
+        "title": "Surrealistic Pillow",
+        "artist": "Jefferson Airplane",
         "plays": 6,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/89f251c4be22fa210167bf7e7be6d0ae.jpg",
-        "url": "https://www.last.fm/music/Clubhouse/Kyra+(The+Midnight+Remix)"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f886c717c0ab02a638e480a0ff104b74.jpg",
+        "url": "https://www.last.fm/music/Jefferson+Airplane/Surrealistic+Pillow"
       },
       "artists": [
-        {
-          "name": "Clubhouse",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Clubhouse"
-        },
         {
           "name": "Jefferson Airplane",
           "plays": 6,
@@ -224,74 +219,79 @@
           "name": "Hector Berlioz",
           "plays": 5,
           "url": "https://www.last.fm/music/Hector+Berlioz"
+        },
+        {
+          "name": "Clubhouse",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Clubhouse"
         }
       ]
     },
     {
       "year": 2020,
-      "from": "2020-12-03",
-      "to": "2020-12-10",
-      "plays": 100,
+      "from": "2020-12-04",
+      "to": "2020-12-11",
+      "plays": 141,
       "album": {
-        "title": "Taiga",
-        "artist": "Zola Jesus",
+        "title": "Future Politics",
+        "artist": "Austra",
         "plays": 11,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/905d35f6cbde5aafce43b8d6873cc6e2.png",
-        "url": "https://www.last.fm/music/Zola+Jesus/Taiga"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/99f8b0398a83903c7bf2a6a05b5f46ce.jpg",
+        "url": "https://www.last.fm/music/Austra/Future+Politics"
       },
       "artists": [
         {
           "name": "Zola Jesus",
-          "plays": 22,
+          "plays": 33,
           "url": "https://www.last.fm/music/Zola+Jesus"
         },
         {
-          "name": "No Rome",
-          "plays": 8,
-          "url": "https://www.last.fm/music/No+Rome"
+          "name": "Tom Waits",
+          "plays": 13,
+          "url": "https://www.last.fm/music/Tom+Waits"
         },
         {
-          "name": "HEALTH",
-          "plays": 7,
-          "url": "https://www.last.fm/music/HEALTH"
+          "name": "Austra",
+          "plays": 11,
+          "url": "https://www.last.fm/music/Austra"
         }
       ]
     },
     {
       "year": 2019,
-      "from": "2019-12-03",
-      "to": "2019-12-10",
-      "plays": 202,
+      "from": "2019-12-04",
+      "to": "2019-12-11",
+      "plays": 204,
       "album": {
         "title": "Run",
         "artist": "Alison Wonderland",
-        "plays": 21,
+        "plays": 24,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0a8ac3bf89cd4a02caf079d383d277ff.png",
         "url": "https://www.last.fm/music/Alison+Wonderland/Run"
       },
       "artists": [
         {
           "name": "Alison Wonderland",
-          "plays": 26,
+          "plays": 29,
           "url": "https://www.last.fm/music/Alison+Wonderland"
         },
         {
           "name": "The Weeknd",
-          "plays": 17,
+          "plays": 12,
           "url": "https://www.last.fm/music/The+Weeknd"
         },
         {
           "name": "Jhameel",
-          "plays": 9,
+          "plays": 11,
           "url": "https://www.last.fm/music/Jhameel"
         }
       ]
     },
     {
       "year": 2018,
-      "from": "2018-12-03",
-      "to": "2018-12-10",
-      "plays": 184,
+      "from": "2018-12-04",
+      "to": "2018-12-11",
+      "plays": 166,
       "album": {
         "title": "OK Computer",
         "artist": "Radiohead",
@@ -311,25 +311,30 @@
           "url": "https://www.last.fm/music/Kendrick+Lamar"
         },
         {
-          "name": "Anderson .Paak",
+          "name": "The Black Keys",
           "plays": 12,
-          "url": "https://www.last.fm/music/Anderson+.Paak"
+          "url": "https://www.last.fm/music/The+Black+Keys"
         }
       ]
     },
     {
       "year": 2017,
-      "from": "2017-12-03",
-      "to": "2017-12-10",
-      "plays": 13,
+      "from": "2017-12-04",
+      "to": "2017-12-11",
+      "plays": 19,
       "album": {
-        "title": "Do Not Revenge",
-        "artist": "Dan Black",
+        "title": "Eingya",
+        "artist": "Helios",
         "plays": 2,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fcdf762fd2a8ec74f05738e52c8cbabb.jpg",
-        "url": "https://www.last.fm/music/Dan+Black/Do+Not+Revenge"
+        "image": null,
+        "url": "https://www.last.fm/music/Helios/Eingya"
       },
       "artists": [
+        {
+          "name": "Helios",
+          "plays": 2,
+          "url": "https://www.last.fm/music/Helios"
+        },
         {
           "name": "Dan Black",
           "plays": 2,
@@ -339,19 +344,14 @@
           "name": "Glass Animals",
           "plays": 2,
           "url": "https://www.last.fm/music/Glass+Animals"
-        },
-        {
-          "name": "Electric Guest",
-          "plays": 1,
-          "url": "https://www.last.fm/music/Electric+Guest"
         }
       ]
     },
     {
       "year": 2016,
-      "from": "2016-12-03",
-      "to": "2016-12-10",
-      "plays": 29,
+      "from": "2016-12-04",
+      "to": "2016-12-11",
+      "plays": 37,
       "album": {
         "title": "Matter",
         "artist": "St. Lucia",
@@ -366,22 +366,22 @@
           "url": "https://www.last.fm/music/St.+Lucia"
         },
         {
+          "name": "OneRepublic",
+          "plays": 2,
+          "url": "https://www.last.fm/music/OneRepublic"
+        },
+        {
           "name": "Bruno Mars",
           "plays": 2,
           "url": "https://www.last.fm/music/Bruno+Mars"
-        },
-        {
-          "name": "MUNA",
-          "plays": 2,
-          "url": "https://www.last.fm/music/MUNA"
         }
       ]
     },
     {
       "year": 2015,
-      "from": "2015-12-03",
-      "to": "2015-12-10",
-      "plays": 312,
+      "from": "2015-12-04",
+      "to": "2015-12-11",
+      "plays": 308,
       "album": {
         "title": "Illinois",
         "artist": "Sufjan Stevens",
@@ -397,21 +397,21 @@
         },
         {
           "name": "Shlohmo",
-          "plays": 22,
+          "plays": 23,
           "url": "https://www.last.fm/music/Shlohmo"
         },
         {
           "name": "X Ambassadors",
-          "plays": 19,
+          "plays": 18,
           "url": "https://www.last.fm/music/X+Ambassadors"
         }
       ]
     },
     {
       "year": 2014,
-      "from": "2014-12-03",
-      "to": "2014-12-10",
-      "plays": 276,
+      "from": "2014-12-04",
+      "to": "2014-12-11",
+      "plays": 278,
       "album": {
         "title": "An Awesome Wave",
         "artist": "alt-J",
@@ -432,7 +432,7 @@
         },
         {
           "name": "Ingrid Michaelson",
-          "plays": 8,
+          "plays": 9,
           "url": "https://www.last.fm/music/Ingrid+Michaelson"
         }
       ]
