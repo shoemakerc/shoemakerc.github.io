@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-13T02:09:07.811Z",
+  "syncedAt": "2026-12-13T22:58:56.343Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -269,7 +269,7 @@
       "url": "https://www.espn.com/nba/team/_/name/min/minnesota-timberwolves",
       "season": "2026-27",
       "phase": "regular",
-      "wins": 18,
+      "wins": 19,
       "losses": 7,
       "ties": 0,
       "otLosses": 0,
@@ -278,19 +278,9 @@
         "rank": 1,
         "teams": 5
       },
-      "streak": "L1",
+      "streak": "W1",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-11-20T01:00Z",
-          "home": true,
-          "opponent": "Knicks",
-          "us": 99,
-          "them": 102,
-          "result": "L",
-          "extra": null,
-          "postseason": false
-        },
         {
           "date": "2026-11-22T01:00Z",
           "home": true,
@@ -380,6 +370,16 @@
           "result": "L",
           "extra": null,
           "postseason": false
+        },
+        {
+          "date": "2026-12-13T02:00Z",
+          "home": false,
+          "opponent": "Suns",
+          "us": 131,
+          "them": 119,
+          "result": "W",
+          "extra": null,
+          "postseason": false
         }
       ],
       "next": {
@@ -405,7 +405,7 @@
       "otLosses": 0,
       "division": {
         "name": "NFC North",
-        "rank": 2,
+        "rank": 3,
         "teams": 4
       },
       "streak": "W3",
