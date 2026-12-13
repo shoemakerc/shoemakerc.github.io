@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T23:23:38.756Z",
+  "syncedAt": "2026-12-13T02:19:26.862Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67071,
@@ -111,7 +111,7 @@
       "year": 2024,
       "from": "2024-12-05",
       "to": "2024-12-12",
-      "plays": 56,
+      "plays": 60,
       "album": {
         "title": "My Star",
         "artist": "Junior Varsity",
@@ -131,9 +131,9 @@
           "url": "https://www.last.fm/music/Junior+Varsity"
         },
         {
-          "name": "Magdalena Bay",
+          "name": "Folly Group",
           "plays": 3,
-          "url": "https://www.last.fm/music/Magdalena+Bay"
+          "url": "https://www.last.fm/music/Folly+Group"
         }
       ]
     },
@@ -171,7 +171,7 @@
       "year": 2022,
       "from": "2022-12-05",
       "to": "2022-12-12",
-      "plays": 104,
+      "plays": 111,
       "album": {
         "title": "Bewitched!",
         "artist": "DJ Sabrina The Teenage DJ",
@@ -191,9 +191,9 @@
           "url": "https://www.last.fm/music/The+Avalanches"
         },
         {
-          "name": "Young Fathers",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Young+Fathers"
+          "name": "Porter Robinson",
+          "plays": 7,
+          "url": "https://www.last.fm/music/Porter+Robinson"
         }
       ]
     },
@@ -261,18 +261,18 @@
       "year": 2019,
       "from": "2019-12-05",
       "to": "2019-12-12",
-      "plays": 185,
+      "plays": 192,
       "album": {
         "title": "Run",
         "artist": "Alison Wonderland",
-        "plays": 24,
+        "plays": 25,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0a8ac3bf89cd4a02caf079d383d277ff.png",
         "url": "https://www.last.fm/music/Alison+Wonderland/Run"
       },
       "artists": [
         {
           "name": "Alison Wonderland",
-          "plays": 29,
+          "plays": 30,
           "url": "https://www.last.fm/music/Alison+Wonderland"
         },
         {
@@ -381,7 +381,7 @@
       "year": 2015,
       "from": "2015-12-05",
       "to": "2015-12-12",
-      "plays": 256,
+      "plays": 269,
       "album": {
         "title": "Illinois",
         "artist": "Sufjan Stevens",
@@ -411,7 +411,7 @@
       "year": 2014,
       "from": "2014-12-05",
       "to": "2014-12-12",
-      "plays": 272,
+      "plays": 282,
       "album": {
         "title": "An Awesome Wave",
         "artist": "alt-J",
