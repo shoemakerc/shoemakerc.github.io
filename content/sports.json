@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T23:16:06.189Z",
+  "syncedAt": "2026-12-13T02:09:07.811Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -139,7 +139,7 @@
       "url": "https://www.espn.com/nhl/team/_/name/min/minnesota-wild",
       "season": "2026-27",
       "phase": "regular",
-      "wins": 21,
+      "wins": 22,
       "losses": 7,
       "ties": 0,
       "otLosses": 6,
@@ -148,19 +148,9 @@
         "rank": 1,
         "teams": 8
       },
-      "streak": "L2",
+      "streak": "W1",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-11-22T03:00Z",
-          "home": false,
-          "opponent": "Canucks",
-          "us": 3,
-          "them": 4,
-          "result": "OTL",
-          "extra": "SO",
-          "postseason": false
-        },
         {
           "date": "2026-11-24T03:00Z",
           "home": false,
@@ -248,6 +238,16 @@
           "us": 4,
           "them": 7,
           "result": "L",
+          "extra": null,
+          "postseason": false
+        },
+        {
+          "date": "2026-12-12T20:30Z",
+          "home": true,
+          "opponent": "Jets",
+          "us": 3,
+          "them": 1,
+          "result": "W",
           "extra": null,
           "postseason": false
         }
@@ -383,10 +383,10 @@
         }
       ],
       "next": {
-        "date": "2026-12-13T02:00Z",
+        "date": "2026-12-15T02:00Z",
         "timeKnown": true,
         "home": false,
-        "opponent": "Phoenix Suns",
+        "opponent": "Utah Jazz",
         "seasonType": 2,
         "stage": null,
         "note": null
