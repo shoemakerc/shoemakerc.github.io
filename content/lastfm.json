@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-13T23:10:35.305Z",
+  "syncedAt": "2026-12-14T02:11:14.354Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67074,
@@ -81,7 +81,7 @@
       "year": 2025,
       "from": "2025-12-06",
       "to": "2025-12-13",
-      "plays": 33,
+      "plays": 19,
       "album": {
         "title": "Melody's Echo Chamber",
         "artist": "Melody's Echo Chamber",
@@ -141,7 +141,7 @@
       "year": 2023,
       "from": "2023-12-06",
       "to": "2023-12-13",
-      "plays": 121,
+      "plays": 120,
       "album": {
         "title": "Cave World",
         "artist": "Viagra Boys",
@@ -157,7 +157,7 @@
         },
         {
           "name": "Gilla Band",
-          "plays": 15,
+          "plays": 14,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -171,18 +171,18 @@
       "year": 2022,
       "from": "2022-12-06",
       "to": "2022-12-13",
-      "plays": 113,
+      "plays": 97,
       "album": {
         "title": "Bewitched!",
         "artist": "DJ Sabrina The Teenage DJ",
-        "plays": 34,
-        "image": null,
+        "plays": 31,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c8ab8cddd202b812e575d17ae1e7607e.jpg",
         "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ/Bewitched!"
       },
       "artists": [
         {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 52,
+          "plays": 46,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
@@ -201,7 +201,7 @@
       "year": 2021,
       "from": "2021-12-06",
       "to": "2021-12-13",
-      "plays": 92,
+      "plays": 82,
       "album": {
         "title": "Lang Lang - Live at Carnegie Hall",
         "artist": "Tan Dun",
@@ -231,18 +231,18 @@
       "year": 2020,
       "from": "2020-12-06",
       "to": "2020-12-13",
-      "plays": 203,
+      "plays": 206,
       "album": {
-        "title": "Disappear Here",
-        "artist": "Bad Suns",
+        "title": "Okovi",
+        "artist": "Zola Jesus",
         "plays": 13,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/93868eee4593950b44f2f70c31dd9982.png",
-        "url": "https://www.last.fm/music/Bad+Suns/Disappear+Here"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/151eaf9d3455577fc8c33ebb88233acb.jpg",
+        "url": "https://www.last.fm/music/Zola+Jesus/Okovi"
       },
       "artists": [
         {
           "name": "Zola Jesus",
-          "plays": 34,
+          "plays": 35,
           "url": "https://www.last.fm/music/Zola+Jesus"
         },
         {
@@ -261,18 +261,18 @@
       "year": 2019,
       "from": "2019-12-06",
       "to": "2019-12-13",
-      "plays": 189,
+      "plays": 194,
       "album": {
         "title": "Run",
         "artist": "Alison Wonderland",
-        "plays": 23,
+        "plays": 22,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0a8ac3bf89cd4a02caf079d383d277ff.png",
         "url": "https://www.last.fm/music/Alison+Wonderland/Run"
       },
       "artists": [
         {
           "name": "Alison Wonderland",
-          "plays": 28,
+          "plays": 27,
           "url": "https://www.last.fm/music/Alison+Wonderland"
         },
         {
@@ -281,9 +281,9 @@
           "url": "https://www.last.fm/music/Machine+Gun+Kelly"
         },
         {
-          "name": "The Weeknd",
-          "plays": 10,
-          "url": "https://www.last.fm/music/The+Weeknd"
+          "name": "Jhameel",
+          "plays": 12,
+          "url": "https://www.last.fm/music/Jhameel"
         }
       ]
     },
@@ -291,7 +291,7 @@
       "year": 2018,
       "from": "2018-12-06",
       "to": "2018-12-13",
-      "plays": 205,
+      "plays": 208,
       "album": {
         "title": "Moving Away",
         "artist": "Gleemer",
@@ -381,7 +381,7 @@
       "year": 2015,
       "from": "2015-12-06",
       "to": "2015-12-13",
-      "plays": 260,
+      "plays": 248,
       "album": {
         "title": "Illinois",
         "artist": "Sufjan Stevens",
@@ -402,7 +402,7 @@
         },
         {
           "name": "Grimes",
-          "plays": 17,
+          "plays": 19,
           "url": "https://www.last.fm/music/Grimes"
         }
       ]
@@ -411,20 +411,15 @@
       "year": 2014,
       "from": "2014-12-06",
       "to": "2014-12-13",
-      "plays": 268,
+      "plays": 254,
       "album": {
-        "title": "An Awesome Wave",
-        "artist": "alt-J",
-        "plays": 16,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a701bd388c95415ac140405686cdd0af.png",
-        "url": "https://www.last.fm/music/alt-J/An+Awesome+Wave"
+        "title": "The Reason EP",
+        "artist": "X Ambassadors",
+        "plays": 9,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7b7ad45992894c8ccc9892b5148fd329.jpg",
+        "url": "https://www.last.fm/music/X+Ambassadors/The+Reason+EP"
       },
       "artists": [
-        {
-          "name": "alt-J",
-          "plays": 16,
-          "url": "https://www.last.fm/music/alt-J"
-        },
         {
           "name": "X Ambassadors",
           "plays": 9,
@@ -434,6 +429,11 @@
           "name": "Akw",
           "plays": 8,
           "url": "https://www.last.fm/music/Akw"
+        },
+        {
+          "name": "Austra",
+          "plays": 7,
+          "url": "https://www.last.fm/music/Austra"
         }
       ]
     }
