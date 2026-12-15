@@ -1,33 +1,38 @@
 {
-  "syncedAt": "2026-12-15T04:04:28.724Z",
+  "syncedAt": "2026-12-15T07:56:52.430Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67079,
+  "totalPlays": 67102,
   "lastTrack": {
-    "name": "Floating",
-    "artist": "Klur",
-    "album": "Floating",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6f7f2ebdaf00755ee0e4c2c1c0922d70.jpg",
-    "url": "https://www.last.fm/music/Klur/_/Floating",
-    "playedAt": 1797233214000
+    "name": "Petals",
+    "artist": "Mark William Lewis",
+    "album": "Petals",
+    "image": null,
+    "url": "https://www.last.fm/music/Mark+William+Lewis/_/Petals",
+    "playedAt": 1797320271000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
     "to": "2026-12-14",
-    "plays": 105,
-    "artistCount": 70,
+    "plays": 128,
+    "artistCount": 79,
     "artists": [
+      {
+        "name": "Mark William Lewis",
+        "plays": 6,
+        "url": "https://www.last.fm/music/Mark+William+Lewis"
+      },
       {
         "name": "Gilla Band",
         "plays": 6,
         "url": "https://www.last.fm/music/Gilla+Band"
       },
       {
-        "name": "Mark William Lewis",
+        "name": "SOFY",
         "plays": 5,
-        "url": "https://www.last.fm/music/Mark+William+Lewis"
+        "url": "https://www.last.fm/music/SOFY"
       },
       {
         "name": "SG Lewis",
@@ -38,14 +43,16 @@
         "name": "Barry Can't Swim",
         "plays": 5,
         "url": "https://www.last.fm/music/Barry+Can't+Swim"
-      },
-      {
-        "name": "Chanel Beads",
-        "plays": 4,
-        "url": "https://www.last.fm/music/Chanel+Beads"
       }
     ],
     "albums": [
+      {
+        "title": "How To Perform Magic",
+        "artist": "SOFY",
+        "plays": 5,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cda97bd299e7ff73611fa37ad9aa3b.jpg",
+        "url": "https://www.last.fm/music/SOFY/How+To+Perform+Magic"
+      },
       {
         "title": "Pugnello",
         "artist": "Gilla Band",
@@ -54,25 +61,18 @@
         "url": "https://www.last.fm/music/Gilla+Band/Pugnello"
       },
       {
+        "title": "Rest Here",
+        "artist": "Car Culture",
+        "plays": 4,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c541d36a2fcc229e4c6b3a7224740ae0.jpg",
+        "url": "https://www.last.fm/music/Car+Culture/Rest+Here"
+      },
+      {
         "title": "mark william lewis",
         "artist": "Mark William Lewis",
         "plays": 4,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/64b1120b1eee7adec8197cd157ffdef2.png",
         "url": "https://www.last.fm/music/Mark+William+Lewis/mark+william+lewis"
-      },
-      {
-        "title": "times",
-        "artist": "SG Lewis",
-        "plays": 3,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/96e71595a5af425183e5cd5ab32f414f.jpg",
-        "url": "https://www.last.fm/music/SG+Lewis/times"
-      },
-      {
-        "title": "Rest Here",
-        "artist": "Car Culture",
-        "plays": 3,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c541d36a2fcc229e4c6b3a7224740ae0.jpg",
-        "url": "https://www.last.fm/music/Car+Culture/Rest+Here"
       }
     ]
   },
@@ -111,18 +111,18 @@
       "year": 2024,
       "from": "2024-12-07",
       "to": "2024-12-14",
-      "plays": 74,
+      "plays": 78,
       "album": {
         "title": "My Star",
         "artist": "Junior Varsity",
         "plays": 5,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/366d5d2494561020142f6955be244b71.jpg",
+        "image": null,
         "url": "https://www.last.fm/music/Junior+Varsity/My+Star"
       },
       "artists": [
         {
           "name": "Gilla Band",
-          "plays": 8,
+          "plays": 7,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -141,29 +141,29 @@
       "year": 2023,
       "from": "2023-12-07",
       "to": "2023-12-14",
-      "plays": 118,
+      "plays": 95,
       "album": {
         "title": "Cave World",
         "artist": "Viagra Boys",
-        "plays": 12,
+        "plays": 11,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/200a9c16025ea953cd378aeb44b8d6f8.jpg",
         "url": "https://www.last.fm/music/Viagra+Boys/Cave+World"
       },
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 20,
+          "plays": 19,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
           "name": "Gilla Band",
-          "plays": 14,
+          "plays": 12,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
-          "name": "Model/Actriz",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Model%2FActriz"
+          "name": "The 1975",
+          "plays": 6,
+          "url": "https://www.last.fm/music/The+1975"
         }
       ]
     },
@@ -171,7 +171,7 @@
       "year": 2022,
       "from": "2022-12-07",
       "to": "2022-12-14",
-      "plays": 90,
+      "plays": 80,
       "album": {
         "title": "Bewitched!",
         "artist": "DJ Sabrina The Teenage DJ",
@@ -201,7 +201,7 @@
       "year": 2021,
       "from": "2021-12-07",
       "to": "2021-12-14",
-      "plays": 91,
+      "plays": 109,
       "album": {
         "title": "Lang Lang - Live at Carnegie Hall",
         "artist": "Tan Dun",
@@ -231,7 +231,7 @@
       "year": 2020,
       "from": "2020-12-07",
       "to": "2020-12-14",
-      "plays": 264,
+      "plays": 265,
       "album": {
         "title": "Whiplash (Original Motion Picture Soundtrack)",
         "artist": "Justin Hurwitz",
@@ -261,11 +261,11 @@
       "year": 2019,
       "from": "2019-12-07",
       "to": "2019-12-14",
-      "plays": 186,
+      "plays": 180,
       "album": {
         "title": "Hotel Diablo",
         "artist": "Machine Gun Kelly",
-        "plays": 22,
+        "plays": 20,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/55efc964d9224edc1f38c3eced50db80.jpg",
         "url": "https://www.last.fm/music/Machine+Gun+Kelly/Hotel+Diablo"
       },
@@ -277,7 +277,7 @@
         },
         {
           "name": "Machine Gun Kelly",
-          "plays": 22,
+          "plays": 20,
           "url": "https://www.last.fm/music/Machine+Gun+Kelly"
         },
         {
@@ -291,7 +291,7 @@
       "year": 2018,
       "from": "2018-12-07",
       "to": "2018-12-14",
-      "plays": 188,
+      "plays": 185,
       "album": {
         "title": "Moving Away",
         "artist": "Gleemer",
@@ -321,7 +321,7 @@
       "year": 2017,
       "from": "2017-12-07",
       "to": "2017-12-14",
-      "plays": 10,
+      "plays": 9,
       "album": {
         "title": "BOOGIE",
         "artist": "BROCKHAMPTON",
@@ -381,7 +381,7 @@
       "year": 2015,
       "from": "2015-12-07",
       "to": "2015-12-14",
-      "plays": 273,
+      "plays": 274,
       "album": {
         "title": "Illinois",
         "artist": "Sufjan Stevens",
@@ -411,7 +411,7 @@
       "year": 2014,
       "from": "2014-12-07",
       "to": "2014-12-14",
-      "plays": 251,
+      "plays": 242,
       "album": {
         "title": "The Reason EP",
         "artist": "X Ambassadors",
