@@ -1,27 +1,27 @@
 {
-  "syncedAt": "2026-12-16T04:51:51.817Z",
+  "syncedAt": "2026-12-16T18:24:12.428Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67108,
+  "totalPlays": 67115,
   "lastTrack": {
-    "name": "I'm Still Here (Jim's Theme) - From \"Treasure Planet\"/Soundtrack Version",
-    "artist": "John Rzeznik",
-    "album": "Treasure Planet",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/87b5b47308944fee8cb0a6dd6bda682d.png",
-    "url": "https://www.last.fm/music/John+Rzeznik/_/I%27m+Still+Here+(Jim%27s+Theme)+-+From+%22Treasure+Planet%22%2FSoundtrack+Version",
-    "playedAt": 1797396336000
+    "name": "50/50",
+    "artist": "SOFY",
+    "album": "How To Perform Magic",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cda97bd299e7ff73611fa37ad9aa3b.jpg",
+    "url": "https://www.last.fm/music/SOFY/_/50%2F50",
+    "playedAt": 1797405660000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
-    "to": "2026-12-15",
-    "plays": 134,
-    "artistCount": 81,
+    "to": "2026-12-16",
+    "plays": 141,
+    "artistCount": 84,
     "artists": [
       {
         "name": "SOFY",
-        "plays": 7,
+        "plays": 10,
         "url": "https://www.last.fm/music/SOFY"
       },
       {
@@ -49,7 +49,7 @@
       {
         "title": "How To Perform Magic",
         "artist": "SOFY",
-        "plays": 7,
+        "plays": 10,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cda97bd299e7ff73611fa37ad9aa3b.jpg",
         "url": "https://www.last.fm/music/SOFY/How+To+Perform+Magic"
       },
@@ -79,20 +79,20 @@
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-12-08",
-      "to": "2025-12-15",
-      "plays": 18,
+      "from": "2025-12-09",
+      "to": "2025-12-16",
+      "plays": 19,
       "album": {
         "title": "They Will Leave Us With Nothing",
         "artist": "Soft Blue Shimmer",
-        "plays": 8,
+        "plays": 9,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/86f1a60c0fb33c48e1cc19b632ce68c7.jpg",
         "url": "https://www.last.fm/music/Soft+Blue+Shimmer/They+Will+Leave+Us+With+Nothing"
       },
       "artists": [
         {
           "name": "Soft Blue Shimmer",
-          "plays": 8,
+          "plays": 9,
           "url": "https://www.last.fm/music/Soft+Blue+Shimmer"
         },
         {
@@ -109,15 +109,15 @@
     },
     {
       "year": 2024,
-      "from": "2024-12-08",
-      "to": "2024-12-15",
-      "plays": 81,
+      "from": "2024-12-09",
+      "to": "2024-12-16",
+      "plays": 79,
       "album": {
-        "title": "My Star",
-        "artist": "Junior Varsity",
+        "title": "Most Normal",
+        "artist": "Gilla Band",
         "plays": 5,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/366d5d2494561020142f6955be244b71.jpg",
-        "url": "https://www.last.fm/music/Junior+Varsity/My+Star"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/537a15c77e18305188c58e58b9efd992.jpg",
+        "url": "https://www.last.fm/music/Gilla+Band/Most+Normal"
       },
       "artists": [
         {
@@ -126,22 +126,22 @@
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
-          "name": "Junior Varsity",
-          "plays": 5,
-          "url": "https://www.last.fm/music/Junior+Varsity"
+          "name": "Snõõper",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Sn%C3%B5%C3%B5per"
         },
         {
-          "name": "Viagra Boys",
+          "name": "Junior Varsity",
           "plays": 4,
-          "url": "https://www.last.fm/music/Viagra+Boys"
+          "url": "https://www.last.fm/music/Junior+Varsity"
         }
       ]
     },
     {
       "year": 2023,
-      "from": "2023-12-08",
-      "to": "2023-12-15",
-      "plays": 84,
+      "from": "2023-12-09",
+      "to": "2023-12-16",
+      "plays": 82,
       "album": {
         "title": "Cave World",
         "artist": "Viagra Boys",
@@ -152,12 +152,12 @@
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 21,
+          "plays": 20,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
           "name": "Gilla Band",
-          "plays": 12,
+          "plays": 11,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -169,20 +169,20 @@
     },
     {
       "year": 2022,
-      "from": "2022-12-08",
-      "to": "2022-12-15",
-      "plays": 67,
+      "from": "2022-12-09",
+      "to": "2022-12-16",
+      "plays": 68,
       "album": {
         "title": "Charmed",
         "artist": "DJ Sabrina The Teenage DJ",
-        "plays": 11,
+        "plays": 12,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b81f1311f48291e1cdd7e1c9c2332f9b.jpg",
         "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ/Charmed"
       },
       "artists": [
         {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 25,
+          "plays": 26,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
@@ -199,9 +199,9 @@
     },
     {
       "year": 2021,
-      "from": "2021-12-08",
-      "to": "2021-12-15",
-      "plays": 114,
+      "from": "2021-12-09",
+      "to": "2021-12-16",
+      "plays": 91,
       "album": {
         "title": "Berlioz: Symphonie fantastique",
         "artist": "Hector Berlioz",
@@ -222,16 +222,16 @@
         },
         {
           "name": "Loathe",
-          "plays": 7,
+          "plays": 5,
           "url": "https://www.last.fm/music/Loathe"
         }
       ]
     },
     {
       "year": 2020,
-      "from": "2020-12-08",
-      "to": "2020-12-15",
-      "plays": 287,
+      "from": "2020-12-09",
+      "to": "2020-12-16",
+      "plays": 296,
       "album": {
         "title": "Whiplash (Original Motion Picture Soundtrack)",
         "artist": "Justin Hurwitz",
@@ -242,7 +242,7 @@
       "artists": [
         {
           "name": "Zola Jesus",
-          "plays": 35,
+          "plays": 29,
           "url": "https://www.last.fm/music/Zola+Jesus"
         },
         {
@@ -259,22 +259,17 @@
     },
     {
       "year": 2019,
-      "from": "2019-12-08",
-      "to": "2019-12-15",
-      "plays": 177,
+      "from": "2019-12-09",
+      "to": "2019-12-16",
+      "plays": 165,
       "album": {
-        "title": "Run",
-        "artist": "Alison Wonderland",
-        "plays": 20,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0a8ac3bf89cd4a02caf079d383d277ff.png",
-        "url": "https://www.last.fm/music/Alison+Wonderland/Run"
+        "title": "Hotel Diablo",
+        "artist": "Machine Gun Kelly",
+        "plays": 19,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/55efc964d9224edc1f38c3eced50db80.jpg",
+        "url": "https://www.last.fm/music/Machine+Gun+Kelly/Hotel+Diablo"
       },
       "artists": [
-        {
-          "name": "Alison Wonderland",
-          "plays": 25,
-          "url": "https://www.last.fm/music/Alison+Wonderland"
-        },
         {
           "name": "Machine Gun Kelly",
           "plays": 19,
@@ -284,14 +279,19 @@
           "name": "Daughters",
           "plays": 9,
           "url": "https://www.last.fm/music/Daughters"
+        },
+        {
+          "name": "Spector",
+          "plays": 9,
+          "url": "https://www.last.fm/music/Spector"
         }
       ]
     },
     {
       "year": 2018,
-      "from": "2018-12-08",
-      "to": "2018-12-15",
-      "plays": 160,
+      "from": "2018-12-09",
+      "to": "2018-12-16",
+      "plays": 155,
       "album": {
         "title": "Moving Away",
         "artist": "Gleemer",
@@ -319,69 +319,69 @@
     },
     {
       "year": 2017,
-      "from": "2017-12-08",
-      "to": "2017-12-15",
-      "plays": 9,
+      "from": "2017-12-09",
+      "to": "2017-12-16",
+      "plays": 27,
       "album": {
-        "title": "BOOGIE",
-        "artist": "BROCKHAMPTON",
+        "title": "Peter Gabriel 1: Car",
+        "artist": "Peter Gabriel",
         "plays": 1,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f85ada83644d28de9fb0989c83fa8c3e.jpg",
-        "url": "https://www.last.fm/music/BROCKHAMPTON/BOOGIE"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/77275b42bfdf9638b4aa355af945c33c.png",
+        "url": "https://www.last.fm/music/Peter+Gabriel/Peter+Gabriel+1%3A+Car"
       },
       "artists": [
         {
-          "name": "BROCKHAMPTON",
+          "name": "Peter Gabriel",
           "plays": 1,
-          "url": "https://www.last.fm/music/BROCKHAMPTON"
+          "url": "https://www.last.fm/music/Peter+Gabriel"
         },
         {
-          "name": "Joan",
+          "name": "The Outfield",
           "plays": 1,
-          "url": "https://www.last.fm/music/Joan"
+          "url": "https://www.last.fm/music/The+Outfield"
         },
         {
-          "name": "Will Joseph Cook",
+          "name": "Phoenix",
           "plays": 1,
-          "url": "https://www.last.fm/music/Will+Joseph+Cook"
+          "url": "https://www.last.fm/music/Phoenix"
         }
       ]
     },
     {
       "year": 2016,
-      "from": "2016-12-08",
-      "to": "2016-12-15",
-      "plays": 72,
+      "from": "2016-12-09",
+      "to": "2016-12-16",
+      "plays": 75,
       "album": {
         "title": "Slow Rider",
         "artist": "Cuddle Magic",
-        "plays": 4,
+        "plays": 5,
         "image": null,
         "url": "https://www.last.fm/music/Cuddle+Magic/Slow+Rider"
       },
       "artists": [
         {
           "name": "Cuddle Magic",
-          "plays": 4,
+          "plays": 5,
           "url": "https://www.last.fm/music/Cuddle+Magic"
+        },
+        {
+          "name": "Jhameel",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Jhameel"
         },
         {
           "name": "MUNA",
           "plays": 4,
           "url": "https://www.last.fm/music/MUNA"
-        },
-        {
-          "name": "Bruno Mars",
-          "plays": 4,
-          "url": "https://www.last.fm/music/Bruno+Mars"
         }
       ]
     },
     {
       "year": 2015,
-      "from": "2015-12-08",
-      "to": "2015-12-15",
-      "plays": 257,
+      "from": "2015-12-09",
+      "to": "2015-12-16",
+      "plays": 253,
       "album": {
         "title": "Bad Vibes",
         "artist": "Shlohmo",
@@ -409,9 +409,9 @@
     },
     {
       "year": 2014,
-      "from": "2014-12-08",
-      "to": "2014-12-15",
-      "plays": 247,
+      "from": "2014-12-09",
+      "to": "2014-12-16",
+      "plays": 239,
       "album": {
         "title": "Dialects",
         "artist": "Snowmine",
@@ -426,14 +426,14 @@
           "url": "https://www.last.fm/music/Snowmine"
         },
         {
-          "name": "X Ambassadors",
-          "plays": 10,
-          "url": "https://www.last.fm/music/X+Ambassadors"
-        },
-        {
           "name": "Japanese Wallpaper",
           "plays": 9,
           "url": "https://www.last.fm/music/Japanese+Wallpaper"
+        },
+        {
+          "name": "X Ambassadors",
+          "plays": 9,
+          "url": "https://www.last.fm/music/X+Ambassadors"
         }
       ]
     }
