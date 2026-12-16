@@ -1,32 +1,32 @@
 {
-  "syncedAt": "2026-12-16T03:13:30.911Z",
+  "syncedAt": "2026-12-16T04:51:51.817Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67103,
+  "totalPlays": 67108,
   "lastTrack": {
-    "name": "50/50",
-    "artist": "SOFY",
-    "album": "How To Perform Magic",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cda97bd299e7ff73611fa37ad9aa3b.jpg",
-    "url": "https://www.last.fm/music/SOFY/_/50%2F50",
-    "playedAt": 1797361035000
+    "name": "I'm Still Here (Jim's Theme) - From \"Treasure Planet\"/Soundtrack Version",
+    "artist": "John Rzeznik",
+    "album": "Treasure Planet",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/87b5b47308944fee8cb0a6dd6bda682d.png",
+    "url": "https://www.last.fm/music/John+Rzeznik/_/I%27m+Still+Here+(Jim%27s+Theme)+-+From+%22Treasure+Planet%22%2FSoundtrack+Version",
+    "playedAt": 1797396336000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
     "to": "2026-12-15",
-    "plays": 129,
-    "artistCount": 79,
+    "plays": 134,
+    "artistCount": 81,
     "artists": [
       {
         "name": "SOFY",
-        "plays": 6,
+        "plays": 7,
         "url": "https://www.last.fm/music/SOFY"
       },
       {
         "name": "Mark William Lewis",
-        "plays": 6,
+        "plays": 7,
         "url": "https://www.last.fm/music/Mark+William+Lewis"
       },
       {
@@ -49,9 +49,16 @@
       {
         "title": "How To Perform Magic",
         "artist": "SOFY",
-        "plays": 6,
+        "plays": 7,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cda97bd299e7ff73611fa37ad9aa3b.jpg",
         "url": "https://www.last.fm/music/SOFY/How+To+Perform+Magic"
+      },
+      {
+        "title": "mark william lewis",
+        "artist": "Mark William Lewis",
+        "plays": 5,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/64b1120b1eee7adec8197cd157ffdef2.png",
+        "url": "https://www.last.fm/music/Mark+William+Lewis/mark+william+lewis"
       },
       {
         "title": "Pugnello",
@@ -66,13 +73,6 @@
         "plays": 4,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c541d36a2fcc229e4c6b3a7224740ae0.jpg",
         "url": "https://www.last.fm/music/Car+Culture/Rest+Here"
-      },
-      {
-        "title": "mark william lewis",
-        "artist": "Mark William Lewis",
-        "plays": 4,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/64b1120b1eee7adec8197cd157ffdef2.png",
-        "url": "https://www.last.fm/music/Mark+William+Lewis/mark+william+lewis"
       }
     ]
   },
@@ -141,7 +141,7 @@
       "year": 2023,
       "from": "2023-12-08",
       "to": "2023-12-15",
-      "plays": 90,
+      "plays": 84,
       "album": {
         "title": "Cave World",
         "artist": "Viagra Boys",
@@ -381,7 +381,7 @@
       "year": 2015,
       "from": "2015-12-08",
       "to": "2015-12-15",
-      "plays": 262,
+      "plays": 257,
       "album": {
         "title": "Bad Vibes",
         "artist": "Shlohmo",
@@ -411,7 +411,7 @@
       "year": 2014,
       "from": "2014-12-08",
       "to": "2014-12-15",
-      "plays": 250,
+      "plays": 247,
       "album": {
         "title": "Dialects",
         "artist": "Snowmine",
