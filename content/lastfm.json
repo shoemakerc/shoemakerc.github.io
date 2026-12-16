@@ -1,27 +1,27 @@
 {
-  "syncedAt": "2026-12-16T18:24:12.428Z",
+  "syncedAt": "2026-12-16T20:01:50.656Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67115,
+  "totalPlays": 67118,
   "lastTrack": {
-    "name": "50/50",
-    "artist": "SOFY",
-    "album": "How To Perform Magic",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cda97bd299e7ff73611fa37ad9aa3b.jpg",
-    "url": "https://www.last.fm/music/SOFY/_/50%2F50",
-    "playedAt": 1797405660000
+    "name": "Balance",
+    "artist": "Future Islands",
+    "album": "On the Water",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8cd2377c538247acc47dca0c30962ee4.jpg",
+    "url": "https://www.last.fm/music/Future+Islands/_/Balance",
+    "playedAt": 1797444922000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
     "to": "2026-12-16",
-    "plays": 141,
-    "artistCount": 84,
+    "plays": 144,
+    "artistCount": 85,
     "artists": [
       {
         "name": "SOFY",
-        "plays": 10,
+        "plays": 12,
         "url": "https://www.last.fm/music/SOFY"
       },
       {
@@ -49,7 +49,7 @@
       {
         "title": "How To Perform Magic",
         "artist": "SOFY",
-        "plays": 10,
+        "plays": 12,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cda97bd299e7ff73611fa37ad9aa3b.jpg",
         "url": "https://www.last.fm/music/SOFY/How+To+Perform+Magic"
       },
@@ -111,7 +111,7 @@
       "year": 2024,
       "from": "2024-12-09",
       "to": "2024-12-16",
-      "plays": 79,
+      "plays": 78,
       "album": {
         "title": "Most Normal",
         "artist": "Gilla Band",
@@ -171,7 +171,7 @@
       "year": 2022,
       "from": "2022-12-09",
       "to": "2022-12-16",
-      "plays": 68,
+      "plays": 74,
       "album": {
         "title": "Charmed",
         "artist": "DJ Sabrina The Teenage DJ",
@@ -191,9 +191,9 @@
           "url": "https://www.last.fm/music/The+Avalanches"
         },
         {
-          "name": "Porter Robinson",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Porter+Robinson"
+          "name": "Caspian",
+          "plays": 8,
+          "url": "https://www.last.fm/music/Caspian"
         }
       ]
     },
@@ -231,7 +231,7 @@
       "year": 2020,
       "from": "2020-12-09",
       "to": "2020-12-16",
-      "plays": 296,
+      "plays": 287,
       "album": {
         "title": "Whiplash (Original Motion Picture Soundtrack)",
         "artist": "Justin Hurwitz",
@@ -241,11 +241,6 @@
       },
       "artists": [
         {
-          "name": "Zola Jesus",
-          "plays": 29,
-          "url": "https://www.last.fm/music/Zola+Jesus"
-        },
-        {
           "name": "Bad Suns",
           "plays": 27,
           "url": "https://www.last.fm/music/Bad+Suns"
@@ -254,6 +249,11 @@
           "name": "PVRIS",
           "plays": 21,
           "url": "https://www.last.fm/music/PVRIS"
+        },
+        {
+          "name": "Battles",
+          "plays": 16,
+          "url": "https://www.last.fm/music/Battles"
         }
       ]
     },
@@ -261,23 +261,23 @@
       "year": 2019,
       "from": "2019-12-09",
       "to": "2019-12-16",
-      "plays": 165,
+      "plays": 146,
       "album": {
         "title": "Hotel Diablo",
         "artist": "Machine Gun Kelly",
-        "plays": 19,
+        "plays": 18,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/55efc964d9224edc1f38c3eced50db80.jpg",
         "url": "https://www.last.fm/music/Machine+Gun+Kelly/Hotel+Diablo"
       },
       "artists": [
         {
           "name": "Machine Gun Kelly",
-          "plays": 19,
+          "plays": 18,
           "url": "https://www.last.fm/music/Machine+Gun+Kelly"
         },
         {
           "name": "Daughters",
-          "plays": 9,
+          "plays": 11,
           "url": "https://www.last.fm/music/Daughters"
         },
         {
@@ -291,7 +291,7 @@
       "year": 2018,
       "from": "2018-12-09",
       "to": "2018-12-16",
-      "plays": 155,
+      "plays": 136,
       "album": {
         "title": "Moving Away",
         "artist": "Gleemer",
@@ -351,7 +351,7 @@
       "year": 2016,
       "from": "2016-12-09",
       "to": "2016-12-16",
-      "plays": 75,
+      "plays": 73,
       "album": {
         "title": "Slow Rider",
         "artist": "Cuddle Magic",
@@ -411,7 +411,7 @@
       "year": 2014,
       "from": "2014-12-09",
       "to": "2014-12-16",
-      "plays": 239,
+      "plays": 230,
       "album": {
         "title": "Dialects",
         "artist": "Snowmine",
@@ -431,9 +431,9 @@
           "url": "https://www.last.fm/music/Japanese+Wallpaper"
         },
         {
-          "name": "X Ambassadors",
-          "plays": 9,
-          "url": "https://www.last.fm/music/X+Ambassadors"
+          "name": "Cider Sky",
+          "plays": 8,
+          "url": "https://www.last.fm/music/Cider+Sky"
         }
       ]
     }
