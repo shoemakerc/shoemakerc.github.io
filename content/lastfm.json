@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T14:26:18.824Z",
+  "syncedAt": "2026-12-18T16:29:41.511Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67128,
@@ -50,28 +50,28 @@
         "title": "How To Perform Magic",
         "artist": "SOFY",
         "plays": 16,
-        "image": null,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cda97bd299e7ff73611fa37ad9aa3b.jpg",
         "url": "https://www.last.fm/music/SOFY/How+To+Perform+Magic"
       },
       {
         "title": "mark william lewis",
         "artist": "Mark William Lewis",
         "plays": 5,
-        "image": null,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/64b1120b1eee7adec8197cd157ffdef2.png",
         "url": "https://www.last.fm/music/Mark+William+Lewis/mark+william+lewis"
       },
       {
         "title": "Pugnello",
         "artist": "Gilla Band",
         "plays": 5,
-        "image": null,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e0ecfdfe9121d06a8e6f49eda1a72899.jpg",
         "url": "https://www.last.fm/music/Gilla+Band/Pugnello"
       },
       {
         "title": "Everything Will Be Alright",
         "artist": "Collect 200",
         "plays": 4,
-        "image": null,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/bffe90de31dd82defd6322d02511ed63.png",
         "url": "https://www.last.fm/music/Collect+200/Everything+Will+Be+Alright"
       }
     ]
@@ -231,7 +231,7 @@
       "year": 2020,
       "from": "2020-12-11",
       "to": "2020-12-18",
-      "plays": 297,
+      "plays": 295,
       "album": {
         "title": "Whiplash (Original Motion Picture Soundtrack)",
         "artist": "Justin Hurwitz",
@@ -381,7 +381,7 @@
       "year": 2015,
       "from": "2015-12-11",
       "to": "2015-12-18",
-      "plays": 241,
+      "plays": 239,
       "album": {
         "title": "Art Angels",
         "artist": "Grimes",
@@ -411,7 +411,7 @@
       "year": 2014,
       "from": "2014-12-11",
       "to": "2014-12-18",
-      "plays": 206,
+      "plays": 202,
       "album": {
         "title": "Dialects",
         "artist": "Snowmine",
@@ -426,14 +426,14 @@
           "url": "https://www.last.fm/music/Snowmine"
         },
         {
-          "name": "Kim Churchill",
-          "plays": 9,
-          "url": "https://www.last.fm/music/Kim+Churchill"
-        },
-        {
           "name": "Cider Sky",
           "plays": 9,
           "url": "https://www.last.fm/music/Cider+Sky"
+        },
+        {
+          "name": "Kim Churchill",
+          "plays": 8,
+          "url": "https://www.last.fm/music/Kim+Churchill"
         }
       ]
     }
