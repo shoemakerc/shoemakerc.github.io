@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20T13:48:50.885Z",
+  "syncedAt": "2026-12-20T15:50:48.102Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67145,
@@ -351,15 +351,20 @@
       "year": 2016,
       "from": "2016-12-13",
       "to": "2016-12-20",
-      "plays": 23,
+      "plays": 30,
       "album": {
-        "title": "Slow Rider",
-        "artist": "Cuddle Magic",
-        "plays": 4,
-        "image": null,
-        "url": "https://www.last.fm/music/Cuddle+Magic/Slow+Rider"
+        "title": "\"Awaken, My Love!\"",
+        "artist": "Childish Gambino",
+        "plays": 5,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d4f6f6f537a28b6b15f793515b95452b.png",
+        "url": "https://www.last.fm/music/Childish+Gambino/%22Awaken%2C+My+Love!%22"
       },
       "artists": [
+        {
+          "name": "Childish Gambino",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Childish+Gambino"
+        },
         {
           "name": "Cuddle Magic",
           "plays": 5,
@@ -369,11 +374,6 @@
           "name": "Kid Astray",
           "plays": 2,
           "url": "https://www.last.fm/music/Kid+Astray"
-        },
-        {
-          "name": "Hans Zimmer",
-          "plays": 1,
-          "url": "https://www.last.fm/music/Hans+Zimmer"
         }
       ]
     },
