@@ -1,23 +1,23 @@
 {
-  "syncedAt": "2026-12-20T15:50:48.102Z",
+  "syncedAt": "2026-12-21T17:14:53.136Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67145,
+  "totalPlays": 67150,
   "lastTrack": {
-    "name": "Little Current",
-    "artist": "Bay Ledges",
-    "album": "Rivers",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3be181c1f1a1488dd63be246efd3b6e7.jpg",
-    "url": "https://www.last.fm/music/Bay+Ledges/_/Little+Current",
-    "playedAt": 1797754819000
+    "name": "Baby, We're Ascending",
+    "artist": "HAAi",
+    "album": "Baby, We're Ascending",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b11761fdec7f7563e48812940e0c70bf.jpg",
+    "url": "https://www.last.fm/music/HAAi/_/Baby,+We%27re+Ascending",
+    "playedAt": 1797834770000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
-    "to": "2026-12-20",
-    "plays": 171,
-    "artistCount": 94,
+    "to": "2026-12-21",
+    "plays": 176,
+    "artistCount": 95,
     "artists": [
       {
         "name": "SOFY",
@@ -26,7 +26,7 @@
       },
       {
         "name": "Mark William Lewis",
-        "plays": 8,
+        "plays": 9,
         "url": "https://www.last.fm/music/Mark+William+Lewis"
       },
       {
@@ -56,7 +56,7 @@
       {
         "title": "mark william lewis",
         "artist": "Mark William Lewis",
-        "plays": 6,
+        "plays": 7,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/64b1120b1eee7adec8197cd157ffdef2.png",
         "url": "https://www.last.fm/music/Mark+William+Lewis/mark+william+lewis"
       },
@@ -79,8 +79,8 @@
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-12-13",
-      "to": "2025-12-20",
+      "from": "2025-12-14",
+      "to": "2025-12-21",
       "plays": 21,
       "album": {
         "title": "They Will Leave Us With Nothing",
@@ -96,39 +96,39 @@
           "url": "https://www.last.fm/music/Soft+Blue+Shimmer"
         },
         {
+          "name": "The Stooges",
+          "plays": 1,
+          "url": "https://www.last.fm/music/The+Stooges"
+        },
+        {
           "name": "Bora York",
           "plays": 1,
           "url": "https://www.last.fm/music/Bora+York"
-        },
-        {
-          "name": "Sleigh Bells",
-          "plays": 1,
-          "url": "https://www.last.fm/music/Sleigh+Bells"
         }
       ]
     },
     {
       "year": 2024,
-      "from": "2024-12-13",
-      "to": "2024-12-20",
-      "plays": 42,
+      "from": "2024-12-14",
+      "to": "2024-12-21",
+      "plays": 36,
       "album": {
         "title": "five seconds flat",
         "artist": "Lizzy McAlpine",
-        "plays": 4,
+        "plays": 3,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e5946852fca6657d281a44b43e007955.jpg",
         "url": "https://www.last.fm/music/Lizzy+McAlpine/five+seconds+flat"
       },
       "artists": [
         {
-          "name": "Lizzy McAlpine",
-          "plays": 4,
-          "url": "https://www.last.fm/music/Lizzy+McAlpine"
-        },
-        {
           "name": "Pinegrove",
           "plays": 4,
           "url": "https://www.last.fm/music/Pinegrove"
+        },
+        {
+          "name": "Lizzy McAlpine",
+          "plays": 3,
+          "url": "https://www.last.fm/music/Lizzy+McAlpine"
         },
         {
           "name": "Cola",
@@ -139,9 +139,9 @@
     },
     {
       "year": 2023,
-      "from": "2023-12-13",
-      "to": "2023-12-20",
-      "plays": 49,
+      "from": "2023-12-14",
+      "to": "2023-12-21",
+      "plays": 58,
       "album": {
         "title": "Shrimp Sessions 2",
         "artist": "Viagra Boys",
@@ -152,7 +152,7 @@
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 13,
+          "plays": 12,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
@@ -161,17 +161,17 @@
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
-          "name": "DJ Sabrina The Teenage DJ",
-          "plays": 3,
-          "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
+          "name": "Vitesse X",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Vitesse+X"
         }
       ]
     },
     {
       "year": 2022,
-      "from": "2022-12-13",
-      "to": "2022-12-20",
-      "plays": 54,
+      "from": "2022-12-14",
+      "to": "2022-12-21",
+      "plays": 49,
       "album": {
         "title": "The Four Trees",
         "artist": "Caspian",
@@ -182,13 +182,133 @@
       "artists": [
         {
           "name": "Caspian",
-          "plays": 14,
+          "plays": 15,
           "url": "https://www.last.fm/music/Caspian"
         },
         {
-          "name": "DJ Sabrina The Teenage DJ",
-          "plays": 9,
-          "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
+          "name": "The 1975",
+          "plays": 3,
+          "url": "https://www.last.fm/music/The+1975"
+        },
+        {
+          "name": "Holy Fawn",
+          "plays": 3,
+          "url": "https://www.last.fm/music/Holy+Fawn"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "from": "2021-12-14",
+      "to": "2021-12-21",
+      "plays": 72,
+      "album": {
+        "title": "Berlioz: Symphonie fantastique",
+        "artist": "Hector Berlioz",
+        "plays": 6,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e8c99b3c05acd016420937b25cf642ac.jpg",
+        "url": "https://www.last.fm/music/Hector+Berlioz/Berlioz%3A+Symphonie+fantastique"
+      },
+      "artists": [
+        {
+          "name": "Hector Berlioz",
+          "plays": 7,
+          "url": "https://www.last.fm/music/Hector+Berlioz"
+        },
+        {
+          "name": "CHVRCHES",
+          "plays": 5,
+          "url": "https://www.last.fm/music/CHVRCHES"
+        },
+        {
+          "name": "Spiritbox",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Spiritbox"
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "from": "2020-12-14",
+      "to": "2020-12-21",
+      "plays": 289,
+      "album": {
+        "title": "These Four Walls",
+        "artist": "We Were Promised Jetpacks",
+        "plays": 15,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0cbd4dd3d3ea4245a8fdecf9a0011ddd.png",
+        "url": "https://www.last.fm/music/We+Were+Promised+Jetpacks/These+Four+Walls"
+      },
+      "artists": [
+        {
+          "name": "Beat Connection",
+          "plays": 19,
+          "url": "https://www.last.fm/music/Beat+Connection"
+        },
+        {
+          "name": "Mint Julep",
+          "plays": 16,
+          "url": "https://www.last.fm/music/Mint+Julep"
+        },
+        {
+          "name": "We Were Promised Jetpacks",
+          "plays": 15,
+          "url": "https://www.last.fm/music/We+Were+Promised+Jetpacks"
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "from": "2019-12-14",
+      "to": "2019-12-21",
+      "plays": 56,
+      "album": {
+        "title": "You Won't Get What You Want",
+        "artist": "Daughters",
+        "plays": 10,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/15e2aa6fbb9db93a7236039ae64ee1a3.jpg",
+        "url": "https://www.last.fm/music/Daughters/You+Won't+Get+What+You+Want"
+      },
+      "artists": [
+        {
+          "name": "Daughters",
+          "plays": 10,
+          "url": "https://www.last.fm/music/Daughters"
+        },
+        {
+          "name": "The Notorious B.I.G.",
+          "plays": 7,
+          "url": "https://www.last.fm/music/The+Notorious+B.I.G."
+        },
+        {
+          "name": "Spector",
+          "plays": 6,
+          "url": "https://www.last.fm/music/Spector"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "from": "2018-12-14",
+      "to": "2018-12-21",
+      "plays": 61,
+      "album": {
+        "title": "Year of the Snitch",
+        "artist": "Death Grips",
+        "plays": 14,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/17101ec892cf0dd4d09bef752c3015e1.jpg",
+        "url": "https://www.last.fm/music/Death+Grips/Year+of+the+Snitch"
+      },
+      "artists": [
+        {
+          "name": "Death Grips",
+          "plays": 15,
+          "url": "https://www.last.fm/music/Death+Grips"
+        },
+        {
+          "name": "We Were Promised Jetpacks",
+          "plays": 6,
+          "url": "https://www.last.fm/music/We+Were+Promised+Jetpacks"
         },
         {
           "name": "The 1975",
@@ -198,130 +318,10 @@
       ]
     },
     {
-      "year": 2021,
-      "from": "2021-12-13",
-      "to": "2021-12-20",
-      "plays": 92,
-      "album": {
-        "title": "Eternal Blue",
-        "artist": "Spiritbox",
-        "plays": 6,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a39e4dca10fbf0155a12c09724a7d20f.jpg",
-        "url": "https://www.last.fm/music/Spiritbox/Eternal+Blue"
-      },
-      "artists": [
-        {
-          "name": "Hector Berlioz",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Hector+Berlioz"
-        },
-        {
-          "name": "Spiritbox",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Spiritbox"
-        },
-        {
-          "name": "Loathe",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Loathe"
-        }
-      ]
-    },
-    {
-      "year": 2020,
-      "from": "2020-12-13",
-      "to": "2020-12-20",
-      "plays": 292,
-      "album": {
-        "title": "Whiplash (Original Motion Picture Soundtrack)",
-        "artist": "Justin Hurwitz",
-        "plays": 17,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1a792c9be2b99a58b6592157738c7d25.png",
-        "url": "https://www.last.fm/music/Justin+Hurwitz/Whiplash+(Original+Motion+Picture+Soundtrack)"
-      },
-      "artists": [
-        {
-          "name": "We Were Promised Jetpacks",
-          "plays": 14,
-          "url": "https://www.last.fm/music/We+Were+Promised+Jetpacks"
-        },
-        {
-          "name": "Battles",
-          "plays": 14,
-          "url": "https://www.last.fm/music/Battles"
-        },
-        {
-          "name": "Junkie XL",
-          "plays": 14,
-          "url": "https://www.last.fm/music/Junkie+XL"
-        }
-      ]
-    },
-    {
-      "year": 2019,
-      "from": "2019-12-13",
-      "to": "2019-12-20",
-      "plays": 99,
-      "album": {
-        "title": "You Won't Get What You Want",
-        "artist": "Daughters",
-        "plays": 18,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/15e2aa6fbb9db93a7236039ae64ee1a3.jpg",
-        "url": "https://www.last.fm/music/Daughters/You+Won't+Get+What+You+Want"
-      },
-      "artists": [
-        {
-          "name": "Daughters",
-          "plays": 18,
-          "url": "https://www.last.fm/music/Daughters"
-        },
-        {
-          "name": "Machine Gun Kelly",
-          "plays": 18,
-          "url": "https://www.last.fm/music/Machine+Gun+Kelly"
-        },
-        {
-          "name": "The Notorious B.I.G.",
-          "plays": 7,
-          "url": "https://www.last.fm/music/The+Notorious+B.I.G."
-        }
-      ]
-    },
-    {
-      "year": 2018,
-      "from": "2018-12-13",
-      "to": "2018-12-20",
-      "plays": 63,
-      "album": {
-        "title": "Moving Away",
-        "artist": "Gleemer",
-        "plays": 10,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d2db0a0954db119da7d4d598e053e399.jpg",
-        "url": "https://www.last.fm/music/Gleemer/Moving+Away"
-      },
-      "artists": [
-        {
-          "name": "Gleemer",
-          "plays": 15,
-          "url": "https://www.last.fm/music/Gleemer"
-        },
-        {
-          "name": "Novo Amor",
-          "plays": 8,
-          "url": "https://www.last.fm/music/Novo+Amor"
-        },
-        {
-          "name": "Smallpools",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Smallpools"
-        }
-      ]
-    },
-    {
       "year": 2017,
-      "from": "2017-12-13",
-      "to": "2017-12-20",
-      "plays": 79,
+      "from": "2017-12-14",
+      "to": "2017-12-21",
+      "plays": 78,
       "album": {
         "title": "Peter Gabriel 1: Car",
         "artist": "Peter Gabriel",
@@ -332,7 +332,7 @@
       "artists": [
         {
           "name": "BROCKHAMPTON",
-          "plays": 4,
+          "plays": 3,
           "url": "https://www.last.fm/music/BROCKHAMPTON"
         },
         {
@@ -349,9 +349,9 @@
     },
     {
       "year": 2016,
-      "from": "2016-12-13",
-      "to": "2016-12-20",
-      "plays": 30,
+      "from": "2016-12-14",
+      "to": "2016-12-21",
+      "plays": 37,
       "album": {
         "title": "\"Awaken, My Love!\"",
         "artist": "Childish Gambino",
@@ -371,23 +371,23 @@
           "url": "https://www.last.fm/music/Cuddle+Magic"
         },
         {
-          "name": "Kid Astray",
+          "name": "Peter Gabriel",
           "plays": 2,
-          "url": "https://www.last.fm/music/Kid+Astray"
+          "url": "https://www.last.fm/music/Peter+Gabriel"
         }
       ]
     },
     {
       "year": 2015,
-      "from": "2015-12-13",
-      "to": "2015-12-20",
-      "plays": 275,
+      "from": "2015-12-14",
+      "to": "2015-12-21",
+      "plays": 272,
       "album": {
-        "title": "A New Place 2 Drown",
-        "artist": "Archy Marshall",
+        "title": "Sprinter",
+        "artist": "TORRES",
         "plays": 21,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b38162412a60cc8197db61d8e4497859.png",
-        "url": "https://www.last.fm/music/Archy+Marshall/A+New+Place+2+Drown"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7663f210488462ad1bea5fa20a5b8ea3.png",
+        "url": "https://www.last.fm/music/TORRES/Sprinter"
       },
       "artists": [
         {
@@ -396,44 +396,44 @@
           "url": "https://www.last.fm/music/Now%2C+Now"
         },
         {
+          "name": "TORRES",
+          "plays": 21,
+          "url": "https://www.last.fm/music/TORRES"
+        },
+        {
           "name": "Archy Marshall",
           "plays": 21,
           "url": "https://www.last.fm/music/Archy+Marshall"
-        },
-        {
-          "name": "TORRES",
-          "plays": 20,
-          "url": "https://www.last.fm/music/TORRES"
         }
       ]
     },
     {
       "year": 2014,
-      "from": "2014-12-13",
-      "to": "2014-12-20",
-      "plays": 147,
+      "from": "2014-12-14",
+      "to": "2014-12-21",
+      "plays": 126,
       "album": {
         "title": "Dialects",
         "artist": "Snowmine",
-        "plays": 17,
+        "plays": 18,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/73be1eba7a4e45d496aea4a5fa2c8a74.jpg",
         "url": "https://www.last.fm/music/Snowmine/Dialects"
       },
       "artists": [
         {
           "name": "Snowmine",
-          "plays": 19,
+          "plays": 20,
           "url": "https://www.last.fm/music/Snowmine"
         },
         {
           "name": "Run the Jewels",
-          "plays": 11,
+          "plays": 12,
           "url": "https://www.last.fm/music/Run+the+Jewels"
         },
         {
-          "name": "Gem Club",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Gem+Club"
+          "name": "Nico & Vinz",
+          "plays": 6,
+          "url": "https://www.last.fm/music/Nico+%26+Vinz"
         }
       ]
     }
