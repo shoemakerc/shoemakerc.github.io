@@ -1,28 +1,33 @@
 {
-  "syncedAt": "2026-12-21T17:14:53.136Z",
+  "syncedAt": "2026-12-21T19:57:09.897Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67150,
+  "totalPlays": 67159,
   "lastTrack": {
-    "name": "Baby, We're Ascending",
+    "name": "I've Been Thinking A Lot Lately",
     "artist": "HAAi",
     "album": "Baby, We're Ascending",
     "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b11761fdec7f7563e48812940e0c70bf.jpg",
-    "url": "https://www.last.fm/music/HAAi/_/Baby,+We%27re+Ascending",
-    "playedAt": 1797834770000
+    "url": "https://www.last.fm/music/HAAi/_/I%27ve+Been+Thinking+A+Lot+Lately",
+    "playedAt": 1797875115000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
     "to": "2026-12-21",
-    "plays": 176,
+    "plays": 185,
     "artistCount": 95,
     "artists": [
       {
         "name": "SOFY",
         "plays": 16,
         "url": "https://www.last.fm/music/SOFY"
+      },
+      {
+        "name": "HAAi",
+        "plays": 10,
+        "url": "https://www.last.fm/music/HAAi"
       },
       {
         "name": "Mark William Lewis",
@@ -38,11 +43,6 @@
         "name": "Gilla Band",
         "plays": 6,
         "url": "https://www.last.fm/music/Gilla+Band"
-      },
-      {
-        "name": "Binki",
-        "plays": 5,
-        "url": "https://www.last.fm/music/Binki"
       }
     ],
     "albums": [
@@ -52,6 +52,13 @@
         "plays": 16,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cda97bd299e7ff73611fa37ad9aa3b.jpg",
         "url": "https://www.last.fm/music/SOFY/How+To+Perform+Magic"
+      },
+      {
+        "title": "Baby, We're Ascending",
+        "artist": "HAAi",
+        "plays": 10,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b11761fdec7f7563e48812940e0c70bf.jpg",
+        "url": "https://www.last.fm/music/HAAi/Baby%2C+We're+Ascending"
       },
       {
         "title": "mark william lewis",
@@ -66,13 +73,6 @@
         "plays": 5,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e0ecfdfe9121d06a8e6f49eda1a72899.jpg",
         "url": "https://www.last.fm/music/Gilla+Band/Pugnello"
-      },
-      {
-        "title": "times",
-        "artist": "SG Lewis",
-        "plays": 4,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/96e71595a5af425183e5cd5ab32f414f.jpg",
-        "url": "https://www.last.fm/music/SG+Lewis/times"
       }
     ]
   },
@@ -201,7 +201,7 @@
       "year": 2021,
       "from": "2021-12-14",
       "to": "2021-12-21",
-      "plays": 72,
+      "plays": 71,
       "album": {
         "title": "Berlioz: Symphonie fantastique",
         "artist": "Hector Berlioz",
@@ -231,7 +231,7 @@
       "year": 2020,
       "from": "2020-12-14",
       "to": "2020-12-21",
-      "plays": 289,
+      "plays": 259,
       "album": {
         "title": "These Four Walls",
         "artist": "We Were Promised Jetpacks",
@@ -291,7 +291,7 @@
       "year": 2018,
       "from": "2018-12-14",
       "to": "2018-12-21",
-      "plays": 61,
+      "plays": 68,
       "album": {
         "title": "Year of the Snitch",
         "artist": "Death Grips",
@@ -311,9 +311,9 @@
           "url": "https://www.last.fm/music/We+Were+Promised+Jetpacks"
         },
         {
-          "name": "The 1975",
+          "name": "Measure",
           "plays": 3,
-          "url": "https://www.last.fm/music/The+1975"
+          "url": "https://www.last.fm/music/Measure"
         }
       ]
     },
@@ -381,7 +381,7 @@
       "year": 2015,
       "from": "2015-12-14",
       "to": "2015-12-21",
-      "plays": 272,
+      "plays": 264,
       "album": {
         "title": "Sprinter",
         "artist": "TORRES",
@@ -391,11 +391,6 @@
       },
       "artists": [
         {
-          "name": "Now, Now",
-          "plays": 27,
-          "url": "https://www.last.fm/music/Now%2C+Now"
-        },
-        {
           "name": "TORRES",
           "plays": 21,
           "url": "https://www.last.fm/music/TORRES"
@@ -404,6 +399,11 @@
           "name": "Archy Marshall",
           "plays": 21,
           "url": "https://www.last.fm/music/Archy+Marshall"
+        },
+        {
+          "name": "Now, Now",
+          "plays": 19,
+          "url": "https://www.last.fm/music/Now%2C+Now"
         }
       ]
     },
@@ -411,18 +411,18 @@
       "year": 2014,
       "from": "2014-12-14",
       "to": "2014-12-21",
-      "plays": 126,
+      "plays": 105,
       "album": {
         "title": "Dialects",
         "artist": "Snowmine",
-        "plays": 18,
+        "plays": 13,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/73be1eba7a4e45d496aea4a5fa2c8a74.jpg",
         "url": "https://www.last.fm/music/Snowmine/Dialects"
       },
       "artists": [
         {
           "name": "Snowmine",
-          "plays": 20,
+          "plays": 13,
           "url": "https://www.last.fm/music/Snowmine"
         },
         {
