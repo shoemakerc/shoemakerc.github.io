@@ -1,23 +1,23 @@
 {
-  "syncedAt": "2026-12-22T15:19:29.688Z",
+  "syncedAt": "2026-12-22T17:40:56.041Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67159,
+  "totalPlays": 67164,
   "lastTrack": {
-    "name": "I've Been Thinking A Lot Lately",
-    "artist": "HAAi",
-    "album": "Baby, We're Ascending",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b11761fdec7f7563e48812940e0c70bf.jpg",
-    "url": "https://www.last.fm/music/HAAi/_/I%27ve+Been+Thinking+A+Lot+Lately",
-    "playedAt": 1797875115000
+    "name": "blood meadow",
+    "artist": "The Crying Nudes",
+    "album": "The Crying Nudes",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8c7bb3c7743067c7d470764cff669783.jpg",
+    "url": "https://www.last.fm/music/The+Crying+Nudes/_/blood+meadow",
+    "playedAt": 1797961095000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
     "to": "2026-12-22",
-    "plays": 185,
-    "artistCount": 95,
+    "plays": 190,
+    "artistCount": 97,
     "artists": [
       {
         "name": "SOFY",
@@ -26,12 +26,12 @@
       },
       {
         "name": "HAAi",
-        "plays": 10,
+        "plays": 11,
         "url": "https://www.last.fm/music/HAAi"
       },
       {
         "name": "Mark William Lewis",
-        "plays": 9,
+        "plays": 10,
         "url": "https://www.last.fm/music/Mark+William+Lewis"
       },
       {
@@ -56,14 +56,14 @@
       {
         "title": "Baby, We're Ascending",
         "artist": "HAAi",
-        "plays": 10,
+        "plays": 11,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b11761fdec7f7563e48812940e0c70bf.jpg",
         "url": "https://www.last.fm/music/HAAi/Baby%2C+We're+Ascending"
       },
       {
         "title": "mark william lewis",
         "artist": "Mark William Lewis",
-        "plays": 7,
+        "plays": 8,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/64b1120b1eee7adec8197cd157ffdef2.png",
         "url": "https://www.last.fm/music/Mark+William+Lewis/mark+william+lewis"
       },
@@ -171,7 +171,7 @@
       "year": 2022,
       "from": "2022-12-15",
       "to": "2022-12-22",
-      "plays": 48,
+      "plays": 45,
       "album": {
         "title": "The Four Trees",
         "artist": "Caspian",
@@ -201,7 +201,7 @@
       "year": 2021,
       "from": "2021-12-15",
       "to": "2021-12-22",
-      "plays": 50,
+      "plays": 55,
       "album": {
         "title": "Berlioz: Symphonie fantastique",
         "artist": "Hector Berlioz",
@@ -216,14 +216,14 @@
           "url": "https://www.last.fm/music/Hector+Berlioz"
         },
         {
+          "name": "Porter Robinson",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Porter+Robinson"
+        },
+        {
           "name": "Spiritbox",
           "plays": 3,
           "url": "https://www.last.fm/music/Spiritbox"
-        },
-        {
-          "name": "Faye Webster",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Faye+Webster"
         }
       ]
     },
@@ -261,7 +261,7 @@
       "year": 2019,
       "from": "2019-12-15",
       "to": "2019-12-22",
-      "plays": 59,
+      "plays": 60,
       "album": {
         "title": "You Won't Get What You Want",
         "artist": "Daughters",
@@ -381,29 +381,29 @@
       "year": 2015,
       "from": "2015-12-15",
       "to": "2015-12-22",
-      "plays": 247,
+      "plays": 241,
       "album": {
-        "title": "Sprinter",
-        "artist": "TORRES",
-        "plays": 21,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7663f210488462ad1bea5fa20a5b8ea3.png",
-        "url": "https://www.last.fm/music/TORRES/Sprinter"
+        "title": "Carrie & Lowell",
+        "artist": "Sufjan Stevens",
+        "plays": 25,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7568c8fa48cc4fb6cf688fe89161f8a5.png",
+        "url": "https://www.last.fm/music/Sufjan+Stevens/Carrie+%26+Lowell"
       },
       "artists": [
+        {
+          "name": "Sufjan Stevens",
+          "plays": 25,
+          "url": "https://www.last.fm/music/Sufjan+Stevens"
+        },
         {
           "name": "TORRES",
           "plays": 21,
           "url": "https://www.last.fm/music/TORRES"
         },
         {
-          "name": "Sufjan Stevens",
+          "name": "James Blake",
           "plays": 18,
-          "url": "https://www.last.fm/music/Sufjan+Stevens"
-        },
-        {
-          "name": "Balam Acab",
-          "plays": 18,
-          "url": "https://www.last.fm/music/Balam+Acab"
+          "url": "https://www.last.fm/music/James+Blake"
         }
       ]
     },
@@ -411,24 +411,24 @@
       "year": 2014,
       "from": "2014-12-15",
       "to": "2014-12-22",
-      "plays": 142,
+      "plays": 136,
       "album": {
-        "title": "Dialects",
-        "artist": "Snowmine",
-        "plays": 15,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/73be1eba7a4e45d496aea4a5fa2c8a74.jpg",
-        "url": "https://www.last.fm/music/Snowmine/Dialects"
+        "title": "Run the Jewels 2",
+        "artist": "Run the Jewels",
+        "plays": 13,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5591506667b045aac54e13f41def97b2.png",
+        "url": "https://www.last.fm/music/Run+the+Jewels/Run+the+Jewels+2"
       },
       "artists": [
-        {
-          "name": "Snowmine",
-          "plays": 15,
-          "url": "https://www.last.fm/music/Snowmine"
-        },
         {
           "name": "Run the Jewels",
           "plays": 13,
           "url": "https://www.last.fm/music/Run+the+Jewels"
+        },
+        {
+          "name": "Snowmine",
+          "plays": 11,
+          "url": "https://www.last.fm/music/Snowmine"
         },
         {
           "name": "Gold Fields",
