@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-21T17:01:14.374Z",
+  "syncedAt": "2026-12-22T15:11:19.803Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -270,7 +270,7 @@
       "season": "2026-27",
       "phase": "regular",
       "wins": 20,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
       "otLosses": 0,
       "division": {
@@ -278,19 +278,9 @@
         "rank": 1,
         "teams": 5
       },
-      "streak": "L2",
+      "streak": "L3",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-11-28T01:30Z",
-          "home": true,
-          "opponent": "Grizzlies",
-          "us": 109,
-          "them": 114,
-          "result": "L",
-          "extra": null,
-          "postseason": false
-        },
         {
           "date": "2026-11-30T02:00Z",
           "home": false,
@@ -380,13 +370,23 @@
           "result": "L",
           "extra": null,
           "postseason": false
+        },
+        {
+          "date": "2026-12-22T01:00Z",
+          "home": true,
+          "opponent": "Suns",
+          "us": 113,
+          "them": 119,
+          "result": "L",
+          "extra": null,
+          "postseason": false
         }
       ],
       "next": {
-        "date": "2026-12-22T01:00Z",
+        "date": "2026-12-24T01:00Z",
         "timeKnown": true,
-        "home": true,
-        "opponent": "Phoenix Suns",
+        "home": false,
+        "opponent": "Milwaukee Bucks",
         "seasonType": 2,
         "stage": null,
         "note": null
