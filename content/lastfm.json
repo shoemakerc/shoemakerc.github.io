@@ -1,23 +1,23 @@
 {
-  "syncedAt": "2026-12-23T15:14:23.859Z",
+  "syncedAt": "2026-12-23T17:34:21.938Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67181,
+  "totalPlays": 67183,
   "lastTrack": {
-    "name": "Kool Aid",
-    "artist": "Royel Otis",
-    "album": "Sofa Kings",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a59f13e0097200054932c8884ae2f15f.jpg",
-    "url": "https://www.last.fm/music/Royel+Otis/_/Kool+Aid",
-    "playedAt": 1797981888000
+    "name": "December, 1963 (Oh What a Night!)",
+    "artist": "The Four Seasons",
+    "album": "Who Loves You",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a07e5667d8c83653e5dec50699565b45.png",
+    "url": "https://www.last.fm/music/The+Four+Seasons/_/December,+1963+(Oh+What+a+Night!)",
+    "playedAt": 1798046799000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
     "to": "2026-12-23",
-    "plays": 207,
-    "artistCount": 105,
+    "plays": 209,
+    "artistCount": 107,
     "artists": [
       {
         "name": "SOFY",
@@ -231,7 +231,7 @@
       "year": 2020,
       "from": "2020-12-16",
       "to": "2020-12-23",
-      "plays": 286,
+      "plays": 291,
       "album": {
         "title": "These Four Walls",
         "artist": "We Were Promised Jetpacks",
@@ -247,7 +247,7 @@
         },
         {
           "name": "Young Fathers",
-          "plays": 18,
+          "plays": 20,
           "url": "https://www.last.fm/music/Young+Fathers"
         },
         {
@@ -261,7 +261,7 @@
       "year": 2019,
       "from": "2019-12-16",
       "to": "2019-12-23",
-      "plays": 62,
+      "plays": 59,
       "album": {
         "title": "You Won't Get What You Want",
         "artist": "Daughters",
@@ -276,14 +276,14 @@
           "url": "https://www.last.fm/music/Daughters"
         },
         {
-          "name": "The Notorious B.I.G.",
-          "plays": 7,
-          "url": "https://www.last.fm/music/The+Notorious+B.I.G."
-        },
-        {
           "name": "Spector",
           "plays": 6,
           "url": "https://www.last.fm/music/Spector"
+        },
+        {
+          "name": "A$AP Rocky",
+          "plays": 5,
+          "url": "https://www.last.fm/music/A%24AP+Rocky"
         }
       ]
     },
@@ -321,7 +321,7 @@
       "year": 2017,
       "from": "2017-12-16",
       "to": "2017-12-23",
-      "plays": 93,
+      "plays": 75,
       "album": {
         "title": "I'll Explain Later",
         "artist": "Hotel Apache",
@@ -351,7 +351,7 @@
       "year": 2016,
       "from": "2016-12-16",
       "to": "2016-12-23",
-      "plays": 60,
+      "plays": 56,
       "album": {
         "title": "\"Awaken, My Love!\"",
         "artist": "Childish Gambino",
@@ -366,14 +366,14 @@
           "url": "https://www.last.fm/music/Childish+Gambino"
         },
         {
-          "name": "Cuddle Magic",
-          "plays": 4,
-          "url": "https://www.last.fm/music/Cuddle+Magic"
-        },
-        {
           "name": "Eden",
           "plays": 4,
           "url": "https://www.last.fm/music/Eden"
+        },
+        {
+          "name": "Cuddle Magic",
+          "plays": 3,
+          "url": "https://www.last.fm/music/Cuddle+Magic"
         }
       ]
     },
@@ -411,7 +411,7 @@
       "year": 2014,
       "from": "2014-12-16",
       "to": "2014-12-23",
-      "plays": 127,
+      "plays": 129,
       "album": {
         "title": "Run the Jewels 2",
         "artist": "Run the Jewels",
@@ -426,14 +426,14 @@
           "url": "https://www.last.fm/music/Run+the+Jewels"
         },
         {
+          "name": "Buchanan",
+          "plays": 10,
+          "url": "https://www.last.fm/music/Buchanan"
+        },
+        {
           "name": "Gold Fields",
           "plays": 9,
           "url": "https://www.last.fm/music/Gold+Fields"
-        },
-        {
-          "name": "Eza",
-          "plays": 8,
-          "url": "https://www.last.fm/music/Eza"
         }
       ]
     }
