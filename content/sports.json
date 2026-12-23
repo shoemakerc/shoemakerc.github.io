@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-22T15:11:19.803Z",
+  "syncedAt": "2026-12-23T15:01:35.310Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -140,7 +140,7 @@
       "season": "2026-27",
       "phase": "regular",
       "wins": 24,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "otLosses": 7,
       "division": {
@@ -148,19 +148,9 @@
         "rank": 1,
         "teams": 8
       },
-      "streak": "L1",
+      "streak": "L2",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-11-29T19:00Z",
-          "home": false,
-          "opponent": "Blackhawks",
-          "us": 2,
-          "them": 3,
-          "result": "L",
-          "extra": null,
-          "postseason": false
-        },
         {
           "date": "2026-12-02T03:00Z",
           "home": false,
@@ -250,13 +240,23 @@
           "result": "OTL",
           "extra": "OT",
           "postseason": false
+        },
+        {
+          "date": "2026-12-23T01:00Z",
+          "home": true,
+          "opponent": "Kings",
+          "us": 3,
+          "them": 9,
+          "result": "L",
+          "extra": null,
+          "postseason": false
         }
       ],
       "next": {
-        "date": "2026-12-23T01:00Z",
+        "date": "2026-12-27T00:00Z",
         "timeKnown": true,
         "home": true,
-        "opponent": "Los Angeles Kings",
+        "opponent": "Winnipeg Jets",
         "seasonType": 2,
         "stage": null,
         "note": null
