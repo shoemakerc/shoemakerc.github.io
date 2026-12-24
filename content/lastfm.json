@@ -1,27 +1,27 @@
 {
-  "syncedAt": "2026-12-23T17:34:21.938Z",
+  "syncedAt": "2026-12-24T15:07:57.305Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67183,
+  "totalPlays": 67192,
   "lastTrack": {
-    "name": "December, 1963 (Oh What a Night!)",
-    "artist": "The Four Seasons",
-    "album": "Who Loves You",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a07e5667d8c83653e5dec50699565b45.png",
-    "url": "https://www.last.fm/music/The+Four+Seasons/_/December,+1963+(Oh+What+a+Night!)",
-    "playedAt": 1798046799000
+    "name": "Trounce",
+    "artist": "Jonathan Boulet",
+    "album": "We Keep The Beat, Found The Sound, See The Need, Start The Heart",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/ad3b1198ef674d9796108dbf739c267b.png",
+    "url": "https://www.last.fm/music/Jonathan+Boulet/_/Trounce",
+    "playedAt": 1798098623000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
-    "to": "2026-12-23",
-    "plays": 209,
-    "artistCount": 107,
+    "to": "2026-12-24",
+    "plays": 218,
+    "artistCount": 113,
     "artists": [
       {
         "name": "SOFY",
-        "plays": 17,
+        "plays": 18,
         "url": "https://www.last.fm/music/SOFY"
       },
       {
@@ -35,21 +35,21 @@
         "url": "https://www.last.fm/music/HAAi"
       },
       {
+        "name": "Bay Ledges",
+        "plays": 6,
+        "url": "https://www.last.fm/music/Bay+Ledges"
+      },
+      {
         "name": "SG Lewis",
         "plays": 6,
         "url": "https://www.last.fm/music/SG+Lewis"
-      },
-      {
-        "name": "Gilla Band",
-        "plays": 6,
-        "url": "https://www.last.fm/music/Gilla+Band"
       }
     ],
     "albums": [
       {
         "title": "How To Perform Magic",
         "artist": "SOFY",
-        "plays": 16,
+        "plays": 17,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cda97bd299e7ff73611fa37ad9aa3b.jpg",
         "url": "https://www.last.fm/music/SOFY/How+To+Perform+Magic"
       },
@@ -68,19 +68,19 @@
         "url": "https://www.last.fm/music/Mark+William+Lewis/mark+william+lewis"
       },
       {
-        "title": "Pugnello",
-        "artist": "Gilla Band",
-        "plays": 5,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e0ecfdfe9121d06a8e6f49eda1a72899.jpg",
-        "url": "https://www.last.fm/music/Gilla+Band/Pugnello"
+        "title": "Rivers",
+        "artist": "Bay Ledges",
+        "plays": 6,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3be181c1f1a1488dd63be246efd3b6e7.jpg",
+        "url": "https://www.last.fm/music/Bay+Ledges/Rivers"
       }
     ]
   },
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-12-16",
-      "to": "2025-12-23",
+      "from": "2025-12-17",
+      "to": "2025-12-24",
       "plays": 19,
       "album": {
         "title": "Perverted By Language (Expanded Edition)",
@@ -109,55 +109,55 @@
     },
     {
       "year": 2024,
-      "from": "2024-12-16",
-      "to": "2024-12-23",
-      "plays": 18,
+      "from": "2024-12-17",
+      "to": "2024-12-24",
+      "plays": 14,
       "album": {
-        "title": "Deep in View",
-        "artist": "Cola",
-        "plays": 2,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cbe684f5aeca0cb13ecc03848f334008.jpg",
-        "url": "https://www.last.fm/music/Cola/Deep+in+View"
+        "title": "Glenn Gould plays Schoenberg: Klavierstücke opp. 11, 19, 23, 33; Piano Suite op. 25; Piano Concerto op. 42; Fantasy for Violin & Piano op. 47; Ode to Napoleon Buonaparte op. 41; Lieder opp. 1; 2; 3; 6; 12; 14; 15; 48",
+        "artist": "Arnold Schoenberg",
+        "plays": 5,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/82872c3efb47c5960ebcb4fc9fe33308.jpg",
+        "url": "https://www.last.fm/music/Arnold+Schoenberg/Glenn+Gould+plays+Schoenberg%3A+Klavierst%C3%BCcke+opp.+11%2C+19%2C+23%2C+33%3B+Piano+Suite+op.+25%3B+Piano+Concerto+op.+42%3B+Fantasy+for+Violin+%26+Piano+op.+47%3B+Ode+to+Napoleon+Buonaparte+op.+41%3B+Lieder+opp.+1%3B+2%3B+3%3B+6%3B+12%3B+14%3B+15%3B+48"
       },
       "artists": [
+        {
+          "name": "Arnold Schoenberg",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Arnold+Schoenberg"
+        },
         {
           "name": "Pinegrove",
           "plays": 4,
           "url": "https://www.last.fm/music/Pinegrove"
         },
         {
-          "name": "Cola",
-          "plays": 2,
-          "url": "https://www.last.fm/music/Cola"
-        },
-        {
-          "name": "Lizzy McAlpine",
-          "plays": 2,
-          "url": "https://www.last.fm/music/Lizzy+McAlpine"
+          "name": "HighSchool",
+          "plays": 1,
+          "url": "https://www.last.fm/music/HighSchool"
         }
       ]
     },
     {
       "year": 2023,
-      "from": "2023-12-16",
-      "to": "2023-12-23",
-      "plays": 61,
+      "from": "2023-12-17",
+      "to": "2023-12-24",
+      "plays": 83,
       "album": {
         "title": "Shrimp Sessions 2",
         "artist": "Viagra Boys",
-        "plays": 7,
+        "plays": 8,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d23130268ce4ecff00acb73c36617ba4.jpg",
         "url": "https://www.last.fm/music/Viagra+Boys/Shrimp+Sessions+2"
       },
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 14,
+          "plays": 17,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
           "name": "Gilla Band",
-          "plays": 9,
+          "plays": 12,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -169,39 +169,39 @@
     },
     {
       "year": 2022,
-      "from": "2022-12-16",
-      "to": "2022-12-23",
-      "plays": 48,
+      "from": "2022-12-17",
+      "to": "2022-12-24",
+      "plays": 18,
       "album": {
-        "title": "The Four Trees",
-        "artist": "Caspian",
-        "plays": 13,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/69aa8423a2c7419d98d5f14def0db2bf.jpg",
-        "url": "https://www.last.fm/music/Caspian/The+Four+Trees"
+        "title": "Bewitched!",
+        "artist": "DJ Sabrina The Teenage DJ",
+        "plays": 2,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c8ab8cddd202b812e575d17ae1e7607e.jpg",
+        "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ/Bewitched!"
       },
       "artists": [
         {
-          "name": "Caspian",
-          "plays": 15,
-          "url": "https://www.last.fm/music/Caspian"
-        },
-        {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 3,
+          "plays": 2,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
-          "name": "The 1975",
-          "plays": 3,
-          "url": "https://www.last.fm/music/The+1975"
+          "name": "Caspian",
+          "plays": 2,
+          "url": "https://www.last.fm/music/Caspian"
+        },
+        {
+          "name": "The Heavy",
+          "plays": 1,
+          "url": "https://www.last.fm/music/The+Heavy"
         }
       ]
     },
     {
       "year": 2021,
-      "from": "2021-12-16",
-      "to": "2021-12-23",
-      "plays": 74,
+      "from": "2021-12-17",
+      "to": "2021-12-24",
+      "plays": 123,
       "album": {
         "title": "Nurture",
         "artist": "Porter Robinson",
@@ -216,22 +216,22 @@
           "url": "https://www.last.fm/music/Porter+Robinson"
         },
         {
-          "name": "Denzel Curry",
-          "plays": 4,
-          "url": "https://www.last.fm/music/Denzel+Curry"
+          "name": "Hammock",
+          "plays": 13,
+          "url": "https://www.last.fm/music/Hammock"
         },
         {
-          "name": "CHVRCHES",
-          "plays": 3,
-          "url": "https://www.last.fm/music/CHVRCHES"
+          "name": "You'll Never Get to Heaven",
+          "plays": 11,
+          "url": "https://www.last.fm/music/You'll+Never+Get+to+Heaven"
         }
       ]
     },
     {
       "year": 2020,
-      "from": "2020-12-16",
-      "to": "2020-12-23",
-      "plays": 291,
+      "from": "2020-12-17",
+      "to": "2020-12-24",
+      "plays": 287,
       "album": {
         "title": "These Four Walls",
         "artist": "We Were Promised Jetpacks",
@@ -259,26 +259,26 @@
     },
     {
       "year": 2019,
-      "from": "2019-12-16",
-      "to": "2019-12-23",
-      "plays": 59,
+      "from": "2019-12-17",
+      "to": "2019-12-24",
+      "plays": 58,
       "album": {
-        "title": "You Won't Get What You Want",
-        "artist": "Daughters",
-        "plays": 9,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/15e2aa6fbb9db93a7236039ae64ee1a3.jpg",
-        "url": "https://www.last.fm/music/Daughters/You+Won't+Get+What+You+Want"
+        "title": "Moth Boys",
+        "artist": "Spector",
+        "plays": 7,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/aec99b8085dd6dbe4e9d46b3a06a2b5c.jpg",
+        "url": "https://www.last.fm/music/Spector/Moth+Boys"
       },
       "artists": [
         {
-          "name": "Daughters",
-          "plays": 9,
-          "url": "https://www.last.fm/music/Daughters"
+          "name": "Spector",
+          "plays": 7,
+          "url": "https://www.last.fm/music/Spector"
         },
         {
-          "name": "Spector",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Spector"
+          "name": "Machine Gun Kelly",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Machine+Gun+Kelly"
         },
         {
           "name": "A$AP Rocky",
@@ -289,8 +289,8 @@
     },
     {
       "year": 2018,
-      "from": "2018-12-16",
-      "to": "2018-12-23",
+      "from": "2018-12-17",
+      "to": "2018-12-24",
       "plays": 67,
       "album": {
         "title": "Year of the Snitch",
@@ -319,39 +319,39 @@
     },
     {
       "year": 2017,
-      "from": "2017-12-16",
-      "to": "2017-12-23",
-      "plays": 75,
+      "from": "2017-12-17",
+      "to": "2017-12-24",
+      "plays": 30,
       "album": {
         "title": "I'll Explain Later",
         "artist": "Hotel Apache",
-        "plays": 3,
+        "plays": 4,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/710852977b3ae33bde67382a01b56eb7.jpg",
         "url": "https://www.last.fm/music/Hotel+Apache/I'll+Explain+Later"
       },
       "artists": [
         {
           "name": "Tennyson",
-          "plays": 4,
+          "plays": 5,
           "url": "https://www.last.fm/music/Tennyson"
+        },
+        {
+          "name": "Hotel Apache",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Hotel+Apache"
         },
         {
           "name": "BROCKHAMPTON",
           "plays": 4,
           "url": "https://www.last.fm/music/BROCKHAMPTON"
-        },
-        {
-          "name": "Hotel Apache",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Hotel+Apache"
         }
       ]
     },
     {
       "year": 2016,
-      "from": "2016-12-16",
-      "to": "2016-12-23",
-      "plays": 56,
+      "from": "2016-12-17",
+      "to": "2016-12-24",
+      "plays": 58,
       "album": {
         "title": "\"Awaken, My Love!\"",
         "artist": "Childish Gambino",
@@ -371,17 +371,17 @@
           "url": "https://www.last.fm/music/Eden"
         },
         {
-          "name": "Cuddle Magic",
+          "name": "Honors",
           "plays": 3,
-          "url": "https://www.last.fm/music/Cuddle+Magic"
+          "url": "https://www.last.fm/music/Honors"
         }
       ]
     },
     {
       "year": 2015,
-      "from": "2015-12-16",
-      "to": "2015-12-23",
-      "plays": 265,
+      "from": "2015-12-17",
+      "to": "2015-12-24",
+      "plays": 253,
       "album": {
         "title": "Carrie & Lowell",
         "artist": "Sufjan Stevens",
@@ -409,31 +409,31 @@
     },
     {
       "year": 2014,
-      "from": "2014-12-16",
-      "to": "2014-12-23",
-      "plays": 129,
+      "from": "2014-12-17",
+      "to": "2014-12-24",
+      "plays": 145,
       "album": {
         "title": "Run the Jewels 2",
         "artist": "Run the Jewels",
-        "plays": 13,
+        "plays": 14,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5591506667b045aac54e13f41def97b2.png",
         "url": "https://www.last.fm/music/Run+the+Jewels/Run+the+Jewels+2"
       },
       "artists": [
         {
           "name": "Run the Jewels",
-          "plays": 13,
+          "plays": 15,
           "url": "https://www.last.fm/music/Run+the+Jewels"
+        },
+        {
+          "name": "Gold Fields",
+          "plays": 10,
+          "url": "https://www.last.fm/music/Gold+Fields"
         },
         {
           "name": "Buchanan",
           "plays": 10,
           "url": "https://www.last.fm/music/Buchanan"
-        },
-        {
-          "name": "Gold Fields",
-          "plays": 9,
-          "url": "https://www.last.fm/music/Gold+Fields"
         }
       ]
     }
