@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-24T14:59:04.322Z",
+  "syncedAt": "2026-12-26T14:21:32.909Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -270,7 +270,7 @@
       "season": "2026-27",
       "phase": "regular",
       "wins": 21,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
       "otLosses": 0,
       "division": {
@@ -278,19 +278,9 @@
         "rank": 1,
         "teams": 5
       },
-      "streak": "W1",
+      "streak": "L1",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-12-02T04:00Z",
-          "home": false,
-          "opponent": "Trail Blazers",
-          "us": 113,
-          "them": 104,
-          "result": "W",
-          "extra": null,
-          "postseason": false
-        },
         {
           "date": "2026-12-03T03:30Z",
           "home": false,
@@ -380,13 +370,23 @@
           "result": "W",
           "extra": null,
           "postseason": false
+        },
+        {
+          "date": "2026-12-26T01:00Z",
+          "home": true,
+          "opponent": "Thunder",
+          "us": 107,
+          "them": 114,
+          "result": "L",
+          "extra": null,
+          "postseason": false
         }
       ],
       "next": {
-        "date": "2026-12-26T01:00Z",
+        "date": "2026-12-28T01:30Z",
         "timeKnown": true,
-        "home": true,
-        "opponent": "Oklahoma City Thunder",
+        "home": false,
+        "opponent": "Golden State Warriors",
         "seasonType": 2,
         "stage": null,
         "note": null
