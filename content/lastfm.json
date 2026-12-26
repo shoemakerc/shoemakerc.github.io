@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T14:27:52.835Z",
+  "syncedAt": "2026-12-26T16:39:20.434Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67206,
@@ -146,7 +146,7 @@
         "title": "Cave World",
         "artist": "Viagra Boys",
         "plays": 5,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/200a9c16025ea953cd378aeb44b8d6f8.jpg",
+        "image": null,
         "url": "https://www.last.fm/music/Viagra+Boys/Cave+World"
       },
       "artists": [
@@ -351,7 +351,7 @@
       "year": 2016,
       "from": "2016-12-19",
       "to": "2016-12-26",
-      "plays": 82,
+      "plays": 84,
       "album": {
         "title": "Human Spring",
         "artist": "Buchanan",
@@ -381,20 +381,15 @@
       "year": 2015,
       "from": "2015-12-19",
       "to": "2015-12-26",
-      "plays": 259,
+      "plays": 251,
       "album": {
-        "title": "James Blake",
-        "artist": "James Blake",
-        "plays": 26,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/811308d575da4fe9cfa5d582b5d36f47.jpg",
-        "url": "https://www.last.fm/music/James+Blake/James+Blake"
+        "title": "Carrie & Lowell",
+        "artist": "Sufjan Stevens",
+        "plays": 25,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7568c8fa48cc4fb6cf688fe89161f8a5.png",
+        "url": "https://www.last.fm/music/Sufjan+Stevens/Carrie+%26+Lowell"
       },
       "artists": [
-        {
-          "name": "James Blake",
-          "plays": 26,
-          "url": "https://www.last.fm/music/James+Blake"
-        },
         {
           "name": "Sufjan Stevens",
           "plays": 25,
@@ -404,6 +399,11 @@
           "name": "Balam Acab",
           "plays": 23,
           "url": "https://www.last.fm/music/Balam+Acab"
+        },
+        {
+          "name": "James Blake",
+          "plays": 15,
+          "url": "https://www.last.fm/music/James+Blake"
         }
       ]
     },
