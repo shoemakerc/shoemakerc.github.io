@@ -1,38 +1,38 @@
 {
-  "syncedAt": "2026-12-26T16:39:20.434Z",
+  "syncedAt": "2026-12-27T14:49:01.651Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67206,
+  "totalPlays": 67210,
   "lastTrack": {
-    "name": "DANCE...",
-    "artist": "Slayyyter",
-    "album": "WOR$T GIRL IN AMERICA",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d60a52a2d3e8eec7d9df29dc18d16ec2.png",
-    "url": "https://www.last.fm/music/Slayyyter/_/DANCE...",
-    "playedAt": 1798270217000
+    "name": "Mirror",
+    "artist": "Porter Robinson",
+    "album": "Nurture",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/557f8d10244850be317f4d2099f85ed0.png",
+    "url": "https://www.last.fm/music/Porter+Robinson/_/Mirror",
+    "playedAt": 1798349643000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
-    "to": "2026-12-26",
-    "plays": 232,
-    "artistCount": 120,
+    "to": "2026-12-27",
+    "plays": 236,
+    "artistCount": 122,
     "artists": [
       {
         "name": "SOFY",
-        "plays": 18,
+        "plays": 19,
         "url": "https://www.last.fm/music/SOFY"
+      },
+      {
+        "name": "Mark William Lewis",
+        "plays": 13,
+        "url": "https://www.last.fm/music/Mark+William+Lewis"
       },
       {
         "name": "HAAi",
         "plays": 12,
         "url": "https://www.last.fm/music/HAAi"
-      },
-      {
-        "name": "Mark William Lewis",
-        "plays": 12,
-        "url": "https://www.last.fm/music/Mark+William+Lewis"
       },
       {
         "name": "Bay Ledges",
@@ -49,7 +49,7 @@
       {
         "title": "How To Perform Magic",
         "artist": "SOFY",
-        "plays": 17,
+        "plays": 18,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cda97bd299e7ff73611fa37ad9aa3b.jpg",
         "url": "https://www.last.fm/music/SOFY/How+To+Perform+Magic"
       },
@@ -63,7 +63,7 @@
       {
         "title": "mark william lewis",
         "artist": "Mark William Lewis",
-        "plays": 9,
+        "plays": 10,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/64b1120b1eee7adec8197cd157ffdef2.png",
         "url": "https://www.last.fm/music/Mark+William+Lewis/mark+william+lewis"
       },
@@ -79,20 +79,20 @@
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-12-19",
-      "to": "2025-12-26",
-      "plays": 23,
+      "from": "2025-12-20",
+      "to": "2025-12-27",
+      "plays": 17,
       "album": {
-        "title": "Shrimp Sessions 2",
-        "artist": "Viagra Boys",
+        "title": "Perverted By Language (Expanded Edition)",
+        "artist": "The Fall",
         "plays": 2,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d23130268ce4ecff00acb73c36617ba4.jpg",
-        "url": "https://www.last.fm/music/Viagra+Boys/Shrimp+Sessions+2"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a7245236c6d2e46e88c526b21053a581.png",
+        "url": "https://www.last.fm/music/The+Fall/Perverted+By+Language+(Expanded+Edition)"
       },
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 3,
+          "plays": 2,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
@@ -109,9 +109,9 @@
     },
     {
       "year": 2024,
-      "from": "2024-12-19",
-      "to": "2024-12-26",
-      "plays": 18,
+      "from": "2024-12-20",
+      "to": "2024-12-27",
+      "plays": 17,
       "album": {
         "title": "Glenn Gould plays Schoenberg: Klavierstücke opp. 11, 19, 23, 33; Piano Suite op. 25; Piano Concerto op. 42; Fantasy for Violin & Piano op. 47; Ode to Napoleon Buonaparte op. 41; Lieder opp. 1; 2; 3; 6; 12; 14; 15; 48",
         "artist": "Arnold Schoenberg",
@@ -126,27 +126,27 @@
           "url": "https://www.last.fm/music/Arnold+Schoenberg"
         },
         {
+          "name": "Linkin Park",
+          "plays": 2,
+          "url": "https://www.last.fm/music/Linkin+Park"
+        },
+        {
           "name": "yeule",
           "plays": 2,
           "url": "https://www.last.fm/music/yeule"
-        },
-        {
-          "name": "HighSchool",
-          "plays": 2,
-          "url": "https://www.last.fm/music/HighSchool"
         }
       ]
     },
     {
       "year": 2023,
-      "from": "2023-12-19",
-      "to": "2023-12-26",
-      "plays": 50,
+      "from": "2023-12-20",
+      "to": "2023-12-27",
+      "plays": 53,
       "album": {
         "title": "Cave World",
         "artist": "Viagra Boys",
         "plays": 5,
-        "image": null,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/200a9c16025ea953cd378aeb44b8d6f8.jpg",
         "url": "https://www.last.fm/music/Viagra+Boys/Cave+World"
       },
       "artists": [
@@ -156,33 +156,33 @@
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
-          "name": "Gilla Band",
-          "plays": 8,
-          "url": "https://www.last.fm/music/Gilla+Band"
-        },
-        {
           "name": "Jane Remover",
           "plays": 3,
           "url": "https://www.last.fm/music/Jane+Remover"
+        },
+        {
+          "name": "Gilla Band",
+          "plays": 3,
+          "url": "https://www.last.fm/music/Gilla+Band"
         }
       ]
     },
     {
       "year": 2022,
-      "from": "2022-12-19",
-      "to": "2022-12-26",
+      "from": "2022-12-20",
+      "to": "2022-12-27",
       "plays": 31,
       "album": {
         "title": "Bewitched!",
         "artist": "DJ Sabrina The Teenage DJ",
-        "plays": 3,
+        "plays": 2,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c8ab8cddd202b812e575d17ae1e7607e.jpg",
         "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ/Bewitched!"
       },
       "artists": [
         {
           "name": "DJ Sabrina The Teenage DJ",
-          "plays": 3,
+          "plays": 2,
           "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         },
         {
@@ -199,8 +199,8 @@
     },
     {
       "year": 2021,
-      "from": "2021-12-19",
-      "to": "2021-12-26",
+      "from": "2021-12-20",
+      "to": "2021-12-27",
       "plays": 159,
       "album": {
         "title": "Mahler: Symphony No.7",
@@ -222,76 +222,76 @@
         },
         {
           "name": "Hammock",
-          "plays": 15,
+          "plays": 16,
           "url": "https://www.last.fm/music/Hammock"
         }
       ]
     },
     {
       "year": 2020,
-      "from": "2020-12-19",
-      "to": "2020-12-26",
-      "plays": 242,
+      "from": "2020-12-20",
+      "to": "2020-12-27",
+      "plays": 179,
       "album": {
         "title": "White Men Are Black Men Too",
         "artist": "Young Fathers",
-        "plays": 19,
+        "plays": 20,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6a76f44afa5645dac51148dd8fd157da.png",
         "url": "https://www.last.fm/music/Young+Fathers/White+Men+Are+Black+Men+Too"
       },
       "artists": [
         {
           "name": "Young Fathers",
-          "plays": 37,
+          "plays": 39,
           "url": "https://www.last.fm/music/Young+Fathers"
         },
         {
-          "name": "Beat Connection",
-          "plays": 22,
-          "url": "https://www.last.fm/music/Beat+Connection"
+          "name": "Arvo Pärt",
+          "plays": 13,
+          "url": "https://www.last.fm/music/Arvo+P%C3%A4rt"
         },
         {
-          "name": "We Were Promised Jetpacks",
-          "plays": 15,
-          "url": "https://www.last.fm/music/We+Were+Promised+Jetpacks"
+          "name": "Beat Connection",
+          "plays": 10,
+          "url": "https://www.last.fm/music/Beat+Connection"
         }
       ]
     },
     {
       "year": 2019,
-      "from": "2019-12-19",
-      "to": "2019-12-26",
-      "plays": 66,
+      "from": "2019-12-20",
+      "to": "2019-12-27",
+      "plays": 92,
       "album": {
-        "title": "blink-182",
-        "artist": "blink-182",
-        "plays": 6,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/66f1cec75fe04b7c869712c55fd24528.png",
-        "url": "https://www.last.fm/music/blink-182/blink-182"
+        "title": "Doris",
+        "artist": "Earl Sweatshirt",
+        "plays": 15,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b786192cd8fe4831a998946f3a5cb33b.png",
+        "url": "https://www.last.fm/music/Earl+Sweatshirt/Doris"
       },
       "artists": [
         {
-          "name": "Machine Gun Kelly",
-          "plays": 8,
-          "url": "https://www.last.fm/music/Machine+Gun+Kelly"
+          "name": "Earl Sweatshirt",
+          "plays": 15,
+          "url": "https://www.last.fm/music/Earl+Sweatshirt"
         },
         {
           "name": "blink-182",
-          "plays": 6,
+          "plays": 14,
           "url": "https://www.last.fm/music/blink-182"
         },
         {
-          "name": "Daughters",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Daughters"
+          "name": "Machine Gun Kelly",
+          "plays": 10,
+          "url": "https://www.last.fm/music/Machine+Gun+Kelly"
         }
       ]
     },
     {
       "year": 2018,
-      "from": "2018-12-19",
-      "to": "2018-12-26",
-      "plays": 67,
+      "from": "2018-12-20",
+      "to": "2018-12-27",
+      "plays": 51,
       "album": {
         "title": "Year of the Snitch",
         "artist": "Death Grips",
@@ -319,9 +319,9 @@
     },
     {
       "year": 2017,
-      "from": "2017-12-19",
-      "to": "2017-12-26",
-      "plays": 43,
+      "from": "2017-12-20",
+      "to": "2017-12-27",
+      "plays": 41,
       "album": {
         "title": "I'll Explain Later",
         "artist": "Hotel Apache",
@@ -336,22 +336,22 @@
           "url": "https://www.last.fm/music/Hotel+Apache"
         },
         {
-          "name": "BROCKHAMPTON",
-          "plays": 6,
-          "url": "https://www.last.fm/music/BROCKHAMPTON"
-        },
-        {
           "name": "Tennyson",
           "plays": 5,
           "url": "https://www.last.fm/music/Tennyson"
+        },
+        {
+          "name": "Glowbug",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Glowbug"
         }
       ]
     },
     {
       "year": 2016,
-      "from": "2016-12-19",
-      "to": "2016-12-26",
-      "plays": 84,
+      "from": "2016-12-20",
+      "to": "2016-12-27",
+      "plays": 88,
       "album": {
         "title": "Human Spring",
         "artist": "Buchanan",
@@ -371,47 +371,47 @@
           "url": "https://www.last.fm/music/Childish+Gambino"
         },
         {
-          "name": "Eden",
-          "plays": 4,
-          "url": "https://www.last.fm/music/Eden"
+          "name": "Radiohead",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Radiohead"
         }
       ]
     },
     {
       "year": 2015,
-      "from": "2015-12-19",
-      "to": "2015-12-26",
-      "plays": 251,
+      "from": "2015-12-20",
+      "to": "2015-12-27",
+      "plays": 285,
       "album": {
         "title": "Carrie & Lowell",
         "artist": "Sufjan Stevens",
-        "plays": 25,
+        "plays": 30,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7568c8fa48cc4fb6cf688fe89161f8a5.png",
         "url": "https://www.last.fm/music/Sufjan+Stevens/Carrie+%26+Lowell"
       },
       "artists": [
         {
           "name": "Sufjan Stevens",
-          "plays": 25,
+          "plays": 30,
           "url": "https://www.last.fm/music/Sufjan+Stevens"
         },
         {
-          "name": "Balam Acab",
-          "plays": 23,
-          "url": "https://www.last.fm/music/Balam+Acab"
+          "name": "James Blake",
+          "plays": 20,
+          "url": "https://www.last.fm/music/James+Blake"
         },
         {
-          "name": "James Blake",
-          "plays": 15,
-          "url": "https://www.last.fm/music/James+Blake"
+          "name": "Sylvan Esso",
+          "plays": 17,
+          "url": "https://www.last.fm/music/Sylvan+Esso"
         }
       ]
     },
     {
       "year": 2014,
-      "from": "2014-12-19",
-      "to": "2014-12-26",
-      "plays": 168,
+      "from": "2014-12-20",
+      "to": "2014-12-27",
+      "plays": 186,
       "album": {
         "title": "Human Spring",
         "artist": "Buchanan",
