@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T14:21:32.909Z",
+  "syncedAt": "2026-12-27T14:43:17.803Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -140,7 +140,7 @@
       "season": "2026-27",
       "phase": "regular",
       "wins": 24,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "otLosses": 7,
       "division": {
@@ -148,19 +148,9 @@
         "rank": 1,
         "teams": 8
       },
-      "streak": "L2",
+      "streak": "L3",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-12-02T03:00Z",
-          "home": false,
-          "opponent": "Ducks",
-          "us": 5,
-          "them": 4,
-          "result": "W",
-          "extra": "OT",
-          "postseason": false
-        },
         {
           "date": "2026-12-04T03:00Z",
           "home": false,
@@ -250,13 +240,23 @@
           "result": "L",
           "extra": null,
           "postseason": false
+        },
+        {
+          "date": "2026-12-27T00:00Z",
+          "home": true,
+          "opponent": "Jets",
+          "us": 2,
+          "them": 3,
+          "result": "L",
+          "extra": null,
+          "postseason": false
         }
       ],
       "next": {
-        "date": "2026-12-27T00:00Z",
+        "date": "2026-12-28T19:00Z",
         "timeKnown": true,
         "home": true,
-        "opponent": "Winnipeg Jets",
+        "opponent": "Vegas Golden Knights",
         "seasonType": 2,
         "stage": null,
         "note": null
@@ -400,7 +400,7 @@
       "season": "2026",
       "phase": "regular",
       "wins": 10,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "otLosses": 0,
       "division": {
@@ -408,19 +408,9 @@
         "rank": 3,
         "teams": 4
       },
-      "streak": "L1",
+      "streak": "L2",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-10-11T17:00Z",
-          "home": false,
-          "opponent": "Saints",
-          "us": 23,
-          "them": 13,
-          "result": "W",
-          "extra": null,
-          "postseason": false
-        },
         {
           "date": "2026-10-25T17:00Z",
           "home": true,
@@ -510,13 +500,23 @@
           "result": "L",
           "extra": null,
           "postseason": false
+        },
+        {
+          "date": "2026-12-27T01:00Z",
+          "home": true,
+          "opponent": "Commanders",
+          "us": 10,
+          "them": 17,
+          "result": "L",
+          "extra": null,
+          "postseason": false
         }
       ],
       "next": {
-        "date": "2026-12-27T01:00Z",
+        "date": "2027-01-03T18:00Z",
         "timeKnown": true,
-        "home": true,
-        "opponent": "Washington Commanders",
+        "home": false,
+        "opponent": "New York Jets",
         "seasonType": 2,
         "stage": null,
         "note": null
