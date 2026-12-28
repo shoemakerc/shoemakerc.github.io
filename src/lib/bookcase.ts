@@ -2,6 +2,8 @@ import {
   authorSortKey,
   editionKey,
   getLibrary,
+  progressOf,
+  readNotedProgress,
   readSnapshot,
   type GoodreadsBook,
 } from "@/lib/reading";
@@ -147,6 +149,7 @@ export function getKindle(): Ebook[] {
       .map((book) => editionKey(book.title)),
   );
   const byAuthor = (book: GoodreadsBook) => authorSortKey(`by ${book.author}`);
+  const noted = readNotedProgress();
   return readSnapshot()
     .books.filter((book) => book.tags.includes("kindle"))
     .sort(
@@ -169,7 +172,7 @@ export function getKindle(): Ebook[] {
           : read.has(editionKey(book.title))
             ? "read"
             : "unread",
-        percent: underWay ? (book.progress?.percent ?? null) : null,
+        percent: underWay ? (progressOf(book, noted)?.percent ?? null) : null,
       };
     });
 }

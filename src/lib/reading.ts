@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-// Three sources make up the shelf:
+// Four sources make up the shelf:
 //
 // - content/goodreads.json, a snapshot of the Goodreads shelves written by
 //   scripts/sync-goodreads.mjs. This is where reading gets tracked now.
@@ -13,6 +13,10 @@ import path from "node:path";
 //   written by scripts/import-storygraph.mjs. Ratings there go in quarter
 //   stars rather than whole ones, so they win over Goodreads' ratings.
 //
+// - content/progress.md, the page I'm on in whatever I'm reading, kept by
+//   hand. Goodreads used to supply this from its status updates, and since
+//   December 2026 only shows those to a browser.
+//
 // A book on both lists takes its details from Goodreads. A book that is only
 // on the old list still shows up, just without a cover or a Goodreads rating.
 // The StoryGraph only adds ratings: it never changes which books there are or
@@ -20,14 +24,19 @@ import path from "node:path";
 
 export type Status = "reading" | "paused" | "read" | "to-read" | "dnf";
 
-/** How far into a book the latest Goodreads status update got. */
+/**
+ * How far into a book I am: from content/progress.md where the book is in
+ * it, or else from the last Goodreads status update the sync could read.
+ */
 export type Progress = {
-  /** The page reached, of how many. Null when the update only gave a percentage. */
+  /** The page reached, of how many. Null when all there is is a percentage. */
   page: number | null;
   pages: number | null;
   percent: number;
-  /** ISO date of the update. */
-  date: string;
+  /** ISO date it was true on. Null for a page noted by hand with no date. */
+  date: string | null;
+  /** Where in content/progress.md, for a page noted there: nearer the top is more recent. */
+  line?: number;
 };
 
 export type Book = {
@@ -247,6 +256,94 @@ function readStoryGraph(): StoryGraphSnapshot | null {
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
 }
 
+type Noted = Pick<Progress, "page" | "pages" | "date"> & { percent: number | null; line: number };
+
+/**
+ * A day written by hand: "2026-12-27", "Dec 27, 2026" or just "Dec 27", which
+ * is the latest one that isn't in the future.
+ */
+function parseDay(text: string, today: Date): string | null {
+  const iso = (date: Date) =>
+    [date.getFullYear(), date.getMonth() + 1, date.getDate()]
+      .map((part) => String(part).padStart(2, "0"))
+      .join("-");
+  if (/^\d{4}-\d{2}-\d{2}$/.test(text)) return text;
+  const hasYear = /\b\d{4}\b/.test(text);
+  const day = new Date(hasYear ? text : `${text} ${today.getFullYear()}`);
+  if (Number.isNaN(day.getTime())) return null;
+  if (!hasYear && day > today) day.setFullYear(day.getFullYear() - 1);
+  return iso(day);
+}
+
+/**
+ * The pages noted in content/progress.md, by book. One list item to a book:
+ *
+ *   - Infinite Jest: 601
+ *   - Oblomov: 120 of 496 (Dec 27)
+ *   - The Meaning of Anxiety: 30%
+ *
+ * Anything that isn't a list item is there to be read, not parsed, and an
+ * item with nothing after the colon is a book waiting for its first page.
+ */
+export function readNotedProgress(): Map<string, Noted> {
+  const file = path.join(process.cwd(), "content", "progress.md");
+  const noted = new Map<string, Noted>();
+  if (!fs.existsSync(file)) return noted;
+  const today = new Date();
+  fs.readFileSync(file, "utf8")
+    .split("\n")
+    .forEach((text, line) => {
+      // The title runs to the last colon, so a subtitle can stay in it.
+      const item = text.match(/^\s*[-*]\s+(.*):\s*([^:]*)$/);
+      if (!item?.[2].trim()) return;
+      const [, title, rest] = item;
+      const when = rest.match(/\(([^)]*)\)\s*$/);
+      const place = rest.replace(/\([^)]*\)\s*$/, "").replace(/,/g, "").trim();
+      const paged = place.match(/^(?:p\.?\s*|page\s+)?(\d+)(?:\s*(?:of|\/)\s*(\d+))?$/i);
+      const percent = place.match(/^(\d+(?:\.\d+)?)\s*%$/);
+      const date = when ? parseDay(when[1].trim(), today) : null;
+      if ((!paged && !percent) || (when && !date)) {
+        console.warn(`content/progress.md, line ${line + 1}: can't read "${rest.trim()}"`);
+        return;
+      }
+      noted.set(editionKey(title), {
+        page: paged ? Number(paged[1]) : null,
+        pages: paged?.[2] ? Number(paged[2]) : null,
+        percent: percent ? Math.round(Number(percent[1])) : null,
+        date,
+        line,
+      });
+    });
+  return noted;
+}
+
+/**
+ * How far into a book I am. A page noted by hand wins over what Goodreads
+ * last said, unless it's the same page, when Goodreads' date for it stands.
+ */
+export function progressOf(
+  book: Pick<GoodreadsBook, "title" | "pages" | "progress">,
+  noted: Map<string, Noted>,
+): Progress | null {
+  const known = book.progress ?? null;
+  const note = noted.get(editionKey(book.title));
+  if (!note) return known;
+  const pages = note.pages ?? known?.pages ?? book.pages;
+  const percent =
+    note.percent ?? (note.page != null && pages ? Math.round((100 * note.page) / pages) : null);
+  // A page with no page count to measure it against says nothing.
+  if (percent == null) return known;
+  const same = note.page != null ? known?.page === note.page : known?.percent === percent;
+  if (known && same && !note.date) return known;
+  return {
+    page: note.page,
+    pages: note.page != null ? pages : null,
+    percent: Math.min(percent, 100),
+    date: note.date,
+    line: note.line,
+  };
+}
+
 const shelfStatus = (book: GoodreadsBook): Status =>
   book.shelf === "currently-reading"
     ? book.tags.includes("paused")
@@ -289,6 +386,7 @@ export type Library = {
 
 export function getLibrary(): Library {
   const snapshot = readSnapshot();
+  const noted = readNotedProgress();
   const byKey = new Map<string, Book>();
 
   for (const gr of snapshot.books) {
@@ -303,7 +401,8 @@ export function getLibrary(): Library {
       dateRead: gr.dateRead,
       dateAdded: gr.dateAdded,
       pages: gr.pages,
-      progress: gr.progress ?? null,
+      // Only a book that's under way is any distance in.
+      progress: gr.shelf === "currently-reading" ? progressOf(gr, noted) : null,
       cover: gr.cover,
       url: gr.url,
       owned: gr.tags.includes("owned"),
