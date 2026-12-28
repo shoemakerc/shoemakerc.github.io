@@ -1,6 +1,6 @@
 {
   "profile": "https://www.goodreads.com/user/show/166556608",
-  "syncedAt": "2026-12-08T20:23:40.785Z",
+  "syncedAt": "2026-12-28T06:58:58.442Z",
   "uncovered": {
     "kindle": 2,
     "to-read": 2
@@ -1390,7 +1390,7 @@
       "dateAdded": "2023-06-08",
       "pages": 1276,
       "year": 1846,
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1724863997l/7126._SY300_.jpg",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1797886506l/7126._SY300_.jpg",
       "url": "https://www.goodreads.com/book/show/7126"
     },
     {
@@ -4826,6 +4826,23 @@
       "url": "https://www.goodreads.com/book/show/174361"
     },
     {
+      "id": "175675",
+      "reviewId": "9206935212",
+      "title": "Ragtime",
+      "series": null,
+      "seriesNumber": null,
+      "author": "E.L. Doctorow",
+      "shelf": "to-read",
+      "tags": [],
+      "rating": null,
+      "dateRead": null,
+      "dateAdded": "2026-12-28",
+      "pages": 320,
+      "year": 1975,
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1320531790l/175675._SY300_.jpg",
+      "url": "https://www.goodreads.com/book/show/175675"
+    },
+    {
       "id": "179609",
       "reviewId": "7124816285",
       "title": "Imperialism: The Highest Stage of Capitalism",
@@ -5969,6 +5986,23 @@
       }
     },
     {
+      "id": "594913",
+      "reviewId": "9215794933",
+      "title": "The Sorrows of Young Werther",
+      "series": null,
+      "seriesNumber": null,
+      "author": "Johann Wolfgang von Goethe",
+      "shelf": "currently-reading",
+      "tags": [],
+      "rating": null,
+      "dateRead": null,
+      "dateAdded": "2026-12-28",
+      "pages": 164,
+      "year": 1774,
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1334963159l/594913._SY300_.jpg",
+      "url": "https://www.goodreads.com/book/show/594913"
+    },
+    {
       "id": "607639",
       "reviewId": "7130092474",
       "title": "The Beach",
@@ -6001,6 +6035,23 @@
       "year": 1958,
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1376481466l/625094._SY300_.jpg",
       "url": "https://www.goodreads.com/book/show/625094"
+    },
+    {
+      "id": "646141",
+      "reviewId": "9216781557",
+      "title": "The Courage to Create",
+      "series": null,
+      "seriesNumber": null,
+      "author": "Rollo May",
+      "shelf": "to-read",
+      "tags": [],
+      "rating": null,
+      "dateRead": null,
+      "dateAdded": "2026-12-28",
+      "pages": 144,
+      "year": 1975,
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1347469826l/646141._SY300_.jpg",
+      "url": "https://www.goodreads.com/book/show/646141"
     },
     {
       "id": "646453",
@@ -6087,23 +6138,17 @@
       "series": null,
       "seriesNumber": null,
       "author": "James Joyce",
-      "shelf": "currently-reading",
+      "shelf": "read",
       "tags": [
         "owned"
       ],
-      "rating": null,
-      "dateRead": null,
+      "rating": 4.5,
+      "dateRead": "2026-12-28",
       "dateAdded": "2026-09-01",
       "pages": 317,
       "year": 1914,
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1309209457l/764450._SY300_.jpg",
       "url": "https://www.goodreads.com/book/show/764450",
-      "progress": {
-        "page": 49,
-        "pages": 317,
-        "percent": 15,
-        "date": "2026-11-13"
-      },
       "edition": {
         "format": "Paperback",
         "publisher": "Penguin Books",
@@ -9874,6 +9919,23 @@
         "height": null,
         "thickness": null
       }
+    },
+    {
+      "id": "25440225",
+      "reviewId": "9215843121",
+      "title": "One Man Against the World: The Tragedy of Richard Nixon",
+      "series": null,
+      "seriesNumber": null,
+      "author": "Tim Weiner",
+      "shelf": "to-read",
+      "tags": [],
+      "rating": null,
+      "dateRead": null,
+      "dateAdded": "2026-12-28",
+      "pages": 369,
+      "year": 2015,
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1430171577l/25440225._SY300_.jpg",
+      "url": "https://www.goodreads.com/book/show/25440225"
     },
     {
       "id": "25490360",

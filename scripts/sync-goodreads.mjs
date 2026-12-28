@@ -28,6 +28,13 @@
 //   same edition instead, where it's owned (so its ISBN is known) and Open
 //   Library has one. The pages show a title in type for a book with neither.
 //
+// Since December 2026 Goodreads asks for a browser check before it shows a
+// script the profile page (where the shelf counts came from) or the status
+// updates. The sync doesn't try to pass for a browser: it goes by the widgets
+// alone, which is enough for everything but a shelf of more than about 400
+// books, where it can add books and move them but can't tell that one has
+// gone, and it leaves each book's progress as it last knew it.
+//
 // What it can't see: a book with no cover on Goodreads (the widget leaves
 // those out, so one the snapshot has stays as it is, and one it doesn't have
 // is only ever counted, in `uncovered`), a changed rating on a
@@ -48,6 +55,8 @@ const PROFILE = `https://www.goodreads.com/user/show/${USER_ID}`;
 const WIDGET = `https://www.goodreads.com/review/grid_widget/${USER_ID}`;
 /** The most books the widget returns, whatever num_books says. It has no pages. */
 const WIDGET_MAX = 200;
+/** How far short of full a widget has to be before it's taken to hold a whole shelf. */
+const WIDGET_SLACK = 5;
 /** Orders to ask for, first to last and last to first, to reach all of a shelf longer than that. */
 const SORTS = ["date_added", "title", "author", "date_pub", "num_pages", "avg_rating"];
 
@@ -77,8 +86,12 @@ function coverCandidates(url) {
 }
 
 /**
- * The text at a URL, or null for a 404 when `optional`. Goodreads answers the
- * odd request with a 503, or with nothing at all, so this tries a few times.
+ * The text at a URL. Goodreads answers the odd request with a 503, or with
+ * nothing at all, so this tries a few times. Some of its pages it now only
+ * shows to a browser: a script gets an empty 202 and a header asking for a
+ * check it can't do, and shouldn't try to get around. That, like a 404, is
+ * null when the page is `optional` and an error when the sync can't do
+ * without it.
  */
 async function get(url, { optional = false, agent = "shoemakerc.github.io reading sync" } = {}) {
   for (let attempt = 1; ; attempt++) {
@@ -87,7 +100,9 @@ async function get(url, { optional = false, agent = "shoemakerc.github.io readin
     const res = await fetch(url, { headers: { "User-Agent": agent } }).catch(() => null);
     const text = res?.ok ? await res.text().catch(() => "") : "";
     if (text) return text;
-    if (optional && res?.status === 404) return null;
+    const browsersOnly = res?.status === 202 && res.headers.has("x-amzn-waf-action");
+    if (optional && (browsersOnly || res?.status === 404)) return null;
+    if (browsersOnly) throw new Error(`${url} → Goodreads only shows this to a browser now`);
     const passing = !res || res.ok || res.status === 429 || res.status >= 500;
     if (!passing || attempt === 4) {
       throw new Error(`${url} → ${!res ? "no response" : res.ok ? "an empty page" : `HTTP ${res.status}`}`);
@@ -95,9 +110,13 @@ async function get(url, { optional = false, agent = "shoemakerc.github.io readin
   }
 }
 
-/** How many books the profile page says each shelf and each tag holds. */
+/**
+ * How many books the profile page says each shelf and each tag holds, or null
+ * now that Goodreads keeps that page for browsers.
+ */
 async function fetchCounts() {
-  const html = await get(PROFILE);
+  const html = await get(PROFILE, { optional: true });
+  if (html == null) return null;
   const counts = { shelf: new Map(), tag: new Map() };
   const link = new RegExp(`/review/list/${USER_ID}\\?(shelf|tag)=([^"]+)">[^<(]*\\(([\\d,]+)\\)`, "g");
   for (const [, kind, name, count] of html.matchAll(link)) {
@@ -159,10 +178,24 @@ async function fetchShelf(shelf, count, known, orders = ["date_added"]) {
     }
   };
   for (const sort of orders) await add(sort, "d");
-  if (count > WIDGET_MAX) {
-    for (const sort of [...orders, ...SORTS]) {
+  // Without a count to go by, a widget that comes back well short of full has
+  // the whole shelf in it. The books it leaves out for having no cover count
+  // towards its 200, so allow for those.
+  const room = hidden() + (uncovered[shelf] ?? 0) + WIDGET_SLACK;
+  const long = count != null ? count > WIDGET_MAX : lists.get(`${orders[0]}:d`).length + room >= WIDGET_MAX;
+  // A shelf up to two widgets long is all there once the titles read forwards
+  // and the titles read backwards meet in the middle. Titles rarely tie, and a
+  // few books in common rule out a tie at the join.
+  const meets = () => {
+    const forwards = new Set(lists.get("title:a")?.map((entry) => entry.reviewId));
+    const both = lists.get("title:d")?.filter((entry) => forwards.has(entry.reviewId)) ?? [];
+    return both.length >= WIDGET_SLACK;
+  };
+  if (long) {
+    for (const sort of count != null ? [...orders, ...SORTS] : ["title", ...orders, ...SORTS]) {
       for (const order of ["a", "d"]) {
-        if (seen.size + hidden() + (uncovered[shelf] ?? 0) < count) await add(sort, order);
+        const enough = count != null ? seen.size + hidden() + (uncovered[shelf] ?? 0) >= count : meets();
+        if (!enough) await add(sort, order);
       }
     }
   }
@@ -175,8 +208,13 @@ async function fetchShelf(shelf, count, known, orders = ["date_added"]) {
   const short = count == null ? null : count - seen.size - hidden();
   // A shelf that fits in one widget came back whole, whatever the count says:
   // a book it doesn't show isn't there, or has no cover. A longer shelf is
-  // pieced together from several, and is whole only if the count bears it out.
-  const complete = count != null && (count <= WIDGET_MAX || short === (uncovered[shelf] ?? 0));
+  // pieced together from several, and is whole only if the count bears it
+  // out, or with no count, if it's short enough for two widgets to span.
+  let complete = count != null ? count <= WIDGET_MAX || short === (uncovered[shelf] ?? 0) : !long || meets();
+  // With no count to contradict it, a widget that has lost most of a shelf
+  // overnight is likelier a bad answer than a clear-out, and isn't believed.
+  const before = known.filter(hasCover).length;
+  if (count == null && seen.size < before / 2) complete = false;
   // On a longer shelf a shortfall could as well be a known book the widgets
   // missed, so it only counts as coverless books when no known book is missing.
   const missing = known.some((book) => hasCover(book) && !shown(book));
@@ -190,7 +228,11 @@ async function fetchShelf(shelf, count, known, orders = ["date_added"]) {
       (uncovered[shelf] ? `, and ${uncovered[shelf]} more that Goodreads counts but doesn't show` : ""),
   );
   if (!complete) {
-    console.warn(`  Goodreads counts ${count ?? "?"}. Books the widget doesn't show stay as they were.`);
+    console.warn(
+      count != null
+        ? `  Goodreads counts ${count}. Books the widget doesn't show stay as they were.`
+        : `  Too much to be sure of seeing whole without Goodreads' count. Books the widget doesn't show stay as they were.`,
+    );
   }
   return { seen, lists, complete };
 }
@@ -293,7 +335,11 @@ function statusDate(when) {
 async function fetchProgress(since) {
   const progress = new Map();
   for (let page = 1; page <= MAX_STATUS_PAGES; page++) {
-    const html = await get(`${STATUSES}?page=${page}&at=${started}`);
+    const html = await get(`${STATUSES}?page=${page}&at=${started}`, { optional: true });
+    if (html == null) {
+      console.warn("Goodreads keeps the status updates for browsers, so how far along each book is stays as it was.");
+      break;
+    }
     let oldest = null;
     // One update at a time, so that a line missing from one can't borrow the next one's.
     for (const update of html.split('id="user_status_').slice(1)) {
@@ -327,23 +373,27 @@ const previousOf = (entry) => byReview.get(entry.reviewId) ?? byId.get(entry.id)
 const uncovered = { ...previous?.uncovered };
 
 const counts = await fetchCounts();
+if (!counts) {
+  console.warn("Goodreads keeps the profile page for browsers, so there are no shelf counts: going by the widgets alone.");
+}
 
 const shelves = new Map();
 for (const shelf of SHELVES) {
   const orders = shelf === "read" ? ["date_read", "rating"] : ["date_added"];
   const known = previousBooks.filter((b) => b.shelf === shelf);
-  shelves.set(shelf, await fetchShelf(shelf, counts.shelf.get(shelf), known, orders));
+  shelves.set(shelf, await fetchShelf(shelf, counts?.shelf.get(shelf), known, orders));
 }
 if (shelves.get("read").seen.size === 0) {
   // A public profile always has read books; an empty result means something broke.
   throw new Error("No read books came back; refusing to overwrite the snapshot.");
 }
 
-const tagNames = [...new Set([...counts.tag.keys(), ...previousBooks.flatMap((b) => b.tags)])];
+// Without the profile's list of them, the tags are the ones already in use.
+const tagNames = [...new Set([...(counts?.tag.keys() ?? []), ...previousBooks.flatMap((b) => b.tags)])];
 const tags = new Map();
 for (const tag of tagNames) {
   const known = previousBooks.filter((b) => b.tags.includes(tag));
-  tags.set(tag, await fetchShelf(tag, counts.tag.get(tag), known));
+  tags.set(tag, await fetchShelf(tag, counts?.tag.get(tag), known));
 }
 
 const byNewId = new Map();
