@@ -285,7 +285,7 @@ function Slab({ book }: { book: Book }) {
   const label = [
     `${title} ${book.byline}.`,
     !progress
-      ? "Not started."
+      ? "No page recorded."
       : progress.page && progress.pages
         ? `Page ${count.format(progress.page)} of ${count.format(progress.pages)},`
         : `${progress.percent}% read,`,
