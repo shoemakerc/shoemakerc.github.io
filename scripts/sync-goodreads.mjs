@@ -24,6 +24,10 @@
 //   An edition can also carry `classic`, set by hand, to shelve a book with
 //   the classics or keep it out of them whatever its year says.
 //
+// - A book whose Goodreads cover won't load gets Open Library's cover of the
+//   same edition instead, where it's owned (so its ISBN is known) and Open
+//   Library has one. The pages show a title in type for a book with neither.
+//
 // What it can't see: a book with no cover on Goodreads (the widget leaves
 // those out, so one the snapshot has stays as it is, and one it doesn't have
 // is only ever counted, in `uncovered`), a changed rating on a
@@ -125,7 +129,12 @@ async function fetchWidget(shelf, sort, order) {
   return entries;
 }
 
-const hasCover = (book) => /^https?:/.test(book.cover ?? "");
+/** Where the stand-in covers come from, for books Goodreads has none for. */
+const SPARE_COVERS = "https://covers.openlibrary.org/";
+
+// Whether Goodreads has a cover for the book, which is what decides whether
+// the widget shows it. One of our own, or Open Library's, doesn't count.
+const hasCover = (book) => /^https?:/.test(book.cover ?? "") && !book.cover.startsWith(SPARE_COVERS);
 
 /**
  * Every book the widget will show from a shelf (or tag) that the profile says
@@ -242,6 +251,20 @@ async function fetchSize(isbn) {
   const thickness = thick && !(perUnit === 2.54 && Number.isInteger(thick)) ? cm(thick) : null;
   if (height < 10 || height > 40) return null;
   return { height, thickness: thickness >= 0.3 && thickness <= 12 ? thickness : null };
+}
+
+/**
+ * Open Library's cover for the edition with this ISBN, or null where it has
+ * none: the stand-in for a book whose Goodreads cover is missing or won't
+ * load. Only an owned book has had its ISBN looked up.
+ */
+async function fetchSpareCover(isbn) {
+  if (!isbn) return null;
+  const url = `${SPARE_COVERS}b/isbn/${isbn}-L.jpg`;
+  // Asked plainly, Open Library answers for a cover it doesn't have with a
+  // blank image. This way it's a 404.
+  const res = await fetch(`${url}?default=false`, { headers: { "User-Agent": "reading-sync" } }).catch(() => null);
+  return res?.ok ? url : null;
 }
 
 const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -485,7 +508,10 @@ for (const book of books) {
     continue;
   }
   // A book the widgets didn't show keeps the cover it had.
-  if (!Array.isArray(book.cover)) continue;
+  if (!Array.isArray(book.cover)) {
+    book.cover ??= await fetchSpareCover(book.edition?.isbn);
+    continue;
+  }
   const candidates = book.cover;
   const known = byId.get(book.id)?.cover;
   if (known && candidates.includes(known)) {
@@ -500,6 +526,8 @@ for (const book of books) {
       break;
     }
   }
+  book.cover ??= await fetchSpareCover(book.edition?.isbn);
+  if (book.cover && !candidates.includes(book.cover)) console.log(`  Cover from Open Library: ${book.title}`);
 }
 const unshown = Object.fromEntries(Object.entries(uncovered).sort());
 const alike = (a, b) => JSON.stringify(a) === JSON.stringify(b);
