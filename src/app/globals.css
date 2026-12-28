@@ -963,6 +963,300 @@ a.volume:hover {
   }
 }
 
+/* ---------- A book off the shelf ---------- */
+
+/* src/components/pulled-book.tsx: the book that a click takes down, held up
+   in the middle of the screen over everything else. */
+
+/* A length, so that the book can ease into the shape of its cover if the
+   cover turns up after the book is already out. */
+@property --pulled-width {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+
+.pulled {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 1.5rem;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  overflow: hidden;
+  transition: --pulled-width 240ms ease;
+}
+
+.pulled[open] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.75rem;
+}
+
+.pulled::backdrop {
+  background: none;
+}
+
+/* The shelves, out of focus behind the book. A click on them puts it back. */
+.pulled-veil {
+  position: absolute;
+  inset: 0;
+  background: color-mix(in srgb, var(--paper) 86%, transparent);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+
+/* Carries the book between the shelf and the middle of the screen, flat:
+   the turning happens inside, seen from straight ahead wherever it is. */
+.pulled-mover {
+  position: relative;
+  flex: none;
+  will-change: transform;
+}
+
+.pulled-stage {
+  perspective: 1400px;
+}
+
+/* As wide and tall as its cover and as thick as its spine. */
+.pulled-book {
+  position: relative;
+  width: var(--pulled-width);
+  height: var(--pulled-height);
+  transform-style: preserve-3d;
+}
+
+.pulled-face {
+  position: absolute;
+  display: block;
+  backface-visibility: hidden;
+}
+
+/* A book that's only an outline on the shelf isn't see-through in the hand. */
+.pulled-face.spine-owned,
+.pulled-face.spine-unowned {
+  background: var(--paper);
+}
+
+.pulled-front,
+.pulled-back {
+  inset: 0;
+}
+
+/* The dashes of a book that isn't owned stay on its spine: around a cover
+   they'd frame the picture. */
+.pulled-front.spine-unowned,
+.pulled-back.spine-unowned {
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--muted);
+}
+
+.pulled-front {
+  transform: translateZ(calc(var(--pulled-thick) / 2));
+  text-decoration: none;
+}
+
+.pulled-back {
+  transform: rotateY(180deg) translateZ(calc(var(--pulled-thick) / 2));
+}
+
+.pulled-front img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: pulled-cover 200ms ease-out;
+}
+
+@keyframes pulled-cover {
+  from {
+    opacity: 0;
+  }
+}
+
+/* The groove a cover has beside its spine, where it hinges. */
+.pulled-front::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgb(0 0 0 / 0.16),
+    rgb(255 255 255 / 0.14) 2.2%,
+    rgb(0 0 0 / 0.08) 4.4%,
+    transparent 8%
+  );
+  pointer-events: none;
+}
+
+/* What the cover says when there's no picture of it, or none yet. */
+.pulled-lettering {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 12% 10% 10% 13%;
+  overflow: hidden;
+}
+
+.pulled-lettering-title {
+  font-size: calc(var(--pulled-height) * 0.075);
+  font-style: italic;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.pulled-lettering-author {
+  font-family: var(--mono);
+  font-size: calc(var(--pulled-height) * 0.028);
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+/* The spine from the shelf, at the size it is there and enlarged with the
+   rest of the book, so its lettering is the shelf's exactly. */
+.pulled-book > .pulled-spine {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--spine-width);
+  height: var(--spine-height);
+  margin: calc(var(--spine-height) / -2) 0 0 calc(var(--spine-width) / -2);
+  transform: rotateY(-90deg) translateZ(calc(var(--pulled-width) / 2)) scale(var(--spine-grown));
+  transition: none;
+}
+
+/* The edges of the pages: the long one opposite the spine, the head and the tail. */
+.pulled-pages {
+  background:
+    repeating-linear-gradient(var(--grain, 90deg), transparent 0 1px, rgb(0 0 0 / 0.1) 1px 2px),
+    #e9e3d3;
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.28);
+}
+
+.pulled-fore {
+  left: 50%;
+  top: 0;
+  width: var(--pulled-thick);
+  height: 100%;
+  margin-left: calc(var(--pulled-thick) / -2);
+  transform: rotateY(90deg) translateZ(calc(var(--pulled-width) / 2));
+}
+
+.pulled-head,
+.pulled-tail {
+  --grain: 0deg;
+  left: 0;
+  top: 50%;
+  width: 100%;
+  height: var(--pulled-thick);
+  margin-top: calc(var(--pulled-thick) / -2);
+}
+
+.pulled-head {
+  transform: rotateX(90deg) translateZ(calc(var(--pulled-height) / 2));
+}
+
+.pulled-tail {
+  transform: rotateX(-90deg) translateZ(calc(var(--pulled-height) / 2));
+}
+
+.pulled-caption {
+  position: relative;
+  max-width: 32rem;
+  text-align: center;
+}
+
+.pulled-caption p {
+  margin: 0;
+}
+
+.pulled-title {
+  font-size: 1.375rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.pulled-author {
+  color: var(--ink-soft);
+}
+
+.pulled-caption .meta {
+  margin-top: 0.5rem;
+}
+
+/* Year, format, pages and so on, with a dot between that stays at the end of
+   a line where they wrap, rather than starting the next one. */
+.pulled-detail span {
+  display: inline-block;
+}
+
+.pulled-detail span:not(:last-child)::after {
+  content: "·";
+  margin: 0 0.6em;
+}
+
+.pulled-caption .pulled-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.75rem;
+  margin-top: 1.1rem;
+  color: var(--ink);
+}
+
+.pulled-actions button,
+.pulled-actions a {
+  padding: 0.35rem 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--muted);
+  text-underline-offset: 0.3em;
+  cursor: pointer;
+  transition: color 120ms ease;
+}
+
+.pulled-actions button:hover {
+  color: var(--accent);
+}
+
+/* A phone on its side: the caption goes beside the book. */
+@media (max-height: 30rem) and (min-aspect-ratio: 1/1) {
+  .pulled[open] {
+    flex-direction: row;
+    gap: 2.5rem;
+  }
+
+  .pulled-caption {
+    max-width: 45%;
+    text-align: left;
+  }
+
+  .pulled-caption .pulled-actions {
+    justify-content: flex-start;
+  }
+}
+
 /* ---------- Pastimes ---------- */
 
 .teams-lede {

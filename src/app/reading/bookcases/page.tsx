@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Kindle, type KindleBook } from "@/components/kindle";
+import { PulledBook } from "@/components/pulled-book";
 import { Staff } from "@/components/ui";
 import {
   billy,
@@ -13,6 +14,7 @@ import {
   type Ebook,
   type Shelf,
 } from "@/lib/bookcase";
+import { pullable } from "@/lib/pull";
 import { authorSortKey } from "@/lib/reading";
 
 export const metadata: Metadata = {
@@ -63,11 +65,15 @@ function surname(author: string) {
   return plain === key ? ending : key;
 }
 
-/** A book standing on the shelf, as tall and as thick as the book. */
+/**
+ * A book standing on the shelf, as tall and as thick as the book. A click
+ * takes it down to show its cover (src/components/pulled-book.tsx).
+ */
 function Volume({ copy }: { copy: Copy }) {
+  const year = copy.year != null && (copy.year > 0 ? copy.year : `${Math.max(1, -copy.year)} BC`);
   const label = [
     `${shortTitle(copy.title)} by ${copy.author}`,
-    copy.year != null && (copy.year > 0 ? copy.year : `${Math.max(1, -copy.year)} BC`),
+    year,
     `${copy.format.toLowerCase()}${copy.pages ? `, ${count.format(copy.pages)} pages` : ""}.`,
     `${statusOf(copy)}.`,
   ]
@@ -91,6 +97,17 @@ function Volume({ copy }: { copy: Copy }) {
         title={label}
         aria-label={label}
         style={{ "--tall": copy.height, "--thick": copy.thickness } as React.CSSProperties}
+        {...pullable({
+          title: shortTitle(copy.title),
+          author: copy.author,
+          cover: copy.cover,
+          details: [
+            year,
+            copy.format,
+            copy.pages && `${count.format(copy.pages)} pages`,
+            statusOf(copy),
+          ],
+        })}
       >
         {lettering !== "none" && <span className="volume-title">{shortTitle(copy.title)}</span>}
         {lettering === "full" && <span className="volume-author">{surname(copy.author)}</span>}
@@ -165,7 +182,8 @@ export default function Bookcases() {
           The books I own on paper, shelved the way they are at home: fiction,
           then nonfiction, then the ancients, each by author. Drawn to scale,
           so a long book is a thick one and a hardcover stands taller than a
-          paperback. Whatever I’m in the middle of is on{" "}
+          paperback. Click or tap a book to take it down and see its cover.
+          Whatever I’m in the middle of is on{" "}
           <Link href="/reading/">the nightstand</Link> instead, though a book
           I’ve set aside is back on its shelf here as well.
           {ebooks.length > 0 && (
@@ -255,6 +273,7 @@ export default function Bookcases() {
           measurements where <a href="https://openlibrary.org/">Open Library</a>{" "}
           has them.
         </p>
+        <PulledBook />
       </section>
 
       {ebooks.length > 0 && (
