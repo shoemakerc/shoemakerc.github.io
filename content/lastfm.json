@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T18:12:52.449Z",
+  "syncedAt": "2026-12-28T21:09:38.946Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67212,
@@ -171,7 +171,7 @@
       "year": 2022,
       "from": "2022-12-21",
       "to": "2022-12-28",
-      "plays": 27,
+      "plays": 29,
       "album": {
         "title": "Burial",
         "artist": "Burial",
@@ -231,7 +231,7 @@
       "year": 2020,
       "from": "2020-12-21",
       "to": "2020-12-28",
-      "plays": 174,
+      "plays": 172,
       "album": {
         "title": "White Men Are Black Men Too",
         "artist": "Young Fathers",
@@ -252,7 +252,7 @@
         },
         {
           "name": "HEALTH",
-          "plays": 9,
+          "plays": 8,
           "url": "https://www.last.fm/music/HEALTH"
         }
       ]
@@ -284,36 +284,6 @@
           "name": "Machine Gun Kelly",
           "plays": 8,
           "url": "https://www.last.fm/music/Machine+Gun+Kelly"
-        }
-      ]
-    },
-    {
-      "year": 2018,
-      "from": "2018-12-21",
-      "to": "2018-12-28",
-      "plays": 7,
-      "album": {
-        "title": "Begin Again",
-        "artist": "Measure",
-        "plays": 3,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9b6f76367246a5be72e0377469b62694.png",
-        "url": "https://www.last.fm/music/Measure/Begin+Again"
-      },
-      "artists": [
-        {
-          "name": "Measure",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Measure"
-        },
-        {
-          "name": "Mat Kearney",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Mat+Kearney"
-        },
-        {
-          "name": "Victors",
-          "plays": 1,
-          "url": "https://www.last.fm/music/Victors"
         }
       ]
     },
@@ -351,7 +321,7 @@
       "year": 2016,
       "from": "2016-12-21",
       "to": "2016-12-28",
-      "plays": 85,
+      "plays": 86,
       "album": {
         "title": "Human Spring",
         "artist": "Buchanan",
@@ -366,14 +336,14 @@
           "url": "https://www.last.fm/music/Buchanan"
         },
         {
+          "name": "Bon Iver",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Bon+Iver"
+        },
+        {
           "name": "Radiohead",
           "plays": 5,
           "url": "https://www.last.fm/music/Radiohead"
-        },
-        {
-          "name": "Bon Iver",
-          "plays": 4,
-          "url": "https://www.last.fm/music/Bon+Iver"
         }
       ]
     },
@@ -381,7 +351,7 @@
       "year": 2015,
       "from": "2015-12-21",
       "to": "2015-12-28",
-      "plays": 290,
+      "plays": 298,
       "album": {
         "title": "Young Blood",
         "artist": "Saint Raymond",
@@ -411,7 +381,7 @@
       "year": 2014,
       "from": "2014-12-21",
       "to": "2014-12-28",
-      "plays": 212,
+      "plays": 213,
       "album": {
         "title": "Human Spring",
         "artist": "Buchanan",
