@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-27T14:43:17.803Z",
+  "syncedAt": "2026-12-28T17:59:52.460Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -270,7 +270,7 @@
       "season": "2026-27",
       "phase": "regular",
       "wins": 21,
-      "losses": 11,
+      "losses": 12,
       "ties": 0,
       "otLosses": 0,
       "division": {
@@ -278,19 +278,9 @@
         "rank": 1,
         "teams": 5
       },
-      "streak": "L1",
+      "streak": "L2",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-12-03T03:30Z",
-          "home": false,
-          "opponent": "Clippers",
-          "us": 124,
-          "them": 122,
-          "result": "W",
-          "extra": null,
-          "postseason": false
-        },
         {
           "date": "2026-12-07T00:00Z",
           "home": true,
@@ -380,13 +370,23 @@
           "result": "L",
           "extra": null,
           "postseason": false
+        },
+        {
+          "date": "2026-12-28T01:30Z",
+          "home": false,
+          "opponent": "Warriors",
+          "us": 104,
+          "them": 105,
+          "result": "L",
+          "extra": null,
+          "postseason": false
         }
       ],
       "next": {
-        "date": "2026-12-28T01:30Z",
+        "date": "2026-12-29T03:30Z",
         "timeKnown": true,
         "home": false,
-        "opponent": "Golden State Warriors",
+        "opponent": "Denver Nuggets",
         "seasonType": 2,
         "stage": null,
         "note": null
