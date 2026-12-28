@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T17:59:52.460Z",
+  "syncedAt": "2026-12-28T20:57:51.761Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -253,10 +253,10 @@
         }
       ],
       "next": {
-        "date": "2026-12-28T19:00Z",
+        "date": "2027-01-01T23:00Z",
         "timeKnown": true,
-        "home": true,
-        "opponent": "Vegas Golden Knights",
+        "home": false,
+        "opponent": "Pittsburgh Penguins",
         "seasonType": 2,
         "stage": null,
         "note": null
