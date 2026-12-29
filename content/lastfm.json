@@ -1,23 +1,23 @@
 {
-  "syncedAt": "2026-12-28T21:09:38.946Z",
+  "syncedAt": "2026-12-29T15:58:06.440Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67212,
+  "totalPlays": 67214,
   "lastTrack": {
-    "name": "Jacobsons",
-    "artist": "Gilla Band",
-    "album": "Pugnello",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/378de782a395f6e35bb69049b806cae2.jpg",
-    "url": "https://www.last.fm/music/Gilla+Band/_/Jacobsons",
-    "playedAt": 1798406014000
+    "name": "The Party",
+    "artist": "Portraits Of Tracy",
+    "album": "The Party",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2ded6dd4b9ec198d8bd57f58a77e506f.jpg",
+    "url": "https://www.last.fm/music/Portraits+Of+Tracy/_/The+Party",
+    "playedAt": 1798521505000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
-    "to": "2026-12-28",
-    "plays": 238,
-    "artistCount": 122,
+    "to": "2026-12-29",
+    "plays": 240,
+    "artistCount": 123,
     "artists": [
       {
         "name": "SOFY",
@@ -79,8 +79,8 @@
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-12-21",
-      "to": "2025-12-28",
+      "from": "2025-12-22",
+      "to": "2025-12-29",
       "plays": 25,
       "album": {
         "title": "Celebration Rock",
@@ -101,17 +101,17 @@
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
-          "name": "The Fall",
-          "plays": 2,
-          "url": "https://www.last.fm/music/The+Fall"
+          "name": "Alcest",
+          "plays": 1,
+          "url": "https://www.last.fm/music/Alcest"
         }
       ]
     },
     {
       "year": 2024,
-      "from": "2024-12-21",
-      "to": "2024-12-28",
-      "plays": 17,
+      "from": "2024-12-22",
+      "to": "2024-12-29",
+      "plays": 18,
       "album": {
         "title": "Glenn Gould plays Schoenberg: Klavierstücke opp. 11, 19, 23, 33; Piano Suite op. 25; Piano Concerto op. 42; Fantasy for Violin & Piano op. 47; Ode to Napoleon Buonaparte op. 41; Lieder opp. 1; 2; 3; 6; 12; 14; 15; 48",
         "artist": "Arnold Schoenberg",
@@ -126,52 +126,52 @@
           "url": "https://www.last.fm/music/Arnold+Schoenberg"
         },
         {
+          "name": "Radiohead",
+          "plays": 2,
+          "url": "https://www.last.fm/music/Radiohead"
+        },
+        {
           "name": "Linkin Park",
           "plays": 2,
           "url": "https://www.last.fm/music/Linkin+Park"
-        },
-        {
-          "name": "yeule",
-          "plays": 2,
-          "url": "https://www.last.fm/music/yeule"
         }
       ]
     },
     {
       "year": 2023,
-      "from": "2023-12-21",
-      "to": "2023-12-28",
-      "plays": 47,
+      "from": "2023-12-22",
+      "to": "2023-12-29",
+      "plays": 56,
       "album": {
-        "title": "Cave World",
-        "artist": "Viagra Boys",
-        "plays": 5,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/200a9c16025ea953cd378aeb44b8d6f8.jpg",
-        "url": "https://www.last.fm/music/Viagra+Boys/Cave+World"
+        "title": "The Early Years",
+        "artist": "Gilla Band",
+        "plays": 6,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5f7a710fe7a8b0d757f49e6dfb2a5805.jpg",
+        "url": "https://www.last.fm/music/Gilla+Band/The+Early+Years"
       },
       "artists": [
         {
-          "name": "Viagra Boys",
-          "plays": 9,
-          "url": "https://www.last.fm/music/Viagra+Boys"
-        },
-        {
           "name": "Gilla Band",
-          "plays": 5,
+          "plays": 11,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
-          "name": "Jane Remover",
+          "name": "Viagra Boys",
+          "plays": 8,
+          "url": "https://www.last.fm/music/Viagra+Boys"
+        },
+        {
+          "name": "Alcest",
           "plays": 3,
-          "url": "https://www.last.fm/music/Jane+Remover"
+          "url": "https://www.last.fm/music/Alcest"
         }
       ]
     },
     {
       "year": 2022,
-      "from": "2022-12-21",
-      "to": "2022-12-28",
-      "plays": 29,
+      "from": "2022-12-22",
+      "to": "2022-12-29",
+      "plays": 31,
       "album": {
         "title": "Burial",
         "artist": "Burial",
@@ -186,22 +186,22 @@
           "url": "https://www.last.fm/music/Burial"
         },
         {
+          "name": "Blanck Mass",
+          "plays": 2,
+          "url": "https://www.last.fm/music/Blanck+Mass"
+        },
+        {
           "name": "Gang of Youths",
           "plays": 2,
           "url": "https://www.last.fm/music/Gang+of+Youths"
-        },
-        {
-          "name": "Milk & Bone",
-          "plays": 2,
-          "url": "https://www.last.fm/music/Milk+%26+Bone"
         }
       ]
     },
     {
       "year": 2021,
-      "from": "2021-12-21",
-      "to": "2021-12-28",
-      "plays": 159,
+      "from": "2021-12-22",
+      "to": "2021-12-29",
+      "plays": 158,
       "album": {
         "title": "Mahler: Symphony No.7",
         "artist": "Gustav Mahler",
@@ -229,39 +229,39 @@
     },
     {
       "year": 2020,
-      "from": "2020-12-21",
-      "to": "2020-12-28",
-      "plays": 172,
+      "from": "2020-12-22",
+      "to": "2020-12-29",
+      "plays": 166,
       "album": {
         "title": "White Men Are Black Men Too",
         "artist": "Young Fathers",
-        "plays": 21,
+        "plays": 19,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6a76f44afa5645dac51148dd8fd157da.png",
         "url": "https://www.last.fm/music/Young+Fathers/White+Men+Are+Black+Men+Too"
       },
       "artists": [
         {
           "name": "Young Fathers",
-          "plays": 40,
+          "plays": 37,
           "url": "https://www.last.fm/music/Young+Fathers"
         },
         {
-          "name": "Arvo Pärt",
-          "plays": 13,
-          "url": "https://www.last.fm/music/Arvo+P%C3%A4rt"
+          "name": "IDLES",
+          "plays": 16,
+          "url": "https://www.last.fm/music/IDLES"
         },
         {
           "name": "HEALTH",
-          "plays": 8,
+          "plays": 10,
           "url": "https://www.last.fm/music/HEALTH"
         }
       ]
     },
     {
       "year": 2019,
-      "from": "2019-12-21",
-      "to": "2019-12-28",
-      "plays": 83,
+      "from": "2019-12-22",
+      "to": "2019-12-29",
+      "plays": 80,
       "album": {
         "title": "Doris",
         "artist": "Earl Sweatshirt",
@@ -289,8 +289,8 @@
     },
     {
       "year": 2017,
-      "from": "2017-12-21",
-      "to": "2017-12-28",
+      "from": "2017-12-22",
+      "to": "2017-12-29",
       "plays": 47,
       "album": {
         "title": "I'll Explain Later",
@@ -306,22 +306,22 @@
           "url": "https://www.last.fm/music/Hotel+Apache"
         },
         {
-          "name": "Tennyson",
-          "plays": 5,
-          "url": "https://www.last.fm/music/Tennyson"
+          "name": "BROCKHAMPTON",
+          "plays": 4,
+          "url": "https://www.last.fm/music/BROCKHAMPTON"
         },
         {
-          "name": "Glowbug",
+          "name": "Drake",
           "plays": 4,
-          "url": "https://www.last.fm/music/Glowbug"
+          "url": "https://www.last.fm/music/Drake"
         }
       ]
     },
     {
       "year": 2016,
-      "from": "2016-12-21",
-      "to": "2016-12-28",
-      "plays": 86,
+      "from": "2016-12-22",
+      "to": "2016-12-29",
+      "plays": 67,
       "album": {
         "title": "Human Spring",
         "artist": "Buchanan",
@@ -336,33 +336,33 @@
           "url": "https://www.last.fm/music/Buchanan"
         },
         {
+          "name": "Run the Jewels",
+          "plays": 6,
+          "url": "https://www.last.fm/music/Run+the+Jewels"
+        },
+        {
           "name": "Bon Iver",
           "plays": 5,
           "url": "https://www.last.fm/music/Bon+Iver"
-        },
-        {
-          "name": "Radiohead",
-          "plays": 5,
-          "url": "https://www.last.fm/music/Radiohead"
         }
       ]
     },
     {
       "year": 2015,
-      "from": "2015-12-21",
-      "to": "2015-12-28",
-      "plays": 298,
+      "from": "2015-12-22",
+      "to": "2015-12-29",
+      "plays": 300,
       "album": {
         "title": "Young Blood",
         "artist": "Saint Raymond",
-        "plays": 18,
+        "plays": 19,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8cc3a08e3d064abc8a0a779d7a0f6181.png",
         "url": "https://www.last.fm/music/Saint+Raymond/Young+Blood"
       },
       "artists": [
         {
           "name": "Saint Raymond",
-          "plays": 18,
+          "plays": 19,
           "url": "https://www.last.fm/music/Saint+Raymond"
         },
         {
@@ -379,31 +379,31 @@
     },
     {
       "year": 2014,
-      "from": "2014-12-21",
-      "to": "2014-12-28",
-      "plays": 213,
+      "from": "2014-12-22",
+      "to": "2014-12-29",
+      "plays": 174,
       "album": {
-        "title": "Human Spring",
-        "artist": "Buchanan",
-        "plays": 11,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7aa14728ba1f4a8fb2c46c2171445663.png",
-        "url": "https://www.last.fm/music/Buchanan/Human+Spring"
+        "title": "Fornication",
+        "artist": "Midnight Faces",
+        "plays": 7,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e185881f93304b60ae37cbb000ae804a.gif",
+        "url": "https://www.last.fm/music/Midnight+Faces/Fornication"
       },
       "artists": [
-        {
-          "name": "Buchanan",
-          "plays": 11,
-          "url": "https://www.last.fm/music/Buchanan"
-        },
-        {
-          "name": "Gold Fields",
-          "plays": 9,
-          "url": "https://www.last.fm/music/Gold+Fields"
-        },
         {
           "name": "Sleeping at Last",
           "plays": 7,
           "url": "https://www.last.fm/music/Sleeping+at+Last"
+        },
+        {
+          "name": "Midnight Faces",
+          "plays": 7,
+          "url": "https://www.last.fm/music/Midnight+Faces"
+        },
+        {
+          "name": "BØRNS",
+          "plays": 6,
+          "url": "https://www.last.fm/music/B%C3%98RNS"
         }
       ]
     }
