@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PulledBook } from "@/components/pulled-book";
 import { Staff } from "@/components/ui";
 import { getAuthors, type Author, type Volume } from "@/lib/authors";
+import { pullable } from "@/lib/pull";
 import { authorSortKey, getLibrary, type Book } from "@/lib/reading";
 
 export const metadata: Metadata = {
@@ -133,15 +135,19 @@ function spineHeight(title: string) {
   return 90 + (textHash(title) % 11);
 }
 
-/** A book's spine, as wide as the book is long. */
-function Spine({ work }: { work: Volume }) {
+/**
+ * A book's spine, as wide as the book is long. A click takes the book down to
+ * show its cover (src/components/pulled-book.tsx).
+ */
+function Spine({ work, author }: { work: Volume; author: string }) {
   const label = `${work.title}, ${work.year}. ${describe(work)}`;
+  const pages = work.book?.pages ?? work.pages;
   const props = {
     className: `spine spine-${work.status}`,
     title: label,
     "aria-label": label,
     style: {
-      "--pages": work.book?.pages ?? work.pages,
+      "--pages": pages,
       "--height": `${spineHeight(work.title)}%`,
     } as React.CSSProperties,
   };
@@ -153,8 +159,17 @@ function Spine({ work }: { work: Volume }) {
   );
   return (
     <li>
-      {work.book?.url ? (
-        <a href={work.book.url} {...props}>
+      {work.url ? (
+        <a
+          href={work.url}
+          {...props}
+          {...pullable({
+            title: work.title,
+            author,
+            cover: work.cover,
+            details: [work.year, pages && `${count.format(pages)} pages`, describe(work)],
+          })}
+        >
           {face}
         </a>
       ) : (
@@ -185,7 +200,7 @@ function AuthorShelf({ author }: { author: Author }) {
       </div>
       <ol className="shelf" aria-label={`Books by ${author.name}, oldest first`}>
         {author.works.map((work) => (
-          <Spine key={work.title} work={work} />
+          <Spine key={work.title} work={work} author={author.name} />
         ))}
       </ol>
     </div>
@@ -200,7 +215,7 @@ function AuthorShelves({ authors }: { authors: Author[] }) {
       <p className="lede-small shelves-lede">
         Two writers I’m reading my way through: paranoia on one shelf, footnotes
         on the other. Every book each of them published, in the order they came
-        out, filled in as I go.
+        out, filled in as I go. Click or tap one to take it down.
       </p>
       {authors.map((author) => (
         <AuthorShelf key={author.name} author={author} />
@@ -226,8 +241,8 @@ function AuthorShelves({ authors }: { authors: Author[] }) {
                   <li key={work.title} className="book">
                     <div className="book-line">
                       <span className="book-text">
-                        {work.book?.url ? (
-                          <a href={work.book.url}>
+                        {work.url ? (
+                          <a href={work.url}>
                             <em>{work.title}</em>
                           </a>
                         ) : (
@@ -255,6 +270,7 @@ function AuthorShelves({ authors }: { authors: Author[] }) {
         <a href="https://www.thehowlingfantods.com/dfw/">The Howling Fantods</a>{" "}
         for all things Wallace.
       </p>
+      <PulledBook />
     </section>
   );
 }

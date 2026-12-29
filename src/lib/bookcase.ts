@@ -70,6 +70,8 @@ export type Copy = {
   /** Set aside: begun, and put back on the shelf with the bookmark in. */
   status: "read" | "aside" | "unread";
   url: string;
+  /** The front of it, for when it's taken down from the shelf. */
+  cover: string | null;
   /** In centimetres. */
   height: number;
   thickness: number;
@@ -215,6 +217,7 @@ export function getBookcases(): Bookcases {
               ? "read"
               : "unread",
         url: book.url,
+        cover: book.cover,
         height: book.edition?.height ?? usualHeight(binding, book.edition?.publisher ?? null),
         thickness: book.edition?.thickness ?? usualThickness(binding, book.pages),
         measured: book.edition?.height != null,

@@ -1,22 +1,22 @@
 {
-  "syncedAt": "2026-12-27T17:06:14.963Z",
+  "syncedAt": "2026-12-28T21:09:38.946Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
-  "totalPlays": 67210,
+  "totalPlays": 67212,
   "lastTrack": {
-    "name": "Mirror",
-    "artist": "Porter Robinson",
-    "album": "Nurture",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/557f8d10244850be317f4d2099f85ed0.png",
-    "url": "https://www.last.fm/music/Porter+Robinson/_/Mirror",
-    "playedAt": 1798349643000
+    "name": "Jacobsons",
+    "artist": "Gilla Band",
+    "album": "Pugnello",
+    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/378de782a395f6e35bb69049b806cae2.jpg",
+    "url": "https://www.last.fm/music/Gilla+Band/_/Jacobsons",
+    "playedAt": 1798406014000
   },
   "month": {
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
-    "to": "2026-12-27",
-    "plays": 236,
+    "to": "2026-12-28",
+    "plays": 238,
     "artistCount": 122,
     "artists": [
       {
@@ -35,14 +35,14 @@
         "url": "https://www.last.fm/music/HAAi"
       },
       {
+        "name": "Gilla Band",
+        "plays": 7,
+        "url": "https://www.last.fm/music/Gilla+Band"
+      },
+      {
         "name": "Bay Ledges",
         "plays": 6,
         "url": "https://www.last.fm/music/Bay+Ledges"
-      },
-      {
-        "name": "SG Lewis",
-        "plays": 6,
-        "url": "https://www.last.fm/music/SG+Lewis"
       }
     ],
     "albums": [
@@ -68,28 +68,33 @@
         "url": "https://www.last.fm/music/Mark+William+Lewis/mark+william+lewis"
       },
       {
-        "title": "Rivers",
-        "artist": "Bay Ledges",
+        "title": "Pugnello",
+        "artist": "Gilla Band",
         "plays": 6,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3be181c1f1a1488dd63be246efd3b6e7.jpg",
-        "url": "https://www.last.fm/music/Bay+Ledges/Rivers"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/378de782a395f6e35bb69049b806cae2.jpg",
+        "url": "https://www.last.fm/music/Gilla+Band/Pugnello"
       }
     ]
   },
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-12-20",
-      "to": "2025-12-27",
-      "plays": 17,
+      "from": "2025-12-21",
+      "to": "2025-12-28",
+      "plays": 25,
       "album": {
-        "title": "Perverted By Language (Expanded Edition)",
-        "artist": "The Fall",
+        "title": "Celebration Rock",
+        "artist": "Japandroids",
         "plays": 2,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a7245236c6d2e46e88c526b21053a581.png",
-        "url": "https://www.last.fm/music/The+Fall/Perverted+By+Language+(Expanded+Edition)"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8718e11c970d7f25e3a5abf363298cf.jpg",
+        "url": "https://www.last.fm/music/Japandroids/Celebration+Rock"
       },
       "artists": [
+        {
+          "name": "Japandroids",
+          "plays": 2,
+          "url": "https://www.last.fm/music/Japandroids"
+        },
         {
           "name": "Viagra Boys",
           "plays": 2,
@@ -99,18 +104,13 @@
           "name": "The Fall",
           "plays": 2,
           "url": "https://www.last.fm/music/The+Fall"
-        },
-        {
-          "name": "Been Stellar",
-          "plays": 1,
-          "url": "https://www.last.fm/music/Been+Stellar"
         }
       ]
     },
     {
       "year": 2024,
-      "from": "2024-12-20",
-      "to": "2024-12-27",
+      "from": "2024-12-21",
+      "to": "2024-12-28",
       "plays": 17,
       "album": {
         "title": "Glenn Gould plays Schoenberg: Klavierstücke opp. 11, 19, 23, 33; Piano Suite op. 25; Piano Concerto op. 42; Fantasy for Violin & Piano op. 47; Ode to Napoleon Buonaparte op. 41; Lieder opp. 1; 2; 3; 6; 12; 14; 15; 48",
@@ -139,9 +139,9 @@
     },
     {
       "year": 2023,
-      "from": "2023-12-20",
-      "to": "2023-12-27",
-      "plays": 53,
+      "from": "2023-12-21",
+      "to": "2023-12-28",
+      "plays": 47,
       "album": {
         "title": "Cave World",
         "artist": "Viagra Boys",
@@ -152,55 +152,55 @@
       "artists": [
         {
           "name": "Viagra Boys",
-          "plays": 10,
+          "plays": 9,
           "url": "https://www.last.fm/music/Viagra+Boys"
+        },
+        {
+          "name": "Gilla Band",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
           "name": "Jane Remover",
           "plays": 3,
           "url": "https://www.last.fm/music/Jane+Remover"
-        },
-        {
-          "name": "Gilla Band",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Gilla+Band"
         }
       ]
     },
     {
       "year": 2022,
-      "from": "2022-12-20",
-      "to": "2022-12-27",
-      "plays": 31,
+      "from": "2022-12-21",
+      "to": "2022-12-28",
+      "plays": 29,
       "album": {
-        "title": "Bewitched!",
-        "artist": "DJ Sabrina The Teenage DJ",
-        "plays": 2,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c8ab8cddd202b812e575d17ae1e7607e.jpg",
-        "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ/Bewitched!"
+        "title": "Burial",
+        "artist": "Burial",
+        "plays": 3,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/77815c1a53cd46c8bd2bdfc20f321b2e.jpg",
+        "url": "https://www.last.fm/music/Burial/Burial"
       },
       "artists": [
         {
-          "name": "DJ Sabrina The Teenage DJ",
-          "plays": 2,
-          "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
+          "name": "Burial",
+          "plays": 3,
+          "url": "https://www.last.fm/music/Burial"
         },
         {
-          "name": "Turnstile",
+          "name": "Gang of Youths",
           "plays": 2,
-          "url": "https://www.last.fm/music/Turnstile"
+          "url": "https://www.last.fm/music/Gang+of+Youths"
         },
         {
-          "name": "Caspian",
+          "name": "Milk & Bone",
           "plays": 2,
-          "url": "https://www.last.fm/music/Caspian"
+          "url": "https://www.last.fm/music/Milk+%26+Bone"
         }
       ]
     },
     {
       "year": 2021,
-      "from": "2021-12-20",
-      "to": "2021-12-27",
+      "from": "2021-12-21",
+      "to": "2021-12-28",
       "plays": 159,
       "album": {
         "title": "Mahler: Symphony No.7",
@@ -229,20 +229,20 @@
     },
     {
       "year": 2020,
-      "from": "2020-12-20",
-      "to": "2020-12-27",
-      "plays": 174,
+      "from": "2020-12-21",
+      "to": "2020-12-28",
+      "plays": 172,
       "album": {
         "title": "White Men Are Black Men Too",
         "artist": "Young Fathers",
-        "plays": 20,
+        "plays": 21,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6a76f44afa5645dac51148dd8fd157da.png",
         "url": "https://www.last.fm/music/Young+Fathers/White+Men+Are+Black+Men+Too"
       },
       "artists": [
         {
           "name": "Young Fathers",
-          "plays": 39,
+          "plays": 40,
           "url": "https://www.last.fm/music/Young+Fathers"
         },
         {
@@ -251,17 +251,17 @@
           "url": "https://www.last.fm/music/Arvo+P%C3%A4rt"
         },
         {
-          "name": "Beat Connection",
-          "plays": 10,
-          "url": "https://www.last.fm/music/Beat+Connection"
+          "name": "HEALTH",
+          "plays": 8,
+          "url": "https://www.last.fm/music/HEALTH"
         }
       ]
     },
     {
       "year": 2019,
-      "from": "2019-12-20",
-      "to": "2019-12-27",
-      "plays": 92,
+      "from": "2019-12-21",
+      "to": "2019-12-28",
+      "plays": 83,
       "album": {
         "title": "Doris",
         "artist": "Earl Sweatshirt",
@@ -282,57 +282,27 @@
         },
         {
           "name": "Machine Gun Kelly",
-          "plays": 10,
+          "plays": 8,
           "url": "https://www.last.fm/music/Machine+Gun+Kelly"
         }
       ]
     },
     {
-      "year": 2018,
-      "from": "2018-12-20",
-      "to": "2018-12-27",
-      "plays": 51,
-      "album": {
-        "title": "Year of the Snitch",
-        "artist": "Death Grips",
-        "plays": 14,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/17101ec892cf0dd4d09bef752c3015e1.jpg",
-        "url": "https://www.last.fm/music/Death+Grips/Year+of+the+Snitch"
-      },
-      "artists": [
-        {
-          "name": "Death Grips",
-          "plays": 15,
-          "url": "https://www.last.fm/music/Death+Grips"
-        },
-        {
-          "name": "We Were Promised Jetpacks",
-          "plays": 6,
-          "url": "https://www.last.fm/music/We+Were+Promised+Jetpacks"
-        },
-        {
-          "name": "Measure",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Measure"
-        }
-      ]
-    },
-    {
       "year": 2017,
-      "from": "2017-12-20",
-      "to": "2017-12-27",
-      "plays": 41,
+      "from": "2017-12-21",
+      "to": "2017-12-28",
+      "plays": 47,
       "album": {
         "title": "I'll Explain Later",
         "artist": "Hotel Apache",
-        "plays": 9,
+        "plays": 10,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/710852977b3ae33bde67382a01b56eb7.jpg",
         "url": "https://www.last.fm/music/Hotel+Apache/I'll+Explain+Later"
       },
       "artists": [
         {
           "name": "Hotel Apache",
-          "plays": 10,
+          "plays": 11,
           "url": "https://www.last.fm/music/Hotel+Apache"
         },
         {
@@ -349,9 +319,9 @@
     },
     {
       "year": 2016,
-      "from": "2016-12-20",
-      "to": "2016-12-27",
-      "plays": 80,
+      "from": "2016-12-21",
+      "to": "2016-12-28",
+      "plays": 86,
       "album": {
         "title": "Human Spring",
         "artist": "Buchanan",
@@ -366,52 +336,52 @@
           "url": "https://www.last.fm/music/Buchanan"
         },
         {
+          "name": "Bon Iver",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Bon+Iver"
+        },
+        {
           "name": "Radiohead",
           "plays": 5,
           "url": "https://www.last.fm/music/Radiohead"
-        },
-        {
-          "name": "Eden",
-          "plays": 4,
-          "url": "https://www.last.fm/music/Eden"
         }
       ]
     },
     {
       "year": 2015,
-      "from": "2015-12-20",
-      "to": "2015-12-27",
-      "plays": 292,
+      "from": "2015-12-21",
+      "to": "2015-12-28",
+      "plays": 298,
       "album": {
-        "title": "Carrie & Lowell",
-        "artist": "Sufjan Stevens",
-        "plays": 30,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7568c8fa48cc4fb6cf688fe89161f8a5.png",
-        "url": "https://www.last.fm/music/Sufjan+Stevens/Carrie+%26+Lowell"
+        "title": "Young Blood",
+        "artist": "Saint Raymond",
+        "plays": 18,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8cc3a08e3d064abc8a0a779d7a0f6181.png",
+        "url": "https://www.last.fm/music/Saint+Raymond/Young+Blood"
       },
       "artists": [
         {
-          "name": "Sufjan Stevens",
-          "plays": 30,
-          "url": "https://www.last.fm/music/Sufjan+Stevens"
-        },
-        {
-          "name": "James Blake",
-          "plays": 20,
-          "url": "https://www.last.fm/music/James+Blake"
+          "name": "Saint Raymond",
+          "plays": 18,
+          "url": "https://www.last.fm/music/Saint+Raymond"
         },
         {
           "name": "Sylvan Esso",
           "plays": 17,
           "url": "https://www.last.fm/music/Sylvan+Esso"
+        },
+        {
+          "name": "James Blake",
+          "plays": 17,
+          "url": "https://www.last.fm/music/James+Blake"
         }
       ]
     },
     {
       "year": 2014,
-      "from": "2014-12-20",
-      "to": "2014-12-27",
-      "plays": 186,
+      "from": "2014-12-21",
+      "to": "2014-12-28",
+      "plays": 213,
       "album": {
         "title": "Human Spring",
         "artist": "Buchanan",
@@ -431,9 +401,9 @@
           "url": "https://www.last.fm/music/Gold+Fields"
         },
         {
-          "name": "Eza",
-          "plays": 8,
-          "url": "https://www.last.fm/music/Eza"
+          "name": "Sleeping at Last",
+          "plays": 7,
+          "url": "https://www.last.fm/music/Sleeping+at+Last"
         }
       ]
     }
