@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-29T15:58:06.440Z",
+  "syncedAt": "2026-12-29T18:17:29.561Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67214,
@@ -141,7 +141,7 @@
       "year": 2023,
       "from": "2023-12-22",
       "to": "2023-12-29",
-      "plays": 56,
+      "plays": 61,
       "album": {
         "title": "The Early Years",
         "artist": "Gilla Band",
@@ -152,7 +152,7 @@
       "artists": [
         {
           "name": "Gilla Band",
-          "plays": 11,
+          "plays": 13,
           "url": "https://www.last.fm/music/Gilla+Band"
         },
         {
@@ -171,29 +171,29 @@
       "year": 2022,
       "from": "2022-12-22",
       "to": "2022-12-29",
-      "plays": 31,
+      "plays": 36,
       "album": {
-        "title": "Burial",
-        "artist": "Burial",
+        "title": "Bewitched!",
+        "artist": "DJ Sabrina The Teenage DJ",
         "plays": 3,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/77815c1a53cd46c8bd2bdfc20f321b2e.jpg",
-        "url": "https://www.last.fm/music/Burial/Burial"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c8ab8cddd202b812e575d17ae1e7607e.jpg",
+        "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ/Bewitched!"
       },
       "artists": [
+        {
+          "name": "DJ Sabrina The Teenage DJ",
+          "plays": 3,
+          "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
+        },
+        {
+          "name": "Blanck Mass",
+          "plays": 3,
+          "url": "https://www.last.fm/music/Blanck+Mass"
+        },
         {
           "name": "Burial",
           "plays": 3,
           "url": "https://www.last.fm/music/Burial"
-        },
-        {
-          "name": "Blanck Mass",
-          "plays": 2,
-          "url": "https://www.last.fm/music/Blanck+Mass"
-        },
-        {
-          "name": "Gang of Youths",
-          "plays": 2,
-          "url": "https://www.last.fm/music/Gang+of+Youths"
         }
       ]
     },
@@ -201,7 +201,7 @@
       "year": 2021,
       "from": "2021-12-22",
       "to": "2021-12-29",
-      "plays": 158,
+      "plays": 153,
       "album": {
         "title": "Mahler: Symphony No.7",
         "artist": "Gustav Mahler",
@@ -216,14 +216,14 @@
           "url": "https://www.last.fm/music/Gustav+Mahler"
         },
         {
-          "name": "Porter Robinson",
-          "plays": 18,
-          "url": "https://www.last.fm/music/Porter+Robinson"
-        },
-        {
           "name": "Hammock",
           "plays": 16,
           "url": "https://www.last.fm/music/Hammock"
+        },
+        {
+          "name": "Porter Robinson",
+          "plays": 13,
+          "url": "https://www.last.fm/music/Porter+Robinson"
         }
       ]
     },
@@ -231,7 +231,7 @@
       "year": 2020,
       "from": "2020-12-22",
       "to": "2020-12-29",
-      "plays": 166,
+      "plays": 167,
       "album": {
         "title": "White Men Are Black Men Too",
         "artist": "Young Fathers",
@@ -261,7 +261,7 @@
       "year": 2019,
       "from": "2019-12-22",
       "to": "2019-12-29",
-      "plays": 80,
+      "plays": 78,
       "album": {
         "title": "Doris",
         "artist": "Earl Sweatshirt",
@@ -321,7 +321,7 @@
       "year": 2016,
       "from": "2016-12-22",
       "to": "2016-12-29",
-      "plays": 67,
+      "plays": 68,
       "album": {
         "title": "Human Spring",
         "artist": "Buchanan",
@@ -341,9 +341,9 @@
           "url": "https://www.last.fm/music/Run+the+Jewels"
         },
         {
-          "name": "Bon Iver",
+          "name": "Cuddle Magic",
           "plays": 5,
-          "url": "https://www.last.fm/music/Bon+Iver"
+          "url": "https://www.last.fm/music/Cuddle+Magic"
         }
       ]
     },
@@ -351,7 +351,7 @@
       "year": 2015,
       "from": "2015-12-22",
       "to": "2015-12-29",
-      "plays": 300,
+      "plays": 297,
       "album": {
         "title": "Young Blood",
         "artist": "Saint Raymond",
@@ -371,9 +371,9 @@
           "url": "https://www.last.fm/music/Sylvan+Esso"
         },
         {
-          "name": "James Blake",
-          "plays": 17,
-          "url": "https://www.last.fm/music/James+Blake"
+          "name": "Oneohtrix Point Never",
+          "plays": 14,
+          "url": "https://www.last.fm/music/Oneohtrix+Point+Never"
         }
       ]
     },
@@ -381,13 +381,13 @@
       "year": 2014,
       "from": "2014-12-22",
       "to": "2014-12-29",
-      "plays": 174,
+      "plays": 172,
       "album": {
-        "title": "Fornication",
-        "artist": "Midnight Faces",
-        "plays": 7,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e185881f93304b60ae37cbb000ae804a.gif",
-        "url": "https://www.last.fm/music/Midnight+Faces/Fornication"
+        "title": "Candy",
+        "artist": "BØRNS",
+        "plays": 6,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/837dda667a1c048e913a7ab965f03bdc.png",
+        "url": "https://www.last.fm/music/B%C3%98RNS/Candy"
       },
       "artists": [
         {
@@ -396,14 +396,14 @@
           "url": "https://www.last.fm/music/Sleeping+at+Last"
         },
         {
-          "name": "Midnight Faces",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Midnight+Faces"
-        },
-        {
           "name": "BØRNS",
           "plays": 6,
           "url": "https://www.last.fm/music/B%C3%98RNS"
+        },
+        {
+          "name": "Houses",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Houses"
         }
       ]
     }
