@@ -305,10 +305,11 @@ function Slab({ book }: { book: Book }) {
       : progress.page && progress.pages
         ? `Page ${count.format(progress.page)} of ${count.format(progress.pages)},`
         : `${progress.percent}% read,`,
-    progress && `as of ${dateFormat.format(new Date(progress.date))}.`,
+    progress?.date && `as of ${dateFormat.format(new Date(progress.date))}.`,
   ]
     .filter(Boolean)
-    .join(" ");
+    .join(" ")
+    .replace(/,$/, ".");
   const props = {
     className: progress ? "slab" : "slab slab-unopened",
     title: label,
@@ -368,13 +369,16 @@ function Pile({
   books: Book[];
   aside?: boolean;
 }) {
-  // The book picked up last goes on top.
-  const stacked = [...books].sort((a, b) =>
-    (b.progress?.date ?? "").localeCompare(a.progress?.date ?? ""),
-  );
+  // The book picked up last goes on top. A page noted by hand without a date
+  // is newer than anything Goodreads last said, and of those the one nearest
+  // the top of the file is the latest.
+  const recency = (book: Book) =>
+    !book.progress ? "" : (book.progress.date ?? `9999-${String(9999 - (book.progress.line ?? 0)).padStart(4, "0")}`);
+  const stacked = [...books].sort((a, b) => recency(b).localeCompare(recency(a)));
   const read = books.reduce((sum, book) => sum + pagesIn(book), 0);
   const pages = books.reduce((sum, book) => sum + (book.pages ?? 0), 0);
-  const last = stacked[0]?.progress?.date;
+  // Only worth saying when the latest of them has a date to it.
+  const last = stacked[0]?.progress?.date ?? null;
   return (
     <div className={aside ? "pile pile-aside" : "pile"}>
       <div className="pile-head">
