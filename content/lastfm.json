@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-29T18:17:29.561Z",
+  "syncedAt": "2026-12-30T15:35:35.403Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67214,
@@ -15,7 +15,7 @@
     "label": "December 2026",
     "partial": true,
     "from": "2026-12-01",
-    "to": "2026-12-29",
+    "to": "2026-12-30",
     "plays": 240,
     "artistCount": 123,
     "artists": [
@@ -79,38 +79,38 @@
   "yearsAgo": [
     {
       "year": 2025,
-      "from": "2025-12-22",
-      "to": "2025-12-29",
-      "plays": 25,
+      "from": "2025-12-23",
+      "to": "2025-12-30",
+      "plays": 29,
       "album": {
         "title": "Celebration Rock",
         "artist": "Japandroids",
-        "plays": 2,
+        "plays": 3,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8718e11c970d7f25e3a5abf363298cf.jpg",
         "url": "https://www.last.fm/music/Japandroids/Celebration+Rock"
       },
       "artists": [
         {
           "name": "Japandroids",
-          "plays": 2,
+          "plays": 3,
           "url": "https://www.last.fm/music/Japandroids"
         },
         {
           "name": "Viagra Boys",
-          "plays": 2,
+          "plays": 3,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
-          "name": "Alcest",
+          "name": "California Wives",
           "plays": 1,
-          "url": "https://www.last.fm/music/Alcest"
+          "url": "https://www.last.fm/music/California+Wives"
         }
       ]
     },
     {
       "year": 2024,
-      "from": "2024-12-22",
-      "to": "2024-12-29",
+      "from": "2024-12-23",
+      "to": "2024-12-30",
       "plays": 18,
       "album": {
         "title": "Glenn Gould plays Schoenberg: Klavierstücke opp. 11, 19, 23, 33; Piano Suite op. 25; Piano Concerto op. 42; Fantasy for Violin & Piano op. 47; Ode to Napoleon Buonaparte op. 41; Lieder opp. 1; 2; 3; 6; 12; 14; 15; 48",
@@ -139,9 +139,9 @@
     },
     {
       "year": 2023,
-      "from": "2023-12-22",
-      "to": "2023-12-29",
-      "plays": 61,
+      "from": "2023-12-23",
+      "to": "2023-12-30",
+      "plays": 63,
       "album": {
         "title": "The Early Years",
         "artist": "Gilla Band",
@@ -157,7 +157,7 @@
         },
         {
           "name": "Viagra Boys",
-          "plays": 8,
+          "plays": 9,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
@@ -169,22 +169,17 @@
     },
     {
       "year": 2022,
-      "from": "2022-12-22",
-      "to": "2022-12-29",
-      "plays": 36,
+      "from": "2022-12-23",
+      "to": "2022-12-30",
+      "plays": 32,
       "album": {
-        "title": "Bewitched!",
-        "artist": "DJ Sabrina The Teenage DJ",
+        "title": "World Eater",
+        "artist": "Blanck Mass",
         "plays": 3,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c8ab8cddd202b812e575d17ae1e7607e.jpg",
-        "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ/Bewitched!"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d45b28a3c1ad104ce44ff569f4bf4cc2.jpg",
+        "url": "https://www.last.fm/music/Blanck+Mass/World+Eater"
       },
       "artists": [
-        {
-          "name": "DJ Sabrina The Teenage DJ",
-          "plays": 3,
-          "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
-        },
         {
           "name": "Blanck Mass",
           "plays": 3,
@@ -194,14 +189,19 @@
           "name": "Burial",
           "plays": 3,
           "url": "https://www.last.fm/music/Burial"
+        },
+        {
+          "name": "DJ Sabrina The Teenage DJ",
+          "plays": 2,
+          "url": "https://www.last.fm/music/DJ+Sabrina+The+Teenage+DJ"
         }
       ]
     },
     {
       "year": 2021,
-      "from": "2021-12-22",
-      "to": "2021-12-29",
-      "plays": 153,
+      "from": "2021-12-23",
+      "to": "2021-12-30",
+      "plays": 145,
       "album": {
         "title": "Mahler: Symphony No.7",
         "artist": "Gustav Mahler",
@@ -217,37 +217,37 @@
         },
         {
           "name": "Hammock",
-          "plays": 16,
+          "plays": 17,
           "url": "https://www.last.fm/music/Hammock"
         },
         {
-          "name": "Porter Robinson",
-          "plays": 13,
-          "url": "https://www.last.fm/music/Porter+Robinson"
+          "name": "You'll Never Get to Heaven",
+          "plays": 11,
+          "url": "https://www.last.fm/music/You'll+Never+Get+to+Heaven"
         }
       ]
     },
     {
       "year": 2020,
-      "from": "2020-12-22",
-      "to": "2020-12-29",
-      "plays": 167,
+      "from": "2020-12-23",
+      "to": "2020-12-30",
+      "plays": 116,
       "album": {
-        "title": "White Men Are Black Men Too",
-        "artist": "Young Fathers",
-        "plays": 19,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6a76f44afa5645dac51148dd8fd157da.png",
-        "url": "https://www.last.fm/music/Young+Fathers/White+Men+Are+Black+Men+Too"
+        "title": "Ultra Mono",
+        "artist": "IDLES",
+        "plays": 12,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/82a8c4ee0328e82216879bf690026d88.jpg",
+        "url": "https://www.last.fm/music/IDLES/Ultra+Mono"
       },
       "artists": [
         {
           "name": "Young Fathers",
-          "plays": 37,
+          "plays": 23,
           "url": "https://www.last.fm/music/Young+Fathers"
         },
         {
           "name": "IDLES",
-          "plays": 16,
+          "plays": 15,
           "url": "https://www.last.fm/music/IDLES"
         },
         {
@@ -259,9 +259,9 @@
     },
     {
       "year": 2019,
-      "from": "2019-12-22",
-      "to": "2019-12-29",
-      "plays": 78,
+      "from": "2019-12-23",
+      "to": "2019-12-30",
+      "plays": 80,
       "album": {
         "title": "Doris",
         "artist": "Earl Sweatshirt",
@@ -289,69 +289,69 @@
     },
     {
       "year": 2017,
-      "from": "2017-12-22",
-      "to": "2017-12-29",
-      "plays": 47,
+      "from": "2017-12-23",
+      "to": "2017-12-30",
+      "plays": 41,
       "album": {
         "title": "I'll Explain Later",
         "artist": "Hotel Apache",
-        "plays": 10,
+        "plays": 7,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/710852977b3ae33bde67382a01b56eb7.jpg",
         "url": "https://www.last.fm/music/Hotel+Apache/I'll+Explain+Later"
       },
       "artists": [
         {
           "name": "Hotel Apache",
-          "plays": 11,
+          "plays": 8,
           "url": "https://www.last.fm/music/Hotel+Apache"
-        },
-        {
-          "name": "BROCKHAMPTON",
-          "plays": 4,
-          "url": "https://www.last.fm/music/BROCKHAMPTON"
         },
         {
           "name": "Drake",
           "plays": 4,
           "url": "https://www.last.fm/music/Drake"
+        },
+        {
+          "name": "Glowbug",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Glowbug"
         }
       ]
     },
     {
       "year": 2016,
-      "from": "2016-12-22",
-      "to": "2016-12-29",
-      "plays": 68,
+      "from": "2016-12-23",
+      "to": "2016-12-30",
+      "plays": 73,
       "album": {
-        "title": "Human Spring",
-        "artist": "Buchanan",
-        "plays": 7,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7aa14728ba1f4a8fb2c46c2171445663.png",
-        "url": "https://www.last.fm/music/Buchanan/Human+Spring"
+        "title": "Run the Jewels 3",
+        "artist": "Run the Jewels",
+        "plays": 8,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a0cd54359d5caaca8159cfadb8a62c2f.png",
+        "url": "https://www.last.fm/music/Run+the+Jewels/Run+the+Jewels+3"
       },
       "artists": [
+        {
+          "name": "Run the Jewels",
+          "plays": 8,
+          "url": "https://www.last.fm/music/Run+the+Jewels"
+        },
         {
           "name": "Buchanan",
           "plays": 8,
           "url": "https://www.last.fm/music/Buchanan"
         },
         {
-          "name": "Run the Jewels",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Run+the+Jewels"
-        },
-        {
           "name": "Cuddle Magic",
-          "plays": 5,
+          "plays": 6,
           "url": "https://www.last.fm/music/Cuddle+Magic"
         }
       ]
     },
     {
       "year": 2015,
-      "from": "2015-12-22",
-      "to": "2015-12-29",
-      "plays": 297,
+      "from": "2015-12-23",
+      "to": "2015-12-30",
+      "plays": 283,
       "album": {
         "title": "Young Blood",
         "artist": "Saint Raymond",
@@ -371,17 +371,17 @@
           "url": "https://www.last.fm/music/Sylvan+Esso"
         },
         {
-          "name": "Oneohtrix Point Never",
-          "plays": 14,
-          "url": "https://www.last.fm/music/Oneohtrix+Point+Never"
+          "name": "Brothertiger",
+          "plays": 15,
+          "url": "https://www.last.fm/music/Brothertiger"
         }
       ]
     },
     {
       "year": 2014,
-      "from": "2014-12-22",
-      "to": "2014-12-29",
-      "plays": 172,
+      "from": "2014-12-23",
+      "to": "2014-12-30",
+      "plays": 173,
       "album": {
         "title": "Candy",
         "artist": "BØRNS",
@@ -401,9 +401,9 @@
           "url": "https://www.last.fm/music/B%C3%98RNS"
         },
         {
-          "name": "Houses",
+          "name": "The 1975",
           "plays": 5,
-          "url": "https://www.last.fm/music/Houses"
+          "url": "https://www.last.fm/music/The+1975"
         }
       ]
     }
