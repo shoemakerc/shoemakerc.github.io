@@ -1,6 +1,6 @@
 {
   "profile": "https://www.goodreads.com/user/show/166556608",
-  "syncedAt": "2026-12-28T06:58:58.442Z",
+  "syncedAt": "2026-12-30T16:04:05.428Z",
   "uncovered": {
     "kindle": 2,
     "to-read": 2
@@ -4457,6 +4457,23 @@
         "height": null,
         "thickness": null
       }
+    },
+    {
+      "id": "119512",
+      "reviewId": "9225084991",
+      "title": "The Melancholy of Resistance",
+      "series": "Apocalypse Quartet",
+      "seriesNumber": "2",
+      "author": "László Krasznahorkai",
+      "shelf": "to-read",
+      "tags": [],
+      "rating": null,
+      "dateRead": null,
+      "dateAdded": "2026-12-30",
+      "pages": 314,
+      "year": 1989,
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1788270526l/119512._SY300_.jpg",
+      "url": "https://www.goodreads.com/book/show/119512"
     },
     {
       "id": "123845",
