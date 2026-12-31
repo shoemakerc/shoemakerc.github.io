@@ -16,12 +16,12 @@ number and the nightstand on the Reading page follows at the next deploy.
 
 ## On the go
 
-- The Sorrows of Young Werther:
+- The Sorrows of Young Werther: 42 of 164
 - Oblomov: 41
 - Infinite Jest: 565
 - Meditations: 17
 - 2666: 231
-- Dopamine Nation: 69
+- Dopamine Nation: 97 of 304
 
 ## Set aside
 
