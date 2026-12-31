@@ -9,11 +9,13 @@ export type Pullable = {
   cover: string | null;
   /** What goes under the title: "1967 · Paperback · 417 pages · Read". */
   details: (string | number | null | false | undefined)[];
+  /** Lying flat in a pile, spine out, rather than standing on a shelf. */
+  flat?: boolean;
 };
 
-export function pullable({ title, author, cover, details }: Pullable) {
+export function pullable({ title, author, cover, details, flat = false }: Pullable) {
   return {
-    "data-pull": "",
+    "data-pull": flat ? "flat" : "",
     "data-title": title,
     "data-author": author,
     "data-cover": cover ?? undefined,

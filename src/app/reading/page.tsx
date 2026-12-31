@@ -290,7 +290,7 @@ function pagesIn(book: Book) {
  * A book lying on its side: as thick as it is long, inked in as far as it's
  * been read, with a ribbon where the bookmark is.
  */
-function Slab({ book }: { book: Book }) {
+function Slab({ book, aside }: { book: Book; aside: boolean }) {
   const { progress } = book;
   const title = displayTitle(book.title, true);
   const place = progress
@@ -310,10 +310,28 @@ function Slab({ book }: { book: Book }) {
     .filter(Boolean)
     .join(" ")
     .replace(/,$/, ".");
+  const where = !progress
+    ? null
+    : progress.page && progress.pages
+      ? `Page ${count.format(progress.page)} of ${count.format(progress.pages)}`
+      : `${progress.percent}% read`;
   const props = {
-    className: progress ? "slab" : "slab slab-unopened",
+    className: ["slab", !progress && "slab-unopened", aside && "slab-aside"].filter(Boolean).join(" "),
     title: label,
     "aria-label": label,
+    // A click takes the book out of the pile to show its cover.
+    ...pullable({
+      title,
+      author: book.byline.replace(/^by\s+/, ""),
+      cover: book.cover,
+      details: [
+        book.pages && `${count.format(book.pages)} pages`,
+        where,
+        progress?.date && `as of ${dateFormat.format(new Date(progress.date))}`,
+        aside ? "Set aside" : "Reading",
+      ],
+      flat: true,
+    }),
   };
   const face = (
     <>
@@ -393,7 +411,7 @@ function Pile({
       </div>
       <ol className="stack" aria-label={`${name}, most recently picked up first`}>
         {stacked.map((book) => (
-          <Slab key={keyOf(book)} book={book} />
+          <Slab key={keyOf(book)} book={book} aside={aside} />
         ))}
       </ol>
     </div>

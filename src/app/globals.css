@@ -342,17 +342,17 @@ a.slab:hover {
   content: none;
 }
 
-.pile-aside .slab {
+.slab-aside {
   color: var(--muted);
   box-shadow: inset 0 0 0 1px var(--muted);
 }
 
-.pile-aside .slab-read {
+.slab-aside .slab-read {
   background: var(--muted);
   color: var(--paper);
 }
 
-.pile-aside .slab::after {
+.slab-aside::after {
   background: var(--muted);
 }
 
@@ -1137,6 +1137,18 @@ a.volume:hover {
   margin: calc(var(--spine-height) / -2) 0 0 calc(var(--spine-width) / -2);
   transform: rotateY(-90deg) translateZ(calc(var(--pulled-width) / 2)) scale(var(--spine-grown));
   transition: none;
+}
+
+/* The spine of a book from a pile is drawn lying down, as long as the book is
+   tall, so it goes onto the book a quarter turn round. Only outlined in the
+   pile, it isn't see-through in the hand either. */
+.pulled-book > .pulled-spine-flat {
+  width: var(--spine-height);
+  height: var(--spine-width);
+  margin: calc(var(--spine-width) / -2) 0 0 calc(var(--spine-height) / -2);
+  background: var(--paper);
+  transform: rotateY(-90deg) translateZ(calc(var(--pulled-width) / 2)) scale(var(--spine-grown))
+    rotate(90deg);
 }
 
 /* The edges of the pages: the long one opposite the spine, the head and the tail. */
