@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T15:46:52.588Z",
+  "syncedAt": "2026-12-31T18:11:48.087Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67214,
@@ -81,7 +81,7 @@
       "year": 2025,
       "from": "2025-12-24",
       "to": "2025-12-31",
-      "plays": 29,
+      "plays": 35,
       "album": {
         "title": "Celebration Rock",
         "artist": "Japandroids",
@@ -102,7 +102,7 @@
         },
         {
           "name": "California Wives",
-          "plays": 1,
+          "plays": 2,
           "url": "https://www.last.fm/music/California+Wives"
         }
       ]
@@ -111,7 +111,7 @@
       "year": 2024,
       "from": "2024-12-24",
       "to": "2024-12-31",
-      "plays": 17,
+      "plays": 18,
       "album": {
         "title": "In Rainbows",
         "artist": "Radiohead",
@@ -321,7 +321,7 @@
       "year": 2016,
       "from": "2016-12-24",
       "to": "2016-12-31",
-      "plays": 67,
+      "plays": 71,
       "album": {
         "title": "Run the Jewels 3",
         "artist": "Run the Jewels",
@@ -355,14 +355,14 @@
       "album": {
         "title": "VEGA INTL. Night School",
         "artist": "Neon Indian",
-        "plays": 22,
+        "plays": 23,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c39bed15da3a6dcd6e9f82f26505cbca.jpg",
         "url": "https://www.last.fm/music/Neon+Indian/VEGA+INTL.+Night+School"
       },
       "artists": [
         {
           "name": "Neon Indian",
-          "plays": 22,
+          "plays": 23,
           "url": "https://www.last.fm/music/Neon+Indian"
         },
         {
@@ -381,29 +381,29 @@
       "year": 2014,
       "from": "2014-12-24",
       "to": "2014-12-31",
-      "plays": 191,
+      "plays": 204,
       "album": {
-        "title": "Atlas: Year One",
-        "artist": "Sleeping at Last",
-        "plays": 6,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e1b1cae9449dae01741d7f41597d3ae9.jpg",
-        "url": "https://www.last.fm/music/Sleeping+at+Last/Atlas%3A+Year+One"
+        "title": "Dreaming Free",
+        "artist": "Bora York",
+        "plays": 14,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1ab247053efa4531c54ad7a3b6fb135a.jpg",
+        "url": "https://www.last.fm/music/Bora+York/Dreaming+Free"
       },
       "artists": [
+        {
+          "name": "Bora York",
+          "plays": 16,
+          "url": "https://www.last.fm/music/Bora+York"
+        },
+        {
+          "name": "The 1975",
+          "plays": 9,
+          "url": "https://www.last.fm/music/The+1975"
+        },
         {
           "name": "Paper Route",
           "plays": 8,
           "url": "https://www.last.fm/music/Paper+Route"
-        },
-        {
-          "name": "The 1975",
-          "plays": 7,
-          "url": "https://www.last.fm/music/The+1975"
-        },
-        {
-          "name": "Sleeping at Last",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Sleeping+at+Last"
         }
       ]
     }
