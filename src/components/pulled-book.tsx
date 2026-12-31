@@ -12,10 +12,16 @@ import { flushSync } from "react-dom";
 // The book is a box with six faces. Its spine is the one on the shelf, classes
 // and lettering copied over, so nothing changes hands at the moment it leaves:
 // it starts out exactly over its own place, at the shelf's scale.
+//
+// A book lying flat in a pile is the same box on its side, head to the left
+// and cover up. It slides out of the pile endways instead of tipping off a
+// shelf, and stands up as it turns.
 
 type Pulled = {
   /** Where it lives on the shelf. */
   spine: HTMLElement;
+  /** Lying in a pile, so that its spine runs across the page, not up it. */
+  flat: boolean;
   href: string | null;
   cover: string | null;
   title: string;
@@ -26,7 +32,9 @@ type Pulled = {
   spineHtml: string;
   /** Which of the spine colours it is, for the faces with no picture on them. */
   tone: string;
-  /** The spine as it stands on the shelf, in pixels. */
+  /** The custom properties the spine's own styles read from around it. */
+  spineVars: Record<string, string>;
+  /** The spine as it stands on the shelf, in pixels: how thick, and how tall. */
   spineWidth: number;
   spineHeight: number;
   /** How tall the book is held up, and the widest it can be on this screen. */
@@ -140,13 +148,26 @@ export function PulledBook() {
     // Turned spine out, the book is pushed back by half its width, which
     // leaves the spine where the screen is and so the size it is on the shelf.
     const back = `translateZ(${-width.current / 2}px)`;
+    if (of.flat) {
+      // On its side, a quarter turn from upright. It comes out of the pile
+      // the way the hand would take it: endways, and a little nearer.
+      const out = x + rect.width * 0.14;
+      return {
+        shelf: `translate(${x}px, ${y}px) rotate(-90deg) scale(${shrunk})`,
+        tipped: `translate(${out}px, ${y}px) rotate(-90deg) scale(${shrunk * 1.06})`,
+        held: "translate(0px, 0px) rotate(0deg) scale(1)",
+        spineOut: `${back} rotateX(0deg) rotateY(90deg)`,
+        spineTipped: `${back} rotateX(0deg) rotateY(90deg)`,
+        coverOut: `translateZ(0px) rotateX(0deg) rotateY(${rest}deg)`,
+      };
+    }
     // Tipped out by its head, it's nearer and so bigger, with its foot still
     // on the shelf.
     const up = y - rect.height * 0.13;
     return {
-      shelf: `translate(${x}px, ${y}px) scale(${shrunk})`,
-      tipped: `translate(${x}px, ${up}px) scale(${shrunk * 1.14})`,
-      held: "translate(0px, 0px) scale(1)",
+      shelf: `translate(${x}px, ${y}px) rotate(0deg) scale(${shrunk})`,
+      tipped: `translate(${x}px, ${up}px) rotate(0deg) scale(${shrunk * 1.14})`,
+      held: "translate(0px, 0px) rotate(0deg) scale(1)",
       spineOut: `${back} rotateX(0deg) rotateY(90deg)`,
       spineTipped: `${back} rotateX(-9deg) rotateY(90deg)`,
       coverOut: `translateZ(0px) rotateX(0deg) rotateY(${rest}deg)`,
@@ -200,8 +221,11 @@ export function PulledBook() {
         120,
         Math.min(480, beside ? down - 72 : Math.min(down * 0.62, down - 264), widest / 0.8),
       );
+      const flat = spine.dataset.pull === "flat";
+      const styles = getComputedStyle(spine);
       const it: Pulled = {
         spine,
+        flat,
         href: spine.getAttribute("href"),
         cover: spine.dataset.cover || null,
         title: spine.dataset.title ?? "",
@@ -210,8 +234,13 @@ export function PulledBook() {
         spineClass: spine.className,
         spineHtml: spine.innerHTML,
         tone: [...spine.classList].find((name) => /^spine-/.test(name)) ?? "spine-owned",
-        spineWidth: rect.width,
-        spineHeight: rect.height,
+        // How far a pile's book is inked in comes from the list item around it.
+        spineVars: Object.fromEntries(
+          ["--read"].map((name) => [name, styles.getPropertyValue(name)]).filter(([, value]) => value),
+        ),
+        // Across the page is how thick a standing book is, and how tall a lying one.
+        spineWidth: flat ? rect.height : rect.width,
+        spineHeight: flat ? rect.width : rect.height,
         height,
         widest,
       };
@@ -387,7 +416,8 @@ export function PulledBook() {
             )}
             <span className={`pulled-face pulled-back ${tone}`} />
             <span
-              className={`pulled-face pulled-spine ${pulled.spineClass}`}
+              className={`pulled-face pulled-spine ${pulled.flat ? "pulled-spine-flat " : ""}${pulled.spineClass}`}
+              style={pulled.spineVars as React.CSSProperties}
               aria-hidden="true"
               // The shelf's own spine, as this page drew it.
               dangerouslySetInnerHTML={{ __html: pulled.spineHtml }}
