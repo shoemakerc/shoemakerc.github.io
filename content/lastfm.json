@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T18:11:48.087Z",
+  "syncedAt": "2027-01-01T16:06:08.269Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67214,
@@ -13,7 +13,7 @@
   },
   "month": {
     "label": "December 2026",
-    "partial": true,
+    "partial": false,
     "from": "2026-12-01",
     "to": "2026-12-31",
     "plays": 240,
@@ -78,48 +78,53 @@
   },
   "yearsAgo": [
     {
-      "year": 2025,
-      "from": "2025-12-24",
-      "to": "2025-12-31",
-      "plays": 35,
+      "year": 2026,
+      "from": "2025-12-25",
+      "to": "2026-01-01",
+      "plays": 32,
       "album": {
-        "title": "Celebration Rock",
-        "artist": "Japandroids",
+        "title": "It's A Beautiful Place",
+        "artist": "Water From Your Eyes",
         "plays": 3,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8718e11c970d7f25e3a5abf363298cf.jpg",
-        "url": "https://www.last.fm/music/Japandroids/Celebration+Rock"
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c249d0077116f61d5a8faec54233b31f.png",
+        "url": "https://www.last.fm/music/Water+From+Your+Eyes/It's+A+Beautiful+Place"
       },
       "artists": [
         {
-          "name": "Japandroids",
+          "name": "Water From Your Eyes",
           "plays": 3,
-          "url": "https://www.last.fm/music/Japandroids"
-        },
-        {
-          "name": "Viagra Boys",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Viagra+Boys"
+          "url": "https://www.last.fm/music/Water+From+Your+Eyes"
         },
         {
           "name": "California Wives",
           "plays": 2,
           "url": "https://www.last.fm/music/California+Wives"
+        },
+        {
+          "name": "Brian Eno",
+          "plays": 2,
+          "url": "https://www.last.fm/music/Brian+Eno"
         }
       ]
     },
     {
-      "year": 2024,
-      "from": "2024-12-24",
-      "to": "2024-12-31",
-      "plays": 18,
+      "year": 2025,
+      "from": "2024-12-25",
+      "to": "2025-01-01",
+      "plays": 17,
       "album": {
-        "title": "In Rainbows",
-        "artist": "Radiohead",
-        "plays": 3,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9dbcd9399ac3e622b4f508323155b644.jpg",
-        "url": "https://www.last.fm/music/Radiohead/In+Rainbows"
+        "title": "Tago Mago",
+        "artist": "Can",
+        "plays": 4,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/73ce5459c6dcb7dd4a15d310fb0796c1.jpg",
+        "url": "https://www.last.fm/music/Can/Tago+Mago"
       },
       "artists": [
+        {
+          "name": "Can",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Can"
+        },
         {
           "name": "Radiohead",
           "plays": 3,
@@ -129,19 +134,14 @@
           "name": "Beak>",
           "plays": 2,
           "url": "https://www.last.fm/music/Beak%3E"
-        },
-        {
-          "name": "Linkin Park",
-          "plays": 2,
-          "url": "https://www.last.fm/music/Linkin+Park"
         }
       ]
     },
     {
-      "year": 2023,
-      "from": "2023-12-24",
-      "to": "2023-12-31",
-      "plays": 42,
+      "year": 2024,
+      "from": "2023-12-25",
+      "to": "2024-01-01",
+      "plays": 47,
       "album": {
         "title": "The Early Years",
         "artist": "Gilla Band",
@@ -157,154 +157,149 @@
         },
         {
           "name": "Viagra Boys",
-          "plays": 5,
+          "plays": 6,
           "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
           "name": "Alcest",
-          "plays": 3,
+          "plays": 4,
           "url": "https://www.last.fm/music/Alcest"
         }
       ]
     },
     {
-      "year": 2022,
-      "from": "2022-12-24",
-      "to": "2022-12-31",
-      "plays": 50,
+      "year": 2023,
+      "from": "2022-12-25",
+      "to": "2023-01-01",
+      "plays": 87,
       "album": {
         "title": "GLOW ON",
         "artist": "Turnstile",
-        "plays": 15,
+        "plays": 16,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9bbf56b7df22d8044b0102c3ef12183a.jpg",
         "url": "https://www.last.fm/music/Turnstile/GLOW+ON"
       },
       "artists": [
         {
           "name": "Turnstile",
-          "plays": 15,
+          "plays": 16,
           "url": "https://www.last.fm/music/Turnstile"
         },
         {
           "name": "Blanck Mass",
-          "plays": 4,
+          "plays": 5,
           "url": "https://www.last.fm/music/Blanck+Mass"
         },
         {
-          "name": "Milk & Bone",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Milk+%26+Bone"
+          "name": "The Midnight",
+          "plays": 4,
+          "url": "https://www.last.fm/music/The+Midnight"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "from": "2021-12-25",
+      "to": "2022-01-01",
+      "plays": 61,
+      "album": {
+        "title": "Strauss, R.: An Alpine Symphony Op.64",
+        "artist": "Richard Strauss",
+        "plays": 12,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fe521b170c185ef1a68145ce052f6903.jpg",
+        "url": "https://www.last.fm/music/Richard+Strauss/Strauss%2C+R.%3A+An+Alpine+Symphony+Op.64"
+      },
+      "artists": [
+        {
+          "name": "Richard Strauss",
+          "plays": 12,
+          "url": "https://www.last.fm/music/Richard+Strauss"
+        },
+        {
+          "name": "Now, Now",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Now%2C+Now"
+        },
+        {
+          "name": "Toro y Moi",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Toro+y+Moi"
         }
       ]
     },
     {
       "year": 2021,
-      "from": "2021-12-24",
-      "to": "2021-12-31",
-      "plays": 105,
-      "album": {
-        "title": "Mahler: Symphony No.7",
-        "artist": "Gustav Mahler",
-        "plays": 21,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5c0014621d9c09f3655608b08a114d3d.jpg",
-        "url": "https://www.last.fm/music/Gustav+Mahler/Mahler%3A+Symphony+No.7"
-      },
-      "artists": [
-        {
-          "name": "Gustav Mahler",
-          "plays": 21,
-          "url": "https://www.last.fm/music/Gustav+Mahler"
-        },
-        {
-          "name": "Richard Strauss",
-          "plays": 20,
-          "url": "https://www.last.fm/music/Richard+Strauss"
-        },
-        {
-          "name": "Hector Berlioz",
-          "plays": 6,
-          "url": "https://www.last.fm/music/Hector+Berlioz"
-        }
-      ]
-    },
-    {
-      "year": 2020,
-      "from": "2020-12-24",
-      "to": "2020-12-31",
-      "plays": 147,
+      "from": "2020-12-25",
+      "to": "2021-01-01",
+      "plays": 192,
       "album": {
         "title": "Ultra Mono",
         "artist": "IDLES",
-        "plays": 28,
+        "plays": 29,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/82a8c4ee0328e82216879bf690026d88.jpg",
         "url": "https://www.last.fm/music/IDLES/Ultra+Mono"
       },
       "artists": [
         {
-          "name": "Young Fathers",
-          "plays": 40,
-          "url": "https://www.last.fm/music/Young+Fathers"
-        },
-        {
           "name": "IDLES",
-          "plays": 30,
+          "plays": 31,
           "url": "https://www.last.fm/music/IDLES"
         },
         {
-          "name": "Grinderman",
-          "plays": 9,
-          "url": "https://www.last.fm/music/Grinderman"
+          "name": "Young Fathers",
+          "plays": 23,
+          "url": "https://www.last.fm/music/Young+Fathers"
+        },
+        {
+          "name": "Madvillain",
+          "plays": 22,
+          "url": "https://www.last.fm/music/Madvillain"
         }
       ]
     },
     {
-      "year": 2019,
-      "from": "2019-12-24",
-      "to": "2019-12-31",
-      "plays": 76,
+      "year": 2020,
+      "from": "2019-12-25",
+      "to": "2020-01-01",
+      "plays": 85,
       "album": {
         "title": "Doris",
         "artist": "Earl Sweatshirt",
-        "plays": 16,
+        "plays": 17,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b786192cd8fe4831a998946f3a5cb33b.png",
         "url": "https://www.last.fm/music/Earl+Sweatshirt/Doris"
       },
       "artists": [
         {
           "name": "Earl Sweatshirt",
-          "plays": 16,
+          "plays": 17,
           "url": "https://www.last.fm/music/Earl+Sweatshirt"
-        },
-        {
-          "name": "blink-182",
-          "plays": 11,
-          "url": "https://www.last.fm/music/blink-182"
         },
         {
           "name": "Machine Gun Kelly",
           "plays": 10,
           "url": "https://www.last.fm/music/Machine+Gun+Kelly"
+        },
+        {
+          "name": "Mac Miller",
+          "plays": 9,
+          "url": "https://www.last.fm/music/Mac+Miller"
         }
       ]
     },
     {
-      "year": 2017,
-      "from": "2017-12-24",
-      "to": "2017-12-31",
-      "plays": 31,
+      "year": 2018,
+      "from": "2017-12-25",
+      "to": "2018-01-01",
+      "plays": 17,
       "album": {
-        "title": "I'll Explain Later",
-        "artist": "Hotel Apache",
-        "plays": 6,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/710852977b3ae33bde67382a01b56eb7.jpg",
-        "url": "https://www.last.fm/music/Hotel+Apache/I'll+Explain+Later"
+        "title": "More Life",
+        "artist": "Drake",
+        "plays": 4,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/434a922ecca5474f1f9d6bbcc3a1050c.png",
+        "url": "https://www.last.fm/music/Drake/More+Life"
       },
       "artists": [
-        {
-          "name": "Hotel Apache",
-          "plays": 7,
-          "url": "https://www.last.fm/music/Hotel+Apache"
-        },
         {
           "name": "Drake",
           "plays": 4,
@@ -314,44 +309,49 @@
           "name": "Kamasi Washington",
           "plays": 3,
           "url": "https://www.last.fm/music/Kamasi+Washington"
+        },
+        {
+          "name": "Kevin Abstract",
+          "plays": 3,
+          "url": "https://www.last.fm/music/Kevin+Abstract"
         }
       ]
     },
     {
-      "year": 2016,
-      "from": "2016-12-24",
-      "to": "2016-12-31",
-      "plays": 71,
+      "year": 2017,
+      "from": "2016-12-25",
+      "to": "2017-01-01",
+      "plays": 55,
       "album": {
         "title": "Run the Jewels 3",
         "artist": "Run the Jewels",
-        "plays": 8,
+        "plays": 9,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a0cd54359d5caaca8159cfadb8a62c2f.png",
         "url": "https://www.last.fm/music/Run+the+Jewels/Run+the+Jewels+3"
       },
       "artists": [
         {
           "name": "Run the Jewels",
-          "plays": 8,
+          "plays": 10,
           "url": "https://www.last.fm/music/Run+the+Jewels"
-        },
-        {
-          "name": "Buchanan",
-          "plays": 8,
-          "url": "https://www.last.fm/music/Buchanan"
         },
         {
           "name": "Cuddle Magic",
           "plays": 6,
           "url": "https://www.last.fm/music/Cuddle+Magic"
+        },
+        {
+          "name": "Bon Iver",
+          "plays": 5,
+          "url": "https://www.last.fm/music/Bon+Iver"
         }
       ]
     },
     {
-      "year": 2015,
-      "from": "2015-12-24",
-      "to": "2015-12-31",
-      "plays": 280,
+      "year": 2016,
+      "from": "2015-12-25",
+      "to": "2016-01-01",
+      "plays": 261,
       "album": {
         "title": "VEGA INTL. Night School",
         "artist": "Neon Indian",
@@ -378,10 +378,10 @@
       ]
     },
     {
-      "year": 2014,
-      "from": "2014-12-24",
-      "to": "2014-12-31",
-      "plays": 204,
+      "year": 2015,
+      "from": "2014-12-25",
+      "to": "2015-01-01",
+      "plays": 169,
       "album": {
         "title": "Dreaming Free",
         "artist": "Bora York",
@@ -396,14 +396,14 @@
           "url": "https://www.last.fm/music/Bora+York"
         },
         {
+          "name": "Paper Route",
+          "plays": 9,
+          "url": "https://www.last.fm/music/Paper+Route"
+        },
+        {
           "name": "The 1975",
           "plays": 9,
           "url": "https://www.last.fm/music/The+1975"
-        },
-        {
-          "name": "Paper Route",
-          "plays": 8,
-          "url": "https://www.last.fm/music/Paper+Route"
         }
       ]
     }
