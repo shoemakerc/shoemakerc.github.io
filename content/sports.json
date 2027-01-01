@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-29T15:53:56.245Z",
+  "syncedAt": "2027-01-01T15:56:59.570Z",
   "source": "https://www.espn.com",
   "teams": [
     {
@@ -270,7 +270,7 @@
       "season": "2026-27",
       "phase": "regular",
       "wins": 22,
-      "losses": 12,
+      "losses": 13,
       "ties": 0,
       "otLosses": 0,
       "division": {
@@ -278,19 +278,9 @@
         "rank": 1,
         "teams": 5
       },
-      "streak": "W1",
+      "streak": "L1",
       "clincher": null,
       "recent": [
-        {
-          "date": "2026-12-11T03:00Z",
-          "home": false,
-          "opponent": "Kings",
-          "us": 106,
-          "them": 109,
-          "result": "L",
-          "extra": null,
-          "postseason": false
-        },
         {
           "date": "2026-12-13T02:00Z",
           "home": false,
@@ -380,13 +370,23 @@
           "result": "W",
           "extra": null,
           "postseason": false
+        },
+        {
+          "date": "2026-12-31T21:00Z",
+          "home": true,
+          "opponent": "Nuggets",
+          "us": 114,
+          "them": 123,
+          "result": "L",
+          "extra": null,
+          "postseason": false
         }
       ],
       "next": {
-        "date": "2026-12-31T21:00Z",
+        "date": "2027-01-03T00:00Z",
         "timeKnown": true,
-        "home": true,
-        "opponent": "Denver Nuggets",
+        "home": false,
+        "opponent": "Indiana Pacers",
         "seasonType": 2,
         "stage": null,
         "note": null
