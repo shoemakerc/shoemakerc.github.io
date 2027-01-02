@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2027-01-02T14:50:18.449Z",
+  "syncedAt": "2027-01-02T17:05:42.560Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67214,
@@ -261,7 +261,7 @@
       "year": 2020,
       "from": "2019-12-26",
       "to": "2020-01-02",
-      "plays": 76,
+      "plays": 75,
       "album": {
         "title": "Doris",
         "artist": "Earl Sweatshirt",
@@ -321,7 +321,7 @@
       "year": 2017,
       "from": "2016-12-26",
       "to": "2017-01-02",
-      "plays": 58,
+      "plays": 56,
       "album": {
         "title": "Run the Jewels 3",
         "artist": "Run the Jewels",
@@ -351,7 +351,7 @@
       "year": 2016,
       "from": "2015-12-26",
       "to": "2016-01-02",
-      "plays": 248,
+      "plays": 240,
       "album": {
         "title": "VEGA INTL. Night School",
         "artist": "Neon Indian",
@@ -372,7 +372,7 @@
         },
         {
           "name": "Sylvan Esso",
-          "plays": 17,
+          "plays": 16,
           "url": "https://www.last.fm/music/Sylvan+Esso"
         }
       ]
@@ -381,7 +381,7 @@
       "year": 2015,
       "from": "2014-12-26",
       "to": "2015-01-02",
-      "plays": 172,
+      "plays": 179,
       "album": {
         "title": "Dreaming Free",
         "artist": "Bora York",
@@ -392,7 +392,7 @@
       "artists": [
         {
           "name": "Bora York",
-          "plays": 14,
+          "plays": 15,
           "url": "https://www.last.fm/music/Bora+York"
         },
         {
