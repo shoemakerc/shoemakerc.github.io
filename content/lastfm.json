@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2027-01-01T18:31:09.188Z",
+  "syncedAt": "2027-01-02T14:50:18.449Z",
   "profile": "https://www.last.fm/user/shoeman27",
   "registered": "2013-02-18",
   "totalPlays": 67214,
@@ -79,68 +79,68 @@
   "yearsAgo": [
     {
       "year": 2026,
-      "from": "2025-12-25",
-      "to": "2026-01-01",
-      "plays": 32,
+      "from": "2025-12-26",
+      "to": "2026-01-02",
+      "plays": 37,
       "album": {
         "title": "It's A Beautiful Place",
         "artist": "Water From Your Eyes",
-        "plays": 3,
+        "plays": 5,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c249d0077116f61d5a8faec54233b31f.png",
         "url": "https://www.last.fm/music/Water+From+Your+Eyes/It's+A+Beautiful+Place"
       },
       "artists": [
         {
           "name": "Water From Your Eyes",
-          "plays": 3,
+          "plays": 5,
           "url": "https://www.last.fm/music/Water+From+Your+Eyes"
+        },
+        {
+          "name": "Viagra Boys",
+          "plays": 2,
+          "url": "https://www.last.fm/music/Viagra+Boys"
         },
         {
           "name": "California Wives",
           "plays": 2,
           "url": "https://www.last.fm/music/California+Wives"
-        },
-        {
-          "name": "Brian Eno",
-          "plays": 2,
-          "url": "https://www.last.fm/music/Brian+Eno"
         }
       ]
     },
     {
       "year": 2025,
-      "from": "2024-12-25",
-      "to": "2025-01-01",
-      "plays": 17,
+      "from": "2024-12-26",
+      "to": "2025-01-02",
+      "plays": 30,
       "album": {
-        "title": "Tago Mago",
-        "artist": "Can",
-        "plays": 4,
-        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/73ce5459c6dcb7dd4a15d310fb0796c1.jpg",
-        "url": "https://www.last.fm/music/Can/Tago+Mago"
+        "title": "The Modern Dance",
+        "artist": "Pere Ubu",
+        "plays": 8,
+        "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/394924a53d8c3ba293226dd92c512e76.jpg",
+        "url": "https://www.last.fm/music/Pere+Ubu/The+Modern+Dance"
       },
       "artists": [
+        {
+          "name": "Pere Ubu",
+          "plays": 8,
+          "url": "https://www.last.fm/music/Pere+Ubu"
+        },
+        {
+          "name": "Radiohead",
+          "plays": 4,
+          "url": "https://www.last.fm/music/Radiohead"
+        },
         {
           "name": "Can",
           "plays": 4,
           "url": "https://www.last.fm/music/Can"
-        },
-        {
-          "name": "Radiohead",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Radiohead"
-        },
-        {
-          "name": "Beak>",
-          "plays": 2,
-          "url": "https://www.last.fm/music/Beak%3E"
         }
       ]
     },
     {
       "year": 2024,
-      "from": "2023-12-25",
-      "to": "2024-01-01",
+      "from": "2023-12-26",
+      "to": "2024-01-02",
       "plays": 47,
       "album": {
         "title": "The Early Years",
@@ -169,20 +169,20 @@
     },
     {
       "year": 2023,
-      "from": "2022-12-25",
-      "to": "2023-01-01",
-      "plays": 87,
+      "from": "2022-12-26",
+      "to": "2023-01-02",
+      "plays": 74,
       "album": {
         "title": "GLOW ON",
         "artist": "Turnstile",
-        "plays": 16,
+        "plays": 14,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9bbf56b7df22d8044b0102c3ef12183a.jpg",
         "url": "https://www.last.fm/music/Turnstile/GLOW+ON"
       },
       "artists": [
         {
           "name": "Turnstile",
-          "plays": 16,
+          "plays": 14,
           "url": "https://www.last.fm/music/Turnstile"
         },
         {
@@ -199,9 +199,9 @@
     },
     {
       "year": 2022,
-      "from": "2021-12-25",
-      "to": "2022-01-01",
-      "plays": 61,
+      "from": "2021-12-26",
+      "to": "2022-01-02",
+      "plays": 51,
       "album": {
         "title": "Strauss, R.: An Alpine Symphony Op.64",
         "artist": "Richard Strauss",
@@ -229,9 +229,9 @@
     },
     {
       "year": 2021,
-      "from": "2020-12-25",
-      "to": "2021-01-01",
-      "plays": 191,
+      "from": "2020-12-26",
+      "to": "2021-01-02",
+      "plays": 199,
       "album": {
         "title": "Ultra Mono",
         "artist": "IDLES",
@@ -246,22 +246,22 @@
           "url": "https://www.last.fm/music/IDLES"
         },
         {
+          "name": "Madvillain",
+          "plays": 23,
+          "url": "https://www.last.fm/music/Madvillain"
+        },
+        {
           "name": "Young Fathers",
           "plays": 23,
           "url": "https://www.last.fm/music/Young+Fathers"
-        },
-        {
-          "name": "Madvillain",
-          "plays": 22,
-          "url": "https://www.last.fm/music/Madvillain"
         }
       ]
     },
     {
       "year": 2020,
-      "from": "2019-12-25",
-      "to": "2020-01-01",
-      "plays": 85,
+      "from": "2019-12-26",
+      "to": "2020-01-02",
+      "plays": 76,
       "album": {
         "title": "Doris",
         "artist": "Earl Sweatshirt",
@@ -276,22 +276,22 @@
           "url": "https://www.last.fm/music/Earl+Sweatshirt"
         },
         {
-          "name": "Machine Gun Kelly",
+          "name": "Mac Miller",
           "plays": 10,
-          "url": "https://www.last.fm/music/Machine+Gun+Kelly"
+          "url": "https://www.last.fm/music/Mac+Miller"
         },
         {
-          "name": "Mac Miller",
-          "plays": 9,
-          "url": "https://www.last.fm/music/Mac+Miller"
+          "name": "blink-182",
+          "plays": 8,
+          "url": "https://www.last.fm/music/blink-182"
         }
       ]
     },
     {
       "year": 2018,
-      "from": "2017-12-25",
-      "to": "2018-01-01",
-      "plays": 17,
+      "from": "2017-12-26",
+      "to": "2018-01-02",
+      "plays": 35,
       "album": {
         "title": "More Life",
         "artist": "Drake",
@@ -306,22 +306,22 @@
           "url": "https://www.last.fm/music/Drake"
         },
         {
+          "name": "BROCKHAMPTON",
+          "plays": 3,
+          "url": "https://www.last.fm/music/BROCKHAMPTON"
+        },
+        {
           "name": "Kamasi Washington",
           "plays": 3,
           "url": "https://www.last.fm/music/Kamasi+Washington"
-        },
-        {
-          "name": "Kevin Abstract",
-          "plays": 3,
-          "url": "https://www.last.fm/music/Kevin+Abstract"
         }
       ]
     },
     {
       "year": 2017,
-      "from": "2016-12-25",
-      "to": "2017-01-01",
-      "plays": 59,
+      "from": "2016-12-26",
+      "to": "2017-01-02",
+      "plays": 58,
       "album": {
         "title": "Run the Jewels 3",
         "artist": "Run the Jewels",
@@ -349,9 +349,9 @@
     },
     {
       "year": 2016,
-      "from": "2015-12-25",
-      "to": "2016-01-01",
-      "plays": 247,
+      "from": "2015-12-26",
+      "to": "2016-01-02",
+      "plays": 248,
       "album": {
         "title": "VEGA INTL. Night School",
         "artist": "Neon Indian",
@@ -379,31 +379,31 @@
     },
     {
       "year": 2015,
-      "from": "2014-12-25",
-      "to": "2015-01-01",
-      "plays": 169,
+      "from": "2014-12-26",
+      "to": "2015-01-02",
+      "plays": 172,
       "album": {
         "title": "Dreaming Free",
         "artist": "Bora York",
-        "plays": 14,
+        "plays": 12,
         "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1ab247053efa4531c54ad7a3b6fb135a.jpg",
         "url": "https://www.last.fm/music/Bora+York/Dreaming+Free"
       },
       "artists": [
         {
           "name": "Bora York",
-          "plays": 16,
+          "plays": 14,
           "url": "https://www.last.fm/music/Bora+York"
+        },
+        {
+          "name": "Austra",
+          "plays": 9,
+          "url": "https://www.last.fm/music/Austra"
         },
         {
           "name": "Paper Route",
           "plays": 9,
           "url": "https://www.last.fm/music/Paper+Route"
-        },
-        {
-          "name": "The 1975",
-          "plays": 9,
-          "url": "https://www.last.fm/music/The+1975"
         }
       ]
     }
